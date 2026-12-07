@@ -31,14 +31,6 @@ def _cut(text: str) -> tuple[str, str] | None:
     return first, second
 
 
-def _swap_reason(*, lat_first: bool) -> str:
-    return (
-        "latitude out of range but valid as a longitude, so "
-        f"{'longitude' if lat_first else 'latitude'} may come first: "
-        f'try order = "{"lon_lat" if lat_first else "lat_lon"}"'
-    )
-
-
 def _items(llstr: object) -> tuple[list[str | None], bool]:
     if llstr is None or isinstance(llstr, str):
         return [llstr], True
@@ -143,22 +135,15 @@ def parse_llstr(
                 why[i] = "could not split into latitude and longitude"
             continue
         first, second = halves
-        ns1, ew1 = bool(_NS.search(first)), bool(_EW.search(first))
-        ns2, ew2 = bool(_NS.search(second)), bool(_EW.search(second))
-        fits_lat_lon = not ew1 and not ns2
-        fits_lon_lat = not ns1 and not ew2
-        if order == "auto":
-            lat_first[i] = fits_lat_lon or not fits_lon_lat
-        else:
-            lat_first[i] = order == "lat_lon"
-        if not (fits_lat_lon if lat_first[i] else fits_lon_lat):
-            why[i] = (
-                "direction letters contradict each other"
-                if order == "auto"
-                else f'direction letters do not fit order = "{order}"'
-            )
+        lat_first[i], why[i], can_swap[i] = _format.pick_order(
+            ns1=bool(_NS.search(first)),
+            ew1=bool(_EW.search(first)),
+            ns2=bool(_NS.search(second)),
+            ew2=bool(_EW.search(second)),
+            order=order,
+        )
+        if why[i] is not None:
             continue
-        can_swap[i] = fits_lat_lon and fits_lon_lat
         lat_half[i], lon_half[i] = (first, second) if lat_first[i] else (second, first)
         lat_half[i], lon_half[i] = lat_half[i].strip(), lon_half[i].strip()
         todo.append(i)
@@ -176,7 +161,7 @@ def parse_llstr(
         # above 90: the latitude failed for its range, not for another reason
         if abs(value) > 90:
             lon[i] = math.nan
-            why[i] = _swap_reason(lat_first=lat_first[i])
+            why[i] = _format.swap_why(lat_first=lat_first[i])
     for original, reason in zip(originals, why, strict=True):
         if reason is not None:
             _latlong._warn(f"{reason}, got: {original}")
