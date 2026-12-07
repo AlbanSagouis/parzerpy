@@ -1,0 +1,19 @@
+# environments
+.venv/
+venv/
+renv/
+.Rprofile
+renv.lock
+.posit/
+# caches and build output
+__pycache__/
+.ruff_cache/
+.pytest_cache/
+dist/
+*.egg-info/
+src/parzerpy/_version.py
+.DS_Store
+# R files are not committed (decision 2026-12-07)
+*.R
+*.Rproj
+results_parzer.csv

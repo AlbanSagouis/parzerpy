@@ -1,0 +1,281 @@
+id,input,kind,library,result
+1,45N54.2356,lat,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+1,45N54.2356,lat,pygeodesy.parseDMS,ERR ParseError: strDMS ('45N54.2356') or suffix ('NSEW'): could not convert string to float: '45
+1,45N54.2356,lat,pygeodesy.parse3llh,ERR ParseError: strllh ('45N54.2356'): 
+1,45N54.2356,lat,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS ('45N54.2356') or suffix ('NSEW'): could not con"
+1,45N54.2356,lat,lat_lon_parser.parse,ok: 45.903927
+1,45N54.2356,lat,coordinate_parser,ok: 45.903927
+1,45N54.2356,lat,dms2dec,ok: 46.554444
+1,45N54.2356,lat,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+2,40.123°,lat,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+2,40.123°,lat,pygeodesy.parseDMS,ok: 40.123000
+2,40.123°,lat,pygeodesy.parse3llh,ERR ParseError: strllh ('40.123°'): 
+2,40.123°,lat,pygeodesy.parseDDDMMSS,ok: 40.123000
+2,40.123°,lat,lat_lon_parser.parse,ok: 40.123000
+2,40.123°,lat,coordinate_parser,ok: 40.123000
+2,40.123°,lat,dms2dec,ok: 42.050000
+2,40.123°,lat,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+3,N45 04.25764,lat,geopy.Point,ok: 45.000000 | 4.257640
+3,N45 04.25764,lat,pygeodesy.parseDMS,ERR ParseError: strDMS ('N45 04.25764') or suffix ('NSEW'): could not convert string to float: '
+3,N45 04.25764,lat,pygeodesy.parse3llh,ERR ParseError: strllh ('N45 04.25764'): 
+3,N45 04.25764,lat,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS ('N45 04.25764') or suffix ('NSEW'): could not c"
+3,N45 04.25764,lat,lat_lon_parser.parse,ok: 45.070961
+3,N45 04.25764,lat,coordinate_parser,ok: 45.070961
+3,N45 04.25764,lat,dms2dec,ok: 4933.400000
+3,N45 04.25764,lat,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+4,"4 51'36""S",lat,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+4,"4 51'36""S",lat,pygeodesy.parseDMS,ok: -4.860000
+4,"4 51'36""S",lat,pygeodesy.parse3llh,"ERR ParseError: strllh ('4 51\'36""S'): "
+4,"4 51'36""S",lat,pygeodesy.parseDDDMMSS,ok: -4.860000
+4,"4 51'36""S",lat,lat_lon_parser.parse,ok: -4.860000
+4,"4 51'36""S",lat,coordinate_parser,ok: -4.860000
+4,"4 51'36""S",lat,dms2dec,ok: -451.600000
+4,"4 51'36""S",lat,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+5,40 25 6 N,lat,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+5,40 25 6 N,lat,pygeodesy.parseDMS,ok: 40.418333
+5,40 25 6 N,lat,pygeodesy.parse3llh,ERR ParseError: strllh ('40 25 6 N'): 
+5,40 25 6 N,lat,pygeodesy.parseDDDMMSS,ok: 40.418333
+5,40 25 6 N,lat,lat_lon_parser.parse,ok: 40.418333
+5,40 25 6 N,lat,coordinate_parser,ok: 40.418333
+5,40 25 6 N,lat,dms2dec,ok: 40256.000000
+5,40 25 6 N,lat,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+6,S45,lat,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+6,S45,lat,pygeodesy.parseDMS,ERR ParseError: strDMS ('S45') or suffix ('NSEW'): could not convert string to float: 'S45'
+6,S45,lat,pygeodesy.parse3llh,ERR ParseError: strllh ('S45'): 
+6,S45,lat,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS ('S45') or suffix ('NSEW'): could not convert st"
+6,S45,lat,lat_lon_parser.parse,ok: -45.000000
+6,S45,lat,coordinate_parser,ok: -45.000000
+6,S45,lat,dms2dec,ok: -45.000000
+6,S45,lat,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+7,12d13'N,lat,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+7,12d13'N,lat,pygeodesy.parseDMS,"ERR ParseError: strDMS (""12d13'N"") or suffix ('NSEW'): could not convert string to float: '12d13"
+7,12d13'N,lat,pygeodesy.parse3llh,"ERR ParseError: strllh (""12d13'N""): "
+7,12d13'N,lat,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS (""12d13'N"") or suffix ('NSEW'): could not conver"
+7,12d13'N,lat,lat_lon_parser.parse,ok: 12.216667
+7,12d13'N,lat,coordinate_parser,ok: 12.216667
+7,12d13'N,lat,dms2dec,ok: 12.216667
+7,12d13'N,lat,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+8,5 52 59.88N,lat,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+8,5 52 59.88N,lat,pygeodesy.parseDMS,ok: 5.883300
+8,5 52 59.88N,lat,pygeodesy.parse3llh,ERR ParseError: strllh ('5 52 59.88N'): 
+8,5 52 59.88N,lat,pygeodesy.parseDDDMMSS,ok: 5.883300
+8,5 52 59.88N,lat,lat_lon_parser.parse,ok: 5.883300
+8,5 52 59.88N,lat,coordinate_parser,ok: 5.883300
+8,5 52 59.88N,lat,dms2dec,ok: 55260.466667
+8,5 52 59.88N,lat,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+9,"45,5",lat,geopy.Point,ok: 45.000000 | 5.000000
+9,"45,5",lat,pygeodesy.parseDMS,"ERR ParseError: strDMS ('45,5') or suffix ('NSEW'): could not convert string to float: '45,5'"
+9,"45,5",lat,pygeodesy.parse3llh,ok: 45.000000 | 5.000000
+9,"45,5",lat,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS ('45,5') or suffix ('NSEW'): could not convert s"
+9,"45,5",lat,lat_lon_parser.parse,ok: 45.500000
+9,"45,5",lat,coordinate_parser,ok: 45.500000
+9,"45,5",lat,dms2dec,ok: 45.083333
+9,"45,5",lat,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+10,N -45,lat,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+10,N -45,lat,pygeodesy.parseDMS,ERR ParseError: strDMS ('N -45') or suffix ('NSEW'): could not convert string to float: 'N'
+10,N -45,lat,pygeodesy.parse3llh,ERR ParseError: strllh ('N -45'): 
+10,N -45,lat,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS ('N -45') or suffix ('NSEW'): could not convert "
+10,N -45,lat,lat_lon_parser.parse,ok: 45.000000
+10,N -45,lat,coordinate_parser,ok: 45.000000
+10,N -45,lat,dms2dec,ok: 45.000000
+10,N -45,lat,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+11,−45.5,lat,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+11,−45.5,lat,pygeodesy.parseDMS,ERR ParseError: strDMS ('−45.5') or suffix ('NSEW'): could not convert string to float: '−45.5'
+11,−45.5,lat,pygeodesy.parse3llh,ERR ParseError: strllh ('−45.5'): 
+11,−45.5,lat,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS ('−45.5') or suffix ('NSEW'): could not convert "
+11,−45.5,lat,lat_lon_parser.parse,ok: 45.500000
+11,−45.5,lat,coordinate_parser,ok: 45.500000
+11,−45.5,lat,dms2dec,ok: 45.083333
+11,−45.5,lat,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+12,40.25.30,lat,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+12,40.25.30,lat,pygeodesy.parseDMS,ERR ParseError: strDMS ('40.25.30') or suffix ('NSEW'): could not convert string to float: '40.2
+12,40.25.30,lat,pygeodesy.parse3llh,ERR ParseError: strllh ('40.25.30'): 
+12,40.25.30,lat,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS ('40.25.30') or suffix ('NSEW'): dots (2): inval"
+12,40.25.30,lat,lat_lon_parser.parse,ERR ValueError: '40.25.30' is not a valid coordinate string
+12,40.25.30,lat,coordinate_parser,ok: 40.750000
+12,40.25.30,lat,dms2dec,ok: 40.425000
+12,40.25.30,lat,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+13,"10°30,12345",lat,geopy.Point,ok: 30.000000 | 105.000000
+13,"10°30,12345",lat,pygeodesy.parseDMS,"ERR ParseError: strDMS ('10°30,12345') or suffix ('NSEW'): could not convert string to float: '3"
+13,"10°30,12345",lat,pygeodesy.parse3llh,"ERR RangeError: strllh ('10°30,12345'): strDMS ('12345') or suffix ('EW'): 12345 beyond 180.0 de"
+13,"10°30,12345",lat,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS ('10°30,12345') or suffix ('NSEW'): could not co"
+13,"10°30,12345",lat,lat_lon_parser.parse,ok: 10.502057
+13,"10°30,12345",lat,coordinate_parser,ok: 10.502057
+13,"10°30,12345",lat,dms2dec,ok: 13.929167
+13,"10°30,12345",lat,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+14,95N,lat,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+14,95N,lat,pygeodesy.parseDMS,ok: 95.000000
+14,95N,lat,pygeodesy.parse3llh,ERR ParseError: strllh ('95N'): 
+14,95N,lat,pygeodesy.parseDDDMMSS,ok: 95.000000
+14,95N,lat,lat_lon_parser.parse,ok: 95.000000
+14,95N,lat,coordinate_parser,ok: 95.000000
+14,95N,lat,dms2dec,ok: 95.000000
+14,95N,lat,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+15,North 45,lat,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+15,North 45,lat,pygeodesy.parseDMS,ERR ParseError: strDMS ('North 45') or suffix ('NSEW'): could not convert string to float: 'Nort
+15,North 45,lat,pygeodesy.parse3llh,ERR ParseError: strllh ('North 45'): 
+15,North 45,lat,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS ('North 45') or suffix ('NSEW'): could not conve"
+15,North 45,lat,lat_lon_parser.parse,ok: 45.000000
+15,North 45,lat,coordinate_parser,ok: 45.000000
+15,North 45,lat,dms2dec,ok: 45.000000
+15,North 45,lat,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+16,abc,lat,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+16,abc,lat,pygeodesy.parseDMS,ERR ParseError: strDMS ('abc') or suffix ('NSEW'): could not convert string to float: 'abc'
+16,abc,lat,pygeodesy.parse3llh,ERR ParseError: strllh ('abc'): 
+16,abc,lat,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS ('abc') or suffix ('NSEW'): could not convert st"
+16,abc,lat,lat_lon_parser.parse,ERR ValueError: 'abc' is not a valid coordinate string
+16,abc,lat,coordinate_parser,ERR ValueError: 'abc' is not a valid coordinate string
+16,abc,lat,dms2dec,ERR IndexError: list index out of range
+16,abc,lat,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+17,,lat,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+17,,lat,pygeodesy.parseDMS,ERR ParseError: strDMS ('') or suffix ('NSEW'): _dms2deg() missing 1 required positional argumen
+17,,lat,pygeodesy.parse3llh,ERR ParseError: strllh (''): 
+17,,lat,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS ('') or suffix ('NSEW'): _dms2deg() missing 1 re"
+17,,lat,lat_lon_parser.parse,ERR ValueError: '' is not a valid coordinate string
+17,,lat,coordinate_parser,"ERR TypeError: float() argument must be a string or a real number, not 'NoneType'"
+17,,lat,dms2dec,ERR IndexError: list index out of range
+17,,lat,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+18,4530N,lat,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+18,4530N,lat,pygeodesy.parseDMS,ok: 4530.000000
+18,4530N,lat,pygeodesy.parse3llh,ERR ParseError: strllh ('4530N'): 
+18,4530N,lat,pygeodesy.parseDDDMMSS,ok: 45.500000
+18,4530N,lat,lat_lon_parser.parse,ERR ValueError: '4530N' is not a valid coordinate string
+18,4530N,lat,coordinate_parser,ERR ValueError: '4530N' is not a valid coordinate string
+18,4530N,lat,dms2dec,ok: 4530.000000
+18,4530N,lat,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+19,4530N,lat,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+19,4530N,lat,pygeodesy.parseDMS,ok: 4530.000000
+19,4530N,lat,pygeodesy.parse3llh,ERR ParseError: strllh ('4530N'): 
+19,4530N,lat,pygeodesy.parseDDDMMSS,ok: 45.500000
+19,4530N,lat,lat_lon_parser.parse,ERR ValueError: '4530N' is not a valid coordinate string
+19,4530N,lat,coordinate_parser,ERR ValueError: '4530N' is not a valid coordinate string
+19,4530N,lat,dms2dec,ok: 4530.000000
+19,4530N,lat,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+20,512839N,lat,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+20,512839N,lat,pygeodesy.parseDMS,ok: 512839.000000
+20,512839N,lat,pygeodesy.parse3llh,ERR ParseError: strllh ('512839N'): 
+20,512839N,lat,pygeodesy.parseDDDMMSS,ok: 51.477500
+20,512839N,lat,lat_lon_parser.parse,ERR ValueError: '512839N' is not a valid coordinate string
+20,512839N,lat,coordinate_parser,ERR ValueError: '512839N' is not a valid coordinate string
+20,512839N,lat,dms2dec,ok: 512839.000000
+20,512839N,lat,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+21,4556.98735,lat,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+21,4556.98735,lat,pygeodesy.parseDMS,ok: 4556.987350
+21,4556.98735,lat,pygeodesy.parse3llh,ERR ParseError: strllh ('4556.98735'): 
+21,4556.98735,lat,pygeodesy.parseDDDMMSS,ok: 4556.987350
+21,4556.98735,lat,lat_lon_parser.parse,ERR ValueError: '4556.98735' is not a valid coordinate string
+21,4556.98735,lat,coordinate_parser,ERR ValueError: '4556.98735' is not a valid coordinate string
+21,4556.98735,lat,dms2dec,ok: 6201.583333
+21,4556.98735,lat,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+22,-45.98739874W,lon,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+22,-45.98739874W,lon,pygeodesy.parseDMS,ok: -45.987399
+22,-45.98739874W,lon,pygeodesy.parse3llh,ERR ParseError: strllh ('-45.98739874W'): 
+22,-45.98739874W,lon,pygeodesy.parseDDDMMSS,ok: -45.987399
+22,-45.98739874W,lon,lat_lon_parser.parse,ok: -45.987399
+22,-45.98739874W,lon,coordinate_parser,ok: -45.987399
+22,-45.98739874W,lon,dms2dec,ok: -1645709.566667
+22,-45.98739874W,lon,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+23,45W54.2356,lon,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+23,45W54.2356,lon,pygeodesy.parseDMS,ERR ParseError: strDMS ('45W54.2356') or suffix ('NSEW'): could not convert string to float: '45
+23,45W54.2356,lon,pygeodesy.parse3llh,ERR ParseError: strllh ('45W54.2356'): 
+23,45W54.2356,lon,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS ('45W54.2356') or suffix ('NSEW'): could not con"
+23,45W54.2356,lon,lat_lon_parser.parse,ok: 45.903927
+23,45W54.2356,lon,coordinate_parser,ok: 45.903927
+23,45W54.2356,lon,dms2dec,ok: -46.554444
+23,45W54.2356,lon,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+24,74E5423,lon,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+24,74E5423,lon,pygeodesy.parseDMS,ok: inf
+24,74E5423,lon,pygeodesy.parse3llh,ERR ParseError: strllh ('74E5423'): 
+24,74E5423,lon,pygeodesy.parseDDDMMSS,ok: inf
+24,74E5423,lon,lat_lon_parser.parse,ERR ValueError: '74E5423' is not a valid coordinate string
+24,74E5423,lon,coordinate_parser,ERR ValueError: Minutes must be less than 60
+24,74E5423,lon,dms2dec,ok: 164.383333
+24,74E5423,lon,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+25,"40°25'30""N, 74°0'21""W",pair,geopy.Point,ok: 40.425000 | -74.005833
+25,"40°25'30""N, 74°0'21""W",pair,pygeodesy.parseDMS,"ERR ParseError: strDMS ('40°25\'30""N, 74°0\'21""W') or suffix ('NSEW'): could not convert string "
+25,"40°25'30""N, 74°0'21""W",pair,pygeodesy.parse3llh,ok: 40.425000 | -74.005833
+25,"40°25'30""N, 74°0'21""W",pair,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS ('40°25\'30""N, 74°0\'21""W') or suffix ('NSEW'): "
+25,"40°25'30""N, 74°0'21""W",pair,lat_lon_parser.parse,ERR TypeError: to_dec_deg() takes from 0 to 4 positional arguments but 6 were given
+25,"40°25'30""N, 74°0'21""W",pair,coordinate_parser,"ERR ValueError: '40°25\'30""N, 74°0\'21""W' is not a valid coordinate string"
+25,"40°25'30""N, 74°0'21""W",pair,dms2dec,ok: -40.425206
+25,"40°25'30""N, 74°0'21""W",pair,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+26,"74.5W, 45.5N",pair,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+26,"74.5W, 45.5N",pair,pygeodesy.parseDMS,"ERR ParseError: strDMS ('74.5W, 45.5N') or suffix ('NSEW'): could not convert string to float: '"
+26,"74.5W, 45.5N",pair,pygeodesy.parse3llh,ok: 45.500000 | -74.500000
+26,"74.5W, 45.5N",pair,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS ('74.5W, 45.5N') or suffix ('NSEW'): dots (2): i"
+26,"74.5W, 45.5N",pair,lat_lon_parser.parse,"ERR ValueError: '74.5W, 45.5N' is not a valid coordinate string"
+26,"74.5W, 45.5N",pair,coordinate_parser,ok: 75.258333
+26,"74.5W, 45.5N",pair,dms2dec,ok: -74.095972
+26,"74.5W, 45.5N",pair,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+27,40.123°; 45W54.2356,pair,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+27,40.123°; 45W54.2356,pair,pygeodesy.parseDMS,ERR ParseError: strDMS ('40.123°; 45W54.2356') or suffix ('NSEW'): could not convert string to f
+27,40.123°; 45W54.2356,pair,pygeodesy.parse3llh,ERR ParseError: strllh ('40.123°; 45W54.2356'): 
+27,40.123°; 45W54.2356,pair,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS ('40.123°; 45W54.2356') or suffix ('NSEW'): dots"
+27,40.123°; 45W54.2356,pair,lat_lon_parser.parse,ERR ValueError: '40.123°; 45W54.2356' is not a valid coordinate string
+27,40.123°; 45W54.2356,pair,coordinate_parser,ok: 40.888065
+27,40.123°; 45W54.2356,pair,dms2dec,ok: -42.062650
+27,40.123°; 45W54.2356,pair,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+28,"-74.5, 45.5",pair,geopy.Point,ok: -74.500000 | 45.500000
+28,"-74.5, 45.5",pair,pygeodesy.parseDMS,"ERR ParseError: strDMS ('-74.5, 45.5') or suffix ('NSEW'): could not convert string to float: '7"
+28,"-74.5, 45.5",pair,pygeodesy.parse3llh,ok: -74.500000 | 45.500000
+28,"-74.5, 45.5",pair,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS ('-74.5, 45.5') or suffix ('NSEW'): dots (2): in"
+28,"-74.5, 45.5",pair,lat_lon_parser.parse,"ERR ValueError: '-74.5, 45.5' is not a valid coordinate string"
+28,"-74.5, 45.5",pair,coordinate_parser,ok: -75.258333
+28,"-74.5, 45.5",pair,dms2dec,ok: 74.095972
+28,"-74.5, 45.5",pair,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+29,"101.347, 4.9196",pair,geopy.Point,ERR ValueError: Latitude must be in the [-90; 90] range. [warning: Latitude normalization has been prohibited in the newer vers]
+29,"101.347, 4.9196",pair,pygeodesy.parseDMS,"ERR ParseError: strDMS ('101.347, 4.9196') or suffix ('NSEW'): could not convert string to float"
+29,"101.347, 4.9196",pair,pygeodesy.parse3llh,"ERR RangeError: strllh ('101.347, 4.9196'): strDMS ('101.347') or suffix ('NS'): 101.347 beyond "
+29,"101.347, 4.9196",pair,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS ('101.347, 4.9196') or suffix ('NSEW'): dots (2)"
+29,"101.347, 4.9196",pair,lat_lon_parser.parse,"ERR ValueError: '101.347, 4.9196' is not a valid coordinate string"
+29,"101.347, 4.9196",pair,coordinate_parser,ok: 101.428993
+29,"101.347, 4.9196",pair,dms2dec,ok: 106.784700
+29,"101.347, 4.9196",pair,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+30,45.5 -74.5,pair,geopy.Point,ok: 45.500000 | -74.500000
+30,45.5 -74.5,pair,pygeodesy.parseDMS,ok: 44.258333
+30,45.5 -74.5,pair,pygeodesy.parse3llh,ERR ParseError: strllh ('45.5 -74.5'): 
+30,45.5 -74.5,pair,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS ('45.5 -74.5') or suffix ('NSEW'): dots (2): inv"
+30,45.5 -74.5,pair,lat_lon_parser.parse,ERR ValueError: '45.5 -74.5' is not a valid coordinate string
+30,45.5 -74.5,pair,coordinate_parser,ERR ValueError: Minutes must be less than 60
+30,45.5 -74.5,pair,dms2dec,ok: 45.104028
+30,45.5 -74.5,pair,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+31,41.5 N -81.0 W,pair,geopy.Point,ok: 41.500000 | 81.000000
+31,41.5 N -81.0 W,pair,pygeodesy.parseDMS,ERR ParseError: strDMS ('41.5 N -81.0 W') or suffix ('NSEW'): could not convert string to float:
+31,41.5 N -81.0 W,pair,pygeodesy.parse3llh,ERR ParseError: strllh ('41.5 N -81.0 W'): 
+31,41.5 N -81.0 W,pair,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS ('41.5 N -81.0 W') or suffix ('NSEW'): dots (2):"
+31,41.5 N -81.0 W,pair,lat_lon_parser.parse,ERR ValueError: '41.5 N -81.0 W' is not a valid coordinate string
+31,41.5 N -81.0 W,pair,coordinate_parser,ERR ValueError: Minutes must be less than 60
+31,41.5 N -81.0 W,pair,dms2dec,ok: -41.105833
+31,41.5 N -81.0 W,pair,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+32,N 39°20' 0'' / W 74°35' 0'',pair,geopy.Point,ok: 39.333333 | -74.583333
+32,N 39°20' 0'' / W 74°35' 0'',pair,pygeodesy.parseDMS,"ERR ParseError: strDMS (""N 39°20' 0'' / W 74°35' 0''"") or suffix ('NSEW'): could not convert str"
+32,N 39°20' 0'' / W 74°35' 0'',pair,pygeodesy.parse3llh,"ERR ParseError: strllh (""N 39°20' 0'' / W 74°35' 0''""): "
+32,N 39°20' 0'' / W 74°35' 0'',pair,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS (""N 39°20' 0'' / W 74°35' 0''"") or suffix ('NSEW"
+32,N 39°20' 0'' / W 74°35' 0'',pair,lat_lon_parser.parse,ERR TypeError: to_dec_deg() takes from 0 to 4 positional arguments but 6 were given
+32,N 39°20' 0'' / W 74°35' 0'',pair,coordinate_parser,"ERR ValueError: ""N 39°20' 0'' / W 74°35' 0''"" is not a valid coordinate string"
+32,N 39°20' 0'' / W 74°35' 0'',pair,dms2dec,"ERR ValueError: could not convert string to float: ""0.74°35'0''"""
+32,N 39°20' 0'' / W 74°35' 0'',pair,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+33,+27.5916+086.5640+8850/,pair,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+33,+27.5916+086.5640+8850/,pair,pygeodesy.parseDMS,ERR ParseError: strDMS ('+27.5916+086.5640+8850/') or suffix ('NSEW'): could not convert string 
+33,+27.5916+086.5640+8850/,pair,pygeodesy.parse3llh,ERR ParseError: strllh ('+27.5916+086.5640+8850/'): 
+33,+27.5916+086.5640+8850/,pair,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS ('+27.5916+086.5640+8850/') or suffix ('NSEW'): "
+33,+27.5916+086.5640+8850/,pair,lat_lon_parser.parse,ERR ValueError: '+27.5916+086.5640+8850/' is not a valid coordinate string
+33,+27.5916+086.5640+8850/,pair,coordinate_parser,ERR ValueError: Minutes must be less than 60
+33,+27.5916+086.5640+8850/,pair,dms2dec,ERR ValueError: could not convert string to float: '086.5640+8850/'
+33,+27.5916+086.5640+8850/,pair,iso6709.Location,ok: 27.591600 | 86.564000
+34,45.5 -74.5 100,pair,geopy.Point,ok: -74.500000 | 100.000000
+34,45.5 -74.5 100,pair,pygeodesy.parseDMS,ok: 44.286111
+34,45.5 -74.5 100,pair,pygeodesy.parse3llh,ERR ParseError: strllh ('45.5 -74.5 100'): 
+34,45.5 -74.5 100,pair,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS ('45.5 -74.5 100') or suffix ('NSEW'): dots (2):"
+34,45.5 -74.5 100,pair,lat_lon_parser.parse,ERR ValueError: '45.5 -74.5 100' is not a valid coordinate string
+34,45.5 -74.5 100,pair,coordinate_parser,ERR ValueError: Minutes must be less than 60
+34,45.5 -74.5 100,pair,dms2dec,ok: 45.104031
+34,45.5 -74.5 100,pair,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'
+35,512839N0002741W,pair,geopy.Point,ERR ValueError: Failed to create Point instance from string: unknown format.
+35,512839N0002741W,pair,pygeodesy.parseDMS,ERR ParseError: strDMS ('512839N0002741W') or suffix ('NSEW'): could not convert string to float
+35,512839N0002741W,pair,pygeodesy.parse3llh,ERR ParseError: strllh ('512839N0002741W'): 
+35,512839N0002741W,pair,pygeodesy.parseDDDMMSS,"ERR ParseError: sexagecimal (False), strDDDMMSS ('512839N0002741W') or suffix ('NSEW'): could no"
+35,512839N0002741W,pair,lat_lon_parser.parse,ERR ValueError: '512839N0002741W' is not a valid coordinate string
+35,512839N0002741W,pair,coordinate_parser,ERR ValueError: Minutes must be less than 60
+35,512839N0002741W,pair,dms2dec,ok: -512884.683333
+35,512839N0002741W,pair,iso6709.Location,ERR AttributeError: 'NoneType' object has no attribute 'groupdict'

@@ -1,0 +1,49 @@
+[build-system]
+requires = ["hatchling", "hatch-vcs"]
+build-backend = "hatchling.build"
+
+[project]
+name = "parzerpy"
+dynamic = ["version"]
+description = "Parse messy geographic coordinates into decimal degrees"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+# SPEC 0 (2026-12): Python versions released in the last 36 months
+requires-python = ">=3.13"
+authors = [{ name = "Scott Chamberlain" }, { name = "Alban Sagouis" }]
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Typing :: Typed",
+]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.hatch.version]
+source = "vcs"
+raw-options = { fallback_version = "0.0.0" }
+
+[tool.hatch.build.hooks.vcs]
+version-file = "src/parzerpy/_version.py"
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/README.md", "/LICENSE"]
+
+[tool.ruff]
+src = ["src"]
+extend-exclude = ["dev", "venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "D"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "numpy"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["D"]
+
+[tool.pytest.ini_options]
+testpaths = ["src", "tests"]
+addopts = "--doctest-modules --doctest-glob=*.md"
