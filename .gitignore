@@ -13,3 +13,7 @@ dist/
 *.egg-info/
 src/parzerpy/_version.py
 .DS_Store
+# documentation build
+.coverage
+docs/_build/
+docs/generated/

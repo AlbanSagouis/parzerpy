@@ -1,5 +1,7 @@
 """Parse messy geographic coordinates into decimal degrees."""
 
+from importlib import metadata
+
 from parzerpy._hemisphere import parse_hemisphere
 from parzerpy._llstr import parse_llstr
 from parzerpy._lonlat import parse_lon_lat
@@ -11,6 +13,8 @@ from parzerpy._parts import (
     pz_minute,
     pz_second,
 )
+
+__version__ = metadata.version("parzerpy")
 
 __all__ = [
     "parse_hemisphere",
