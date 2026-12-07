@@ -13,13 +13,34 @@ license-files = ["LICENSE"]
 requires-python = ">=3.13"
 authors = [{ name = "Scott Chamberlain" }, { name = "Alban Sagouis" }]
 dependencies = []
+keywords = ["coordinates", "latitude", "longitude", "geography", "parsing", "DMS"]
 classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: GIS",
     "Typing :: Typed",
 ]
 
+[project.urls]
+Homepage = "https://github.com/AlbanSagouis/parzerpy"
+Documentation = "https://albansagouis.github.io/parzerpy/"
+Source = "https://github.com/AlbanSagouis/parzerpy"
+Issues = "https://github.com/AlbanSagouis/parzerpy/issues"
+Changelog = "https://github.com/AlbanSagouis/parzerpy/blob/main/CHANGELOG.md"
+
 [dependency-groups]
-dev = ["pytest", "ruff"]
+dev = ["pytest", "pytest-cov", "ruff", "pre-commit"]
+docs = [
+    "sphinx",
+    "pydata-sphinx-theme",
+    "numpydoc",
+    "myst-parser",
+    "sphinx-copybutton",
+]
 
 [tool.hatch.version]
 source = "vcs"
