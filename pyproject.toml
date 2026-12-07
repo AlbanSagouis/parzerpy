@@ -66,5 +66,5 @@ convention = "numpy"
 "tests/*" = ["D"]
 
 [tool.pytest.ini_options]
-testpaths = ["src", "tests"]
+testpaths = ["src", "tests", "docs"]
 addopts = "--doctest-modules --doctest-glob=*.md"
