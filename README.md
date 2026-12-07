@@ -82,12 +82,11 @@ Port of [parzer](https://github.com/ropensci/parzer) by Scott Chamberlain and
 Alban Sagouis. The C++ core of parzer was inspired by code from Jeffrey Bogan. See
 [CITATION.cff](https://github.com/AlbanSagouis/parzerpy/blob/main/CITATION.cff) for how to cite.
 
-## Use of generative AI
+## Funding
 
-The Python code, tests and documentation of `parzerpy` were written with the help of an
-AI coding assistant (Claude Code, from Anthropic), under the direction of the
-maintainer. The tests compare every function with the output of parzer 0.6.2, which
-is the reference. The maintainer reviews all changes.
+The German Centre for Integrative Biodiversity Research (iDiv) Halle-Jena-Leipzig
+([ROR 01jty7g66](https://ror.org/01jty7g66)) funds this work, as it funds the R package
+parzer. rOpenSci ([ROR 019jywm96](https://ror.org/019jywm96)) supports parzer.
 
 ## Contributing and licence
 
