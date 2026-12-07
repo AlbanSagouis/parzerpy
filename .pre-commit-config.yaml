@@ -1,0 +1,19 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      # Test data and comparison results keep exact spaces and line ends.
+      - id: trailing-whitespace
+        exclude: ^(tests/data|dev/comparison)/
+      - id: end-of-file-fixer
+        exclude: ^(tests/data|dev/comparison)/
+      - id: check-yaml
+      - id: check-toml
+      - id: check-added-large-files
+        args: ["--maxkb=1000"]
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.6
+    hooks:
+      - id: ruff-check
+        args: ["--fix"]
+      - id: ruff-format
