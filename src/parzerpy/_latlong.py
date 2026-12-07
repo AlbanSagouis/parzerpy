@@ -5,12 +5,15 @@ over the input. Messages are the same as in parzer 0.6.2 so that the tests can
 compare them with the R package.
 """
 
+import contextlib
+import contextvars
 import functools
 import math
 import os
 import re
 import string
 import warnings
+from collections.abc import Iterator
 
 _KEPT = frozenset(string.ascii_letters + string.digits + ".,' -") - frozenset("dgDG")
 _ASCII_TABLE = {i: chr(i) if chr(i) in _KEPT else "'" for i in range(128)}
@@ -36,8 +39,32 @@ _INVERT_HINT = "\n  check that you did not invert lon and lat"
 _PACKAGE_DIR = (os.path.dirname(__file__),)
 
 
+# A ContextVar belongs to one thread (or one async task), unlike the global
+# warnings filters, so quiet() in one thread never hides warnings in another.
+_QUIET = contextvars.ContextVar("parzerpy_quiet", default=False)
+
+
 def _warn(message: str) -> None:
+    if _QUIET.get():
+        return
     warnings.warn(message, UserWarning, skip_file_prefixes=_PACKAGE_DIR)
+
+
+@contextlib.contextmanager
+def quiet() -> Iterator[None]:
+    """Give no warnings inside the block, in this thread only.
+
+    Examples
+    --------
+    >>> with quiet():
+    ...     convert_lat("abc")
+    nan
+    """
+    token = _QUIET.set(True)
+    try:
+        yield
+    finally:
+        _QUIET.reset(token)
 
 
 def scrub(text: str) -> str:

@@ -2,8 +2,8 @@
 
 import math
 import re
-import warnings
 from collections.abc import Iterable
+from typing import NamedTuple
 
 from parzerpy import _format, _latlong
 
@@ -29,6 +29,38 @@ def _cut(text: str) -> tuple[str, str] | None:
         return None
     first, _, second = text.partition(sep)
     return first, second
+
+
+class _Row(NamedTuple):
+    """What the cut and the letters say about one string, before any parsing."""
+
+    lat_text: str | None  # None: nothing to parse
+    lon_text: str | None
+    lat_first: bool
+    can_swap: bool  # no direction letters: both orders fit
+    why: str | None  # the reason for nan, None when there is none
+
+
+def _plan(original: str | None, *, order: str) -> _Row:
+    """Cut one string and say which half is the latitude (no parsing yet)."""
+    text = _latlong.scrub("" if original is None else original)
+    halves = _cut(text)
+    if halves is None:
+        # None, "" and blank strings give nan without a warning
+        why = "could not split into latitude and longitude" if text else None
+        return _Row(None, None, True, False, why)
+    first, second = halves
+    lat_first, why, can_swap = _format.pick_order(
+        ns1=bool(_NS.search(first)),
+        ew1=bool(_EW.search(first)),
+        ns2=bool(_NS.search(second)),
+        ew2=bool(_EW.search(second)),
+        order=order,
+    )
+    if why is not None:
+        return _Row(None, None, lat_first, can_swap, why)
+    lat_text, lon_text = (first, second) if lat_first else (second, first)
+    return _Row(lat_text.strip(), lon_text.strip(), lat_first, can_swap, None)
 
 
 def _items(llstr: object) -> tuple[list[str | None], bool]:
@@ -117,51 +149,30 @@ def parse_llstr(
         if is_one:
             return {"lat": res["lat"][0], "lon": res["lon"][0]}
         return res
-    n = len(originals)
-    lat = [math.nan] * n
-    lon = [math.nan] * n
-    why: list[str | None] = [None] * n
-    lat_first = [True] * n
-    can_swap = [False] * n
-    lat_half = [""] * n
-    lon_half = [""] * n
-    todo = []
-    for i, original in enumerate(originals):
-        text = _latlong.scrub("" if original is None else original)
-        halves = _cut(text)
-        if halves is None:
-            # None, "" and blank strings give NaN without a warning
-            if text:
-                why[i] = "could not split into latitude and longitude"
-            continue
-        first, second = halves
-        lat_first[i], why[i], can_swap[i] = _format.pick_order(
-            ns1=bool(_NS.search(first)),
-            ew1=bool(_EW.search(first)),
-            ns2=bool(_NS.search(second)),
-            ew2=bool(_EW.search(second)),
-            order=order,
-        )
-        if why[i] is not None:
-            continue
-        lat_half[i], lon_half[i] = (first, second) if lat_first[i] else (second, first)
-        lat_half[i], lon_half[i] = lat_half[i].strip(), lon_half[i].strip()
-        todo.append(i)
+    rows = [_plan(original, order=order) for original in originals]
+    todo = [i for i, row in enumerate(rows) if row.lat_text is not None]
+    lat = [math.nan] * len(rows)
+    lon = [math.nan] * len(rows)
     # all latitudes, then all longitudes, as parzer does: same order of warnings
     for i in todo:
-        lat[i] = _latlong.convert_lat(lat_half[i])
+        lat[i] = _latlong.convert_lat(rows[i].lat_text)
     for i in todo:
-        lon[i] = _latlong.convert_lon(lon_half[i])
-    # a latitude out of range that is a valid longitude. Only rows with a NaN
-    # latitude are parsed again; their warnings were given by convert_lat().
-    maybe = [i for i in todo if math.isnan(lat[i]) and can_swap[i]]
-    with warnings.catch_warnings(action="ignore"):
-        as_lon = [_latlong.convert_lon(lat_half[i]) for i in maybe]
-    for i, value in zip(maybe, as_lon, strict=True):
-        # above 90: the latitude failed for its range, not for another reason
-        if abs(value) > 90:
-            lon[i] = math.nan
-            why[i] = _format.swap_why(lat_first=lat_first[i])
+        lon[i] = _latlong.convert_lon(rows[i].lon_text)
+    # A latitude out of range that is a valid longitude. Only rows with a nan
+    # latitude and no letters are read again; convert_lat() already warned.
+    # Above 90: the latitude failed for its range, not for another reason.
+    with _latlong.quiet():
+        swapped = [
+            i
+            for i in todo
+            if math.isnan(lat[i])
+            and rows[i].can_swap
+            and abs(_latlong.convert_lon(rows[i].lat_text)) > 90
+        ]
+    why = [row.why for row in rows]
+    for i in swapped:
+        lon[i] = math.nan
+        why[i] = _format.swap_why(lat_first=rows[i].lat_first)
     for original, reason in zip(originals, why, strict=True):
         if reason is not None:
             _latlong._warn(f"{reason}, got: {original}")
