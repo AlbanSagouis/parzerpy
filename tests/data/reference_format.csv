@@ -1,0 +1,478 @@
+"fn","type","input","format","order","value","value_lon","warning"
+"parse_lat","character","512839N","DDMMSSH","","51.477499999999999","",""
+"parse_lat","character","4556.98735","DDMM.mmmmm","","45.949789166666669","",""
+"parse_lat","character","4556.98735","DDMM.m","","45.949789166666669","",""
+"parse_lat","character","4556.9","DDMM.m","","45.948333333333331","",""
+"parse_lat","character","N455698735","HDDMMmmmmm","","45.949789166666669","",""
+"parse_lat","character","2343 56N","DDMM SSH","","23.732222222222219","",""
+"parse_lat","character","23 4356N","DD MMSSH","","23.732222222222219","",""
+"parse_lat","character","23   4356N","DD MMSSH","","23.732222222222219","",""
+"parse_lat","character","2343.5N","DDMM.mH","","23.725000000000001","",""
+"parse_lat","character","45N54.2356","DDHMM.m","","45.903926666666663","",""
+"parse_lat","character","s4530","HDDMM","","-45.5","",""
+"parse_lat","character","40°25'06""N","DD°MM'SS""H","","40.418333333333329","",""
+"parse_lat","character","40:25:06","DD:MM:SS","","40.418333333333329","",""
+"parse_lat","character","40.25","DD.MM","","40.416666666666664","",""
+"parse_lat","character","45.5","DD.d","","45.5","",""
+"parse_lat","character","-4530","DDMM","","-45.5","",""
+"parse_lat","character","−4530","DDMM","","-45.5","",""
+"parse_lat","character","- 4530","DDMM","","-45.5","",""
+"parse_lat","character","-45S","DDH","","-45","",""
+"parse_lat","character","+45S","DDH","","-45","",""
+"parse_lat","character","-45N","DDH","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""-45N"": minus sign and direction letter disagree"
+"parse_lat","character","- 45N","DDH","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""- 45N"": minus sign and direction letter disagree"
+"parse_lat","character","45E","DDH","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""45E"": direction letter must be N or S"
+"parse_lat","character","4530","DDMMDD MM","","45.5","",""
+"parse_lat","character","45 30","DDMMDD MM","","45.5","",""
+"parse_lat","character","453","DDMM","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""453"": does not match format"
+"parse_lat","character","45 03 02N","DD MM SSHD MM SSH","","45.050555555555555","",""
+"parse_lat","character","5 03 02N","DD MM SSHD MM SSH","","5.0505555555555555","",""
+"parse_lat","character","5°3'2""N","DD°MM'SS""H","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""5°3'2\""N"": does not match format"
+"parse_lat","character","4575","DDMM","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""4575"": minutes or seconds not within 0/60 range"
+"parse_lat","character","9000S","DDMMH","","-90","",""
+"parse_lat","character","9130","DDMM","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""9130"": not within -90/90 range"
+"parse_lon","character","0002741W","DDDMMSSH","","-0.4613888888888889","",""
+"parse_lon","character","1452741E","DDDMMSSH","","145.46138888888888","",""
+"parse_lon","character","01045.5W","DDDMM.mH","","-10.758333333333333","",""
+"parse_lon","character","01045.12345W","DDDMM.mH","","-10.752057499999999","",""
+"parse_lon","character","W0104512345","HDDDMMmmmmm","","-10.752057499999999","",""
+"parse_lon","character","E0451530","HDDDMMSS","","45.258333333333333","",""
+"parse_lon","character","0451530e","DDDMMSSH","","45.258333333333333","",""
+"parse_lon","character","045E15.5","DDDHMM.m","","45.258333333333333","",""
+"parse_lon","character","07443 56W","DDDMM SSH","","-74.732222222222219","",""
+"parse_lon","character","074 3056W","DDD MMSSH","","-74.515555555555551","",""
+"parse_lon","character","074   3056W","DDD MMSSH","","-74.515555555555551","",""
+"parse_lon","character","074°30'56""W","DDD°MM'SS""H","","-74.515555555555551","",""
+"parse_lon","character","074:30:56","DDD:MM:SS","","74.515555555555551","",""
+"parse_lon","character","120.5","DDD.d","","120.5","",""
+"parse_lon","character","-0743056","DDDMMSS","","-74.515555555555551","",""
+"parse_lon","character","−0743056","DDDMMSS","","-74.515555555555551","",""
+"parse_lon","character","- 0743056","DDDMMSS","","-74.515555555555551","",""
+"parse_lon","character","-074W","DDDH","","-74","",""
+"parse_lon","character","+074W","DDDH","","-74","",""
+"parse_lon","character","-074E","DDDH","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""-074E"": minus sign and direction letter disagree"
+"parse_lon","character","- 074E","DDDH","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""- 074E"": minus sign and direction letter disagree"
+"parse_lon","character","074N","DDDH","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""074N"": direction letter must be E or W"
+"parse_lon","character","0743056W","DDDMMSSHDDD MM SSH","","-74.515555555555551","",""
+"parse_lon","character","074 30 56W","DDDMMSSHDDD MM SSH","","-74.515555555555551","",""
+"parse_lon","character","74 30 56W","DDD MM SSHDD MM SSHD MM SSH","","-74.515555555555551","",""
+"parse_lon","character","7 30 56W","DDD MM SSHDD MM SSHD MM SSH","","-7.5155555555555553","",""
+"parse_lon","character","74 30 56W","DDD MM SSH","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""74 30 56W"": does not match format"
+"parse_lon","character","0747530W","DDDMMSSH","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""0747530W"": minutes or seconds not within 0/60 range"
+"parse_lon","character","1800000W","DDDMMSSH","","-180","",""
+"parse_lon","character","1800001W","DDDMMSSH","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""1800001W"": not within -180/360 range"
+"parse_lon","character","18030W","DDDMMH","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""18030W"": not within -180/360 range"
+"parse_lon","character","3600000E","DDDMMSSH","","360","",""
+"parse_lon","character","3600001E","DDDMMSSH","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""3600001E"": not within -180/360 range"
+"parse_lat","character","05","DD","","5","",""
+"parse_lat","character","5","DD","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""5"": does not match format"
+"parse_lon","numeric","2741","DDDMMSS","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""2741"": does not match format"
+"parse_lon","character","0002741","DDDMMSS","","0.4613888888888889","",""
+"parse_lon","numeric","14527410.5","DDDMMSSD.d","","145.461388888888880.5","",""
+"parse_lat","numeric","453045.5","DDMMDD.d","","45.545.5","",""
+"parse_lat","character","4556987","DDMMmmm","","45.949783333333336","",""
+"parse_lat","character","4530","DDX","","","","ERROR: invalid format ""DDX"": unknown letter X, use only D, M, S, d, m, s and H"
+"parse_lat","character","4556.94556.98735","DDMM.m","","45.94833333333333145.949789166666669","",""
+"parse_lat","character","-45S+45S","DDH","","-45-45","",""
+"parse_lat","numeric","4530","DDMM","","45.5","",""
+"parse_lat","character","453045 30N4530","DDMMDD MMHDDMM","","45.545.545.5","",""
+"parse_lat","character","45 03 02N5 03 02N","DD MM SSHD MM SSH","","45.0505555555555555.0505555555555555","",""
+"parse_lat","character","-45N45E4575","DDHDDMM","","NANANA","","NA for 3 value(s) that could not be read with `format`:
+  ""-45N"": minus sign and direction letter disagree
+  ""45E"": direction letter must be N or S
+  ""4575"": minutes or seconds not within 0/60 range"
+"parse_lon","character","0002741W000 27 41W","DDDMMSSHDDD MM SSH","","-0.4613888888888889-0.4613888888888889","",""
+"parse_lon","character","074 30 56W74 30 56W7 30 56W","DDD MM SSHDD MM SSHD MM SSH","","-74.515555555555551-74.515555555555551-7.5155555555555553","",""
+"parse_lon","character","045N18030W","DDDHDDDMMH","","NANA","","NA for 2 value(s) that could not be read with `format`:
+  ""045N"": direction letter must be E or W
+  ""18030W"": not within -180/360 range"
+"parse_lat","character","  512839N	","DDMMSSH","","51.477499999999999","",""
+"parse_lat","character","45	30","DD MM","","45.5","",""
+"parse_lat","character","4530","DD MM","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""4530"": does not match format"
+"parse_lat","character","40° 25' 06"" N","DD° MM' SS"" H","","40.418333333333329","",""
+"parse_lat","character","4530","DD MM","","45.5","",""
+"parse_lat","character","45 30","DD MM","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""45 30"": does not match format"
+"parse_lat","character","45　30","DD MM","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""45　30"": does not match format"
+"parse_lat","character","- 45","DD","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""- 45"": does not match format"
+"parse_lat","character","+45","DD","","-45","",""
+"parse_lat","character","45","DD ","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""45"": does not match format"
+"parse_lat","character","45 ","DD","","45","",""
+"parse_lat","character","4 5","DD","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""4 5"": does not match format"
+"parse_lat","character","N 45","HDD","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""N 45"": does not match format"
+"parse_lat","character","40x25","DD.MM","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""40x25"": does not match format"
+"parse_lat","character","(45)","(DD)","","45","",""
+"parse_lat","character","[45]","[DD]","","45","",""
+"parse_lat","character","{45}","{DD}","","45","",""
+"parse_lat","character","45*","DD*","","45","",""
+"parse_lat","character","45?","DD?","","45","",""
+"parse_lat","character","45|","DD|","","45","",""
+"parse_lat","character","45+30","DD+MM","","45.5","",""
+"parse_lat","character","45^30$","DD^MM$","","45.5","",""
+"parse_lat","character","45\30","DD\MM","","45.5","",""
+"parse_lat","character","40d25","DD°MM","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""40d25"": does not match format"
+"parse_lat","character","40°25","DD°MM","","40.416666666666664","",""
+"parse_lat","character","45.5","DDMM","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""45.5"": does not match format"
+"parse_lat","character","４５","DD","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""４５"": does not match format"
+"parse_lat","character","٣45","DD","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""٣45"": does not match format"
+"parse_lat","character","N45569873","HDDMMmmmmm","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""N45569873"": does not match format"
+"parse_lat","character","N4556987350","HDDMMmmmmm","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""N4556987350"": does not match format"
+"parse_lat","character","4556.","DDMM.m","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""4556."": does not match format"
+"parse_lat","character","45123","DDddd","","45.122999999999998","",""
+"parse_lat","character","45.123456789","DD.d","","45.123456789000002","",""
+"parse_lat","character","403025.5N","DDMMSS.sH","","40.507083333333334","",""
+"parse_lat","character","40302555N","DDMMSSssH","","40.507097222222221","",""
+"parse_lat","character","4559.999","DDMM.m","","45.999983333333333","",""
+"parse_lat","character","45.5","DD.dd","","45.5","",""
+"parse_lat","character","45.55","DD.dd","","45.549999999999997","",""
+"parse_lat","character","45.5.5","DD.d.d","","","","ERROR: invalid format ""DD.d.d"": only the last of D, M and S can have decimal digits (d, m, s)"
+"parse_lat","character","4560","DDMM","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""4560"": minutes or seconds not within 0/60 range"
+"parse_lat","character","453060","DDMMSS","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""453060"": minutes or seconds not within 0/60 range"
+"parse_lat","character","9000","DDMM","","90","",""
+"parse_lat","character","-9000","DDMM","","-90","",""
+"parse_lat","character","9001","DDMM","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""9001"": not within -90/90 range"
+"parse_lon","character","180W","DDDH","","-180","",""
+"parse_lon","character","18001W","DDDMMH","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""18001W"": not within -180/360 range"
+"parse_lon","character","360E","DDDH","","360","",""
+"parse_lon","character","36001E","DDDMMH","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""36001E"": not within -180/360 range"
+"parse_lat","character","045","DDD","","45","",""
+"parse_lat","character","9999","DDDD","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""9999"": not within -90/90 range"
+"parse_lat","character","9999999999999999999999","DDDDDDDDDDDDDDDDDDDDDD","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""9999999999999999999999"": not within -90/90 range"
+"parse_lat","character","+4530","DDMM","","45.5","",""
+"parse_lat","character","–4530","DDMM","","-45.5","",""
+"parse_lat","character","—4530","DDMM","","-45.5","",""
+"parse_lat","character","−45S","DDH","","-45","",""
+"parse_lat","character","−45N","DDH","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""−45N"": minus sign and direction letter disagree"
+"parse_lat","character","+45N","DDH","","45","",""
+"parse_lat","character","N-45","HDD","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""N-45"": minus sign and direction letter disagree"
+"parse_lat","character","S-45","HDD","","-45","",""
+"parse_lat","character","N -45","H DD","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""N -45"": minus sign and direction letter disagree"
+"parse_lat","character","S -45","H DD","","-45","",""
+"parse_lat","character","-N45","HDD","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""-N45"": does not match format"
+"parse_lat","character","--45","DD","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""--45"": does not match format"
+"parse_lat","character","45-","DD","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""45-"": does not match format"
+"parse_lat","character","45n","DDH","","45","",""
+"parse_lat","character","45w","DDH","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""45w"": direction letter must be N or S"
+"parse_lon","character","45w","DDH","","-45","",""
+"parse_lon","character","045e","DDDH","","45","",""
+"parse_lon","character","-045E","DDDH","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""-045E"": minus sign and direction letter disagree"
+"parse_lon","character","-045W","DDDH","","-45","",""
+"parse_lat","character","45W","DDH","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""45W"": direction letter must be N or S"
+"parse_lon","character","45n","DDH","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""45n"": direction letter must be E or W"
+"parse_lat","character","45X","DDH","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""45X"": does not match format"
+"parse_lat","character","45E45w","DDH","","NANA","","NA for 2 value(s) that could not be read with `format`:
+  ""45E"": direction letter must be N or S
+  ""45w"": direction letter must be N or S"
+"parse_lon","character","045s","DDDH","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""045s"": direction letter must be E or W"
+"parse_lat","character","- 45.5-45.5+ 45.5− 45.5	- 45.5","DD.d","","-45.5-45.545.5-45.5-45.5","",""
+"parse_lat","character","– 45.5—  45.5-	45.5- 45.5 ","DD.d","","-45.5-45.5-45.5-45.5","",""
+"parse_lat","character","-- 45.5- +45.5+ -45.5","DD.d","","NANANA","","NA for 3 value(s) that could not be read with `format`:
+  ""-- 45.5"": does not match format
+  ""- +45.5"": does not match format
+  ""+ -45.5"": does not match format"
+"parse_lat","character","- 45 30","DD MM","","-45.5","",""
+"parse_lat","character","(- 45.5)","(DD.d)","","-45.5","",""
+"parse_lon","character","- 120","DDD","","-120","",""
+"parse_lat","character","S - 45","H DD","","-45","",""
+"parse_lon","character","W - 120","H DDD","","-120","",""
+"parse_lat","character","N - 45","H DD","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""N - 45"": minus sign and direction letter disagree"
+"parse_lon","character","E − 120","H DDD","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""E − 120"": minus sign and direction letter disagree"
+"parse_lat","character","- 45<NA>","DD","","-45NANA","",""
+"parse_lat","character","- 45 30 15-45 30 15S 45 30 15","DD MM SSH DD MM SS","","-45.50416666666667-45.50416666666667-45.50416666666667","",""
+"parse_lat","character","<NA>","DDMM","","NA","",""
+"parse_lat","character","","DDMM","","NA","",""
+"parse_lat","character","   ","DDMM","","NA","",""
+"parse_lat","character","4530<NA>","DDMM","","45.5NA","",""
+"parse_lat","character","453453045.5<NA>","DDMM","","NA45.5NANANA","","NA for 2 value(s) that could not be read with `format`:
+  ""453"": does not match format
+  ""45.5"": does not match format"
+"parse_lat","character","<NA><NA>","DDMM","","NANA","",""
+"parse_lon","numeric","NA","DDDH","","NA","",""
+"parse_lat","numeric","4530NANaN","DDMM","","45.5NANA","",""
+"parse_lat","numeric","-4530","DDMM","","-45.5","",""
+"parse_lat","numeric","4556.9873500000003","DDMM.m","","45.949789166666669","",""
+"parse_lon","numeric","120431.5","DDDMMD.d","","120.716666666666671.5","",""
+"parse_lat","numeric","1.0000000000000001e-05","D.ddddd","","1.0000000000000001e-05","",""
+"parse_lon","character","1234","DDMMDDDM","","12.566666666666666","",""
+"parse_lon","character","1234","DDDMDDMM","","123.06666666666666","",""
+"parse_lat","character","4575","DDMMDDMm","","NA","","NA for 1 value(s) that could not be read with `format`:
+  ""4575"": minutes or seconds not within 0/60 range"
+"parse_lat","character","4575","DDMmDDMM","","45.125","",""
+"parse_lat","character","91304575453","DDMM","","NANANA","","NA for 3 value(s) that could not be read with `format`:
+  ""9130"": not within -90/90 range
+  ""4575"": minutes or seconds not within 0/60 range
+  ""453"": does not match format"
+"parse_lat","character","12345678910","DDMM","","NANANANANANANANANANA","","NA for 10 value(s) that could not be read with `format`:
+  ""1"": does not match format
+  ""2"": does not match format
+  ""3"": does not match format
+  ""4"": does not match format
+  ""5"": does not match format
+  ""6"": does not match format
+  ""7"": does not match format
+  ""8"": does not match format
+  ""9"": does not match format
+  ""10"": does not match format"
+"parse_lat","character","1234567891011","DDMM","","NANANANANANANANANANANA","","NA for 11 value(s) that could not be read with `format`:
+  ""1"": does not match format
+  ""2"": does not match format
+  ""3"": does not match format
+  ""4"": does not match format
+  ""5"": does not match format
+  ""6"": does not match format
+  ""7"": does not match format
+  ""8"": does not match format
+  ""9"": does not match format
+  ""10"": does not match format
+  ... and 1 more"
+"parse_lat","character","123456789101112","DDMM","","NANANANANANANANANANANANA","","NA for 12 value(s) that could not be read with `format`:
+  ""1"": does not match format
+  ""2"": does not match format
+  ""3"": does not match format
+  ""4"": does not match format
+  ""5"": does not match format
+  ""6"": does not match format
+  ""7"": does not match format
+  ""8"": does not match format
+  ""9"": does not match format
+  ""10"": does not match format
+  ... and 2 more"
+"parse_lat","character","\a""bx
+y zé中 ​😀","DD","","NANANANANANANANANANANANA","","NA for 12 value(s) that could not be read with `format`:
+  ""\\"": does not match format
+  ""a\""b"": does not match format
+  ""x\ny"": does not match format
+  ""\001"": does not match format
+  "" z"": does not match format
+  ""é"": does not match format
+  ""中"": does not match format
+  ""\177"": does not match format
+  ""\u0085"": does not match format
+  ""\u2028"": does not match format
+  ... and 2 more"
+"parse_lat","character","a	b","DD","","NANA","","NA for 2 value(s) that could not be read with `format`:
+  ""a\tb"": does not match format
+  ""\a\b\f\v"": does not match format"
+"parse_lat","character","45x","DDDD.","","45NA","","NA for 1 value(s) that could not be read with `format`:
+  ""x"": does not match format"
+"parse_lat","character","4530","MM","","","","ERROR: invalid format ""MM"": D (degrees) is missing"
+"parse_lat","character","4530",".ddd","","","","ERROR: invalid format "".ddd"": D (degrees) is missing"
+"parse_lat","character","4530","dms","","","","ERROR: invalid format ""dms"": D (degrees) is missing"
+"parse_lat","character","4530","DDXX","","","","ERROR: invalid format ""DDXX"": unknown letter X, use only D, M, S, d, m, s and H"
+"parse_lat","character","4530","DDN","","","","ERROR: invalid format ""DDN"": unknown letter N, use only D, M, S, d, m, s and H"
+"parse_lat","character","4530","DDmmSS","","","","ERROR: invalid format ""DDmmSS"": m must come right after M, or after a ""."" that follows M"
+"parse_lat","character","4530","DDmm","","","","ERROR: invalid format ""DDmm"": m must come right after M, or after a ""."" that follows M"
+"parse_lat","character","4530","DD.mm","","","","ERROR: invalid format ""DD.mm"": m must come right after M, or after a ""."" that follows M"
+"parse_lat","character","4530","DDMMs","","","","ERROR: invalid format ""DDMMs"": s must come right after S, or after a ""."" that follows S"
+"parse_lat","character","4530","DDdMM","","","","ERROR: invalid format ""DDdMM"": only the last of D, M and S can have decimal digits (d, m, s)"
+"parse_lat","character","4530","DD.dMM","","","","ERROR: invalid format ""DD.dMM"": only the last of D, M and S can have decimal digits (d, m, s)"
+"parse_lat","character","4530","MMDD","","","","ERROR: invalid format ""MMDD"": D, M and S must come in this order"
+"parse_lat","character","4530","DDSSMM","","","","ERROR: invalid format ""DDSSMM"": D, M and S must come in this order"
+"parse_lat","character","4530","DDMMDD","","","","ERROR: invalid format ""DDMMDD"": D, M and S can each be used only once, as one block of letters"
+"parse_lat","character","4530","DD DD","","","","ERROR: invalid format ""DD DD"": D, M and S can each be used only once, as one block of letters"
+"parse_lat","character","4530","DDSS","","","","ERROR: invalid format ""DDSS"": S (seconds) needs M (minutes)"
+"parse_lat","character","4530","HDDH","","","","ERROR: invalid format ""HDDH"": more than one H"
+"parse_lat","character","4530","HHDD","","","","ERROR: invalid format ""HHDD"": more than one H"
+"parse_lat","character","4530","","","","","ERROR: invalid format """": D (degrees) is missing"
+"parse_lat","character","4530","DDXY","","","","ERROR: invalid format ""DDXY"": unknown letter X, Y, use only D, M, S, d, m, s and H"
+"parse_lat","character","4530","DDxX","","","","ERROR: invalid format ""DDxX"": unknown letter x, X, use only D, M, S, d, m, s and H"
+"parse_lat","character","4530","DD.m.m","","","","ERROR: invalid format ""DD.m.m"": m must come right after M, or after a ""."" that follows M"
+"parse_lat","character","4530","DDMM.dd","","","","ERROR: invalid format ""DDMM.dd"": d must come right after D, or after a ""."" that follows D"
+"parse_lat","character","4530","D.mm","","","","ERROR: invalid format ""D.mm"": m must come right after M, or after a ""."" that follows M"
+"parse_lat","character","4530","HHH","","","","ERROR: invalid format ""HHH"": D (degrees) is missing"
+"parse_lat","character","4530","dD","","","","ERROR: invalid format ""dD"": d must come right after D, or after a ""."" that follows D"
+"parse_lon","character","4530","DDMMXX","","","","ERROR: invalid format ""DDMMXX"": unknown letter X, use only D, M, S, d, m, s and H"
+"parse_lat","character","4530","DDMMMMDD","","","","ERROR: invalid format ""MMDD"": D, M and S must come in this order"
+"parse_lat","character","4530","<NA>","","","","ERROR: format must be one or more strings, without NA"
+"parse_lat","character","4530","DDMM<NA>","","","","ERROR: format must be one or more strings, without NA"
+"parse_llstr","character","512839N 0002741W","DDMMSSH DDDMMSSH","auto","51.477499999999999","-0.4613888888888889",""
+"parse_llstr","character","512839N0002741W","DDMMSSHDDDMMSSH","auto","51.477499999999999","-0.4613888888888889",""
+"parse_llstr","character","512839N/0002741W","DDMMSSH/DDDMMSSH","auto","51.477499999999999","-0.4613888888888889",""
+"parse_llstr","character","51°28'39""N 000°27'41""W","DD°MM'SS""H DDD°MM'SS""H","auto","51.477499999999999","-0.4613888888888889",""
+"parse_llstr","character","4556.98735N 01045.12345W","DDMM.mH DDDMM.mH","auto","45.949789166666669","-10.752057499999999",""
+"parse_llstr","character","4916.45,N,12311.12,W","DDMM.m,H,DDDMM.m,H","auto","49.274166666666666","-123.18533333333333",""
+"parse_llstr","character","N455698735W0104512345","HDDMMmmmmmHDDDMMmmmmm","auto","45.949789166666669","-10.752057499999999",""
+"parse_llstr","character","N4.9196E101.347","HD.ddddHDDD.ddd","auto","4.9196","101.34699999999999",""
+"parse_llstr","character","4.9196N101.347E","D.dHDDD.dH","auto","4.9196","101.34699999999999",""
+"parse_llstr","character","-45.5 -074.5","DD.d DDD.d","auto","-45.5","-74.5",""
+"parse_llstr","character","0002741W 512839N","DDDMMSSH DDMMSSH","auto","51.477499999999999","-0.4613888888888889",""
+"parse_llstr","character","E101.347N4.9196","HDDD.dHD.d","auto","4.9196","101.34699999999999",""
+"parse_llstr","character","101.347 4.9196","DDD.d D.d","lon_lat","4.9196","101.34699999999999",""
+"parse_llstr","character","101.347 4.9196","DDD.d D.d","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""101.347 4.9196"": latitude out of range but valid as a longitude, so longitude may come first: try order = ""lon_lat"""
+"parse_llstr","character","512839N 0002741W","DDMMSSH DDDMMSSH","lon_lat","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""512839N 0002741W"": direction letters do not fit order = ""lon_lat"""
+"parse_llstr","character","512839N 0002741N","DDMMSSH DDDMMSSH","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""512839N 0002741N"": direction letters contradict each other"
+"parse_llstr","character","517539N 0002741W","DDMMSSH DDDMMSSH","auto","NA","-0.4613888888888889","NA for 1 value(s) that could not be read with `format`:
+  ""517539N 0002741W"": latitude: minutes or seconds not within 0/60 range"
+"parse_llstr","character","512839N 1900000W","DDMMSSH DDDMMSSH","auto","51.477499999999999","NA","NA for 1 value(s) that could not be read with `format`:
+  ""512839N 1900000W"": longitude: not within -180/360 range"
+"parse_llstr","character","51 28 39N 000 27 41W","DDMMSSH DDDMMSSH","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""51 28 39N 000 27 41W"": does not match format"
+"parse_llstr","character","51 28 39N 000 27 41W","DDMMSSH DDDMMSSHDD MM SSH DDD MM SSH","auto","51.477499999999999","-0.4613888888888889",""
+"parse_llstr","character","512839N0002741W","DDMMSSH DDDMMSSHDDMMSSHDDDMMSSH","auto","51.477499999999999","-0.4613888888888889",""
+"parse_llstr","character","512839N 0002741W512839N0002741W51 28 39N 000 27 41W","DDMMSSH DDDMMSSHDDMMSSHDDDMMSSHDD MM SSH DDD MM SSH","auto","51.47749999999999951.47749999999999951.477499999999999","-0.4613888888888889-0.4613888888888889-0.4613888888888889",""
+"parse_llstr","character","517539N 0002741W512839N 0002741N","DDMMSSH DDDMMSSH","auto","NANA","-0.4613888888888889NA","NA for 2 value(s) that could not be read with `format`:
+  ""517539N 0002741W"": latitude: minutes or seconds not within 0/60 range
+  ""512839N 0002741N"": direction letters contradict each other"
+"parse_llstr","character","512839N 0002741W","DDMMSSH DDDMMSSH","lat_lon","51.477499999999999","-0.4613888888888889",""
+"parse_llstr","character","- 45 - 120","DD DDD","auto","-45","-120",""
+"parse_llstr","character","S - 45 W - 120S 45 W 120- 45 - 120","H DD H DDDDD DDD","auto","-45-45-45","-120-120-120",""
+"parse_llstr","character","N - 45 E - 120","H DD H DDD","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""N - 45 E - 120"": latitude: minus sign and direction letter disagree; longitude: minus sign and direction letter disagree"
+"parse_llstr","character","512839N 0002741W51 28 39N 000 27 41W517539N 0002741W512839N 1900000W917539N 1900000W512839N 0002741N<NA>  ","DDMMSSH DDDMMSSH","auto","51.477499999999999NANA51.477499999999999NANANANANA","-0.4613888888888889NA-0.4613888888888889NANANANANANA","NA for 5 value(s) that could not be read with `format`:
+  ""51 28 39N 000 27 41W"": does not match format
+  ""517539N 0002741W"": latitude: minutes or seconds not within 0/60 range
+  ""512839N 1900000W"": longitude: not within -180/360 range
+  ""917539N 1900000W"": latitude: minutes or seconds not within 0/60 range; longitude: not within -180/360 range
+  ""512839N 0002741N"": direction letters contradict each other"
+"parse_llstr","character","<NA>45 074","DD DDD","auto","NANA45","NANA74",""
+"parse_llstr","character","","DD DDD","auto","","",""
+"parse_llstr","character","  51°28'39""N 000°27'41""W ","DD°MM'SS""H DDD°MM'SS""H","auto","51.477499999999999","-0.4613888888888889",""
+"parse_llstr","character","51d28'39""N 000d27'41""W","DD°MM'SS""H DDD°MM'SS""H","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""51d28'39\""N 000d27'41\""W"": does not match format"
+"parse_llstr","character","-45.5 −074.5+45.5S 074.5W","DD.d DDD.dDD.dH DDD.dH","auto","-45.5-45.5","-74.5-74.5",""
+"parse_llstr","character","-45.5N 074.5W","DD.dH DDD.dH","auto","NA","-74.5","NA for 1 value(s) that could not be read with `format`:
+  ""-45.5N 074.5W"": latitude: minus sign and direction letter disagree"
+"parse_llstr","character","51 28 39N 000 27 41W512839N0002741W512839N 0002741W","DDMMSSH DDDMMSSHDDMMSSHDDDMMSSHDD MM SSH DDD MM SSH","auto","51.47749999999999951.47749999999999951.477499999999999","-0.4613888888888889-0.4613888888888889-0.4613888888888889",""
+"parse_llstr","character","4575 07430","DDMM DDDMMDDMm DDDMm","auto","NA","74.5","NA for 1 value(s) that could not be read with `format`:
+  ""4575 07430"": latitude: minutes or seconds not within 0/60 range"
+"parse_llstr","character","512839N 0002741W0002741W 512839N","DDMMSSH DDDMMSSHDDDMMSSH DDMMSSH","auto","51.47749999999999951.477499999999999","-0.4613888888888889-0.4613888888888889",""
+"parse_llstr","character","0002741W 512839","DDDMMSSH DDMMSS","auto","51.477499999999999","-0.4613888888888889",""
+"parse_llstr","character","45 074","DD DDD","auto","45","74",""
+"parse_llstr","character","074 45","DDD DD","lon_lat","45","74",""
+"parse_llstr","character","0002741W 512839N","DDDMMSSH DDMMSSH","lon_lat","51.477499999999999","-0.4613888888888889",""
+"parse_llstr","character","0002741W 512839N","DDDMMSSH DDMMSSH","lat_lon","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0002741W 512839N"": direction letters do not fit order = ""lat_lon"""
+"parse_llstr","character","512839N 0002741W","DDDMMSSH DDMMSSH","lon_lat","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""512839N 0002741W"": does not match format"
+"parse_llstr","character","917539N 1900000W","DDMMSSH DDDMMSSH","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""917539N 1900000W"": latitude: minutes or seconds not within 0/60 range; longitude: not within -180/360 range"
+"parse_llstr","character","45 074","DD DDD","lat_lon","45","74",""
+"parse_llstr","character","074 45","DDD DD","auto","74","45",""
+"parse_llstr","character","074 45","DDD DD","lat_lon","74","45",""
+"parse_llstr","character","-74.5 45.5","DDD.d DD.d","lon_lat","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-74.5 45.5"": does not match format"
+"parse_llstr","character","45.5N 74.5E","DD.dH DDD.dH","lon_lat","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45.5N 74.5E"": does not match format"
+"parse_llstr","character","45.5E 74.5N","DD.dH DDD.dH","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45.5E 74.5N"": does not match format"
+"parse_llstr","character","45.5E 74.5E","DD.dH DDD.dH","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45.5E 74.5E"": does not match format"
+"parse_llstr","character","45.5N 74.5N","DD.dH DDD.dH","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45.5N 74.5N"": does not match format"
+"parse_llstr","character","45.5N 74.5","DD.dH DDD.d","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45.5N 74.5"": does not match format"
+"parse_llstr","character","45.5 74.5W","DD.d DDD.dH","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45.5 74.5W"": does not match format"
+"parse_llstr","character","45.5 74.5W","DD.d DDD.dH","lon_lat","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45.5 74.5W"": does not match format"
+"parse_llstr","character","95.5 74.5","DD.d DDD.d","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""95.5 74.5"": does not match format"
+"parse_llstr","character","95.5 94.5","DD.d DDD.d","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""95.5 94.5"": does not match format"
+"parse_llstr","character","95.5 194.5","DD.d DDD.d","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""95.5 194.5"": latitude out of range but valid as a longitude, so longitude may come first: try order = ""lon_lat"""
+"parse_llstr","character","95.5N 74.5","DD.dH DDD.d","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""95.5N 74.5"": does not match format"
+"parse_llstr","character","74.5 95.5N","DDD.d DD.dH","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""74.5 95.5N"": does not match format"
+"parse_llstr","character","4575.5 07430","DDMM.m DDDMM","auto","NA","74.5","NA for 1 value(s) that could not be read with `format`:
+  ""4575.5 07430"": latitude: minutes or seconds not within 0/60 range"
+"parse_llstr","character","4575 07460","DDMM DDDMM","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""4575 07460"": latitude: minutes or seconds not within 0/60 range; longitude: minutes or seconds not within 0/60 range"
+"parse_llstr","character","45 30 074","DD MM DDD","auto","45.5","74",""
+"parse_llstr","character","45,074","DD,DDD","auto","45","74",""
+"parse_llstr","character","N45 W074","HDD HDDD","auto","45","-74",""
+"parse_llstr","character","N45W074","HDDHDDD","auto","45","-74",""
+"parse_llstr","character","45N074W","DDHDDDH","auto","45","-74",""
+"parse_llstr","character","N45074W","HDDDDDH","auto","","","ERROR: invalid format ""HDDDDDH"": a format for parse_llstr() needs exactly two D blocks, one for each coordinate"
+"parse_llstr","character","45N W074","DDH HDDD","auto","45","-74",""
+"parse_llstr","character","N45 074W","HDD DDDH","auto","45","-74",""
+"parse_llstr","character","N45.5 E 74.5","HDD.d H DDD.d","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""N45.5 E 74.5"": does not match format"
+"parse_llstr","character","45H 74","DDH DDD","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45H 74"": does not match format"
+"parse_llstr","character","45 74","DD DDD   ","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45 74"": does not match format"
+"parse_llstr","character","45    74","DD DDD","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45    74"": does not match format"
+"parse_llstr","character","45 74","DD  DDD","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45 74"": does not match format"
+"parse_llstr","character","45 074","DDMMSSH","auto","","","ERROR: invalid format ""DDMMSSH"": a format for parse_llstr() needs exactly two D blocks, one for each coordinate"
+"parse_llstr","character","45 074","DD DD DD","auto","","","ERROR: invalid format ""DD DD DD"": a format for parse_llstr() needs exactly two D blocks, one for each coordinate"
+"parse_llstr","character","45 074","MM SS","auto","","","ERROR: invalid format ""MM SS"": a format for parse_llstr() needs exactly two D blocks, one for each coordinate"
+"parse_llstr","character","45 074","HHDD DDD","auto","","","ERROR: invalid format ""HHDD DDD"", part ""HHDD "": more than one H"
+"parse_llstr","character","45 074","DDMMSSH DDDMMSSHH","auto","","","ERROR: invalid format ""DDMMSSH DDDMMSSHH"", part ""DDDMMSSHH"": more than one H"
+"parse_llstr","character","45 074","HDDHMM HDDD","auto","","","ERROR: invalid format ""HDDHMM HDDD"", part ""HDDHMM "": more than one H"
+"parse_llstr","character","45 074","DDX DDD","auto","","","ERROR: invalid format ""DDX DDD"", part ""DDX "": unknown letter X, use only D, M, S, d, m, s and H"
+"parse_llstr","character","45 074","DDmm DDD","auto","","","ERROR: invalid format ""DDmm DDD"", part ""DDmm "": m must come right after M, or after a ""."" that follows M"
+"parse_llstr","character","45 074","MMDD DDD","auto","","","ERROR: invalid format ""MMDD DDD"", part ""MMDD "": D, M and S must come in this order"
+"parse_llstr","character","45 074","DD DDDSS","auto","","","ERROR: invalid format ""DD DDDSS"", part ""DDDSS"": S (seconds) needs M (minutes)"
+"parse_llstr","character","45 074","","auto","","","ERROR: invalid format """": a format for parse_llstr() needs exactly two D blocks, one for each coordinate"
+"parse_llstr","character","45 074","DD","auto","","","ERROR: invalid format ""DD"": a format for parse_llstr() needs exactly two D blocks, one for each coordinate"
+"parse_llstr","character","45 074","DDMM DDMM DDMM","auto","","","ERROR: invalid format ""DDMM DDMM DDMM"": a format for parse_llstr() needs exactly two D blocks, one for each coordinate"
+"parse_llstr","character","45 074","DD DDD H","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45 074"": does not match format"
+"parse_llstr","character","45 074","DDMM.d DDD","auto","","","ERROR: invalid format ""DDMM.d DDD"", part ""DDMM.d "": d must come right after D, or after a ""."" that follows D"
+"parse_llstr","character","45 074","DDd DDDd","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45 074"": does not match format"
+"parse_llstr","character","45 074","DDdd DDD","auto","NA","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45 074"": does not match format"
+"parse_llstr","character","45 074","DD DDDDDMMSS","auto","","","ERROR: invalid format ""DDMMSS"": a format for parse_llstr() needs exactly two D blocks, one for each coordinate"
+"parse_llstr","character","45 074","<NA>","auto","","","ERROR: format must be one or more strings, without NA"
+"parse_llstr","character","45 074","DD DDD<NA>","auto","","","ERROR: format must be one or more strings, without NA"
+"parse_llstr","character","512839N","DDMMSSH","auto","","","ERROR: invalid format ""DDMMSSH"": a format for parse_llstr() needs exactly two D blocks, one for each coordinate"
