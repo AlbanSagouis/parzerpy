@@ -76,7 +76,10 @@ def _extract_numbers(text: str) -> list[float]:
     numbers = []
     for token in text.split():
         try:
-            numbers.append(float(token))
+            number = float(token)
+            if math.isinf(number):  # C++ stod throws on a number too big for a double
+                raise ValueError(token)
+            numbers.append(number)
         except ValueError:
             # a lone "-" or "." is a separator, anything with a digit is a bad number
             if _DIGIT.search(token):
