@@ -47,7 +47,11 @@ def _parse(
     else:
         values = x
     if format is None:
-        out = [convert(_latlong.scrub(_as_text(v, name=name))) for v in values]
+        scrub = _latlong.scrub
+        out = [
+            convert(scrub(v if isinstance(v, str) else _as_text(v, name=name)))
+            for v in values
+        ]
     else:
         out = _format.parse_with_format(
             [_as_text(v, name=name) for v in values], format=format, what=what

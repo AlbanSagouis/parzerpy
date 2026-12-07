@@ -5,6 +5,7 @@ over the input. Messages are the same as in parzer 0.6.2 so that the tests can
 compare them with the R package.
 """
 
+import functools
 import math
 import os
 import re
@@ -25,6 +26,7 @@ _PACKED = re.compile(pattern=r"(?<![0-9.])[0-9]{4,}")
 _BAD_LAT_LETTERS = re.compile(pattern="[abcdefghijklmopqrtuvwxyz]")
 _BAD_LON_LETTERS = re.compile(pattern="[abcdfghijklmnopqrstuvxyz]")
 
+_TOO_LONG = 300  # a double overflows with 309 digits
 _PACKED_HINT = (
     "\n  degrees, minutes and seconds may be packed together (e.g. DDMMSS):"
     " try the format argument of parse_lat() or parse_lon()"
@@ -72,9 +74,19 @@ def _packed_hint(text: str) -> str:
 
 
 def _extract_numbers(text: str) -> list[float]:
-    text = _INTERNAL_DASH.sub(" ", text.translate(_SEPARATORS))
+    text = text.translate(_SEPARATORS)
+    if "-" in text:
+        text = _INTERNAL_DASH.sub(" ", text)
+    tokens = text.split()
+    # fast path: every token is a number. A lone "-" or ".", or a number too big
+    # for a double (at least 309 digits), takes the slow path below.
+    if len(text) < _TOO_LONG:
+        try:
+            return [float(token) for token in tokens]
+        except ValueError:
+            pass
     numbers = []
-    for token in text.split():
+    for token in tokens:
         try:
             number = float(token)
             if math.isinf(number):  # C++ stod throws on a number too big for a double
@@ -95,18 +107,20 @@ def _to_decimal(numbers: list[float], original: str, sign: float) -> float:
     if n > 3:
         _warn(f"invalid format, more than 3 numeric slots, got: {original}")
         return math.nan
-    if any(not 0 <= x < 60 for x in numbers[1:]):
-        _warn(
-            "minutes or seconds not within 0/60 range, got: "
-            f"{original}{_packed_hint(original)}"
-        )
-        return math.nan
-    if any(x != math.floor(x) for x in numbers[:-1]):
-        _warn(
-            "only the last of degrees, minutes, seconds can be decimal, "
-            f"got: {original}"
-        )
-        return math.nan
+    for x in numbers[1:]:
+        if not 0 <= x < 60:
+            _warn(
+                "minutes or seconds not within 0/60 range, got: "
+                f"{original}{_packed_hint(original)}"
+            )
+            return math.nan
+    for x in numbers[:-1]:
+        if not x.is_integer():
+            _warn(
+                "only the last of degrees, minutes, seconds can be decimal, "
+                f"got: {original}"
+            )
+            return math.nan
     result = abs(numbers[0])
     if n >= 2:
         result += numbers[1] / 60.0
@@ -134,20 +148,22 @@ def _convert(
     if bad_letters.search(text):
         _warn(f"invalid direction letter, got: {text}")
         return math.nan
-    if sum(text.count(c) for c in letters) > 1:
+    positive, negative = letters
+    n_positive, n_negative = text.count(positive), text.count(negative)
+    if n_positive + n_negative > 1:
         _warn(f"invalid cardinal direction, got: {text}")
         return math.nan
-    letter = next((c for c in text if c in letters), "")
+    letter = positive if n_positive else negative if n_negative else ""
     minus = "-" in text[: first_digit.start()]
     numbers = _extract_numbers(text)
     # `letters` is "ns" or "ew": the first letter is positive, the second negative
     if not letter:
         sign = -1.0 if minus else 1.0
-    elif minus and letter == letters[0]:
+    elif minus and letter == positive:
         _warn(f"minus sign and direction letter disagree, got: {text}")
         return math.nan
     else:
-        sign = -1.0 if letter == letters[1] else 1.0
+        sign = -1.0 if letter == negative else 1.0
     result = _to_decimal(numbers, text, sign)
     if math.isnan(result) or lower <= result <= upper:
         return result
@@ -156,25 +172,20 @@ def _convert(
     return math.nan
 
 
-def convert_lat(text: str) -> float:
-    """Parse one scrubbed latitude string; `nan` and a warning if invalid."""
-    return _convert(
-        text,
-        letters="ns",
-        bad_letters=_BAD_LAT_LETTERS,
-        lower=-90,
-        upper=90,
-        out_of_range_hint=_INVERT_HINT,
-    )
-
-
-def convert_lon(text: str) -> float:
-    """Parse one scrubbed longitude string; `nan` and a warning if invalid."""
-    return _convert(
-        text,
-        letters="ew",
-        bad_letters=_BAD_LON_LETTERS,
-        lower=-180,
-        upper=360,
-        out_of_range_hint="",
-    )
+# one text in, one float out; `nan` and a warning if the text is invalid
+convert_lat = functools.partial(
+    _convert,
+    letters="ns",
+    bad_letters=_BAD_LAT_LETTERS,
+    lower=-90,
+    upper=90,
+    out_of_range_hint=_INVERT_HINT,
+)
+convert_lon = functools.partial(
+    _convert,
+    letters="ew",
+    bad_letters=_BAD_LON_LETTERS,
+    lower=-180,
+    upper=360,
+    out_of_range_hint="",
+)
