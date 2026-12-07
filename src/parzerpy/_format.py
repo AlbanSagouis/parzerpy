@@ -245,7 +245,7 @@ def check_format(
                 "format must be a str or a list of str, "
                 f"got an item of type {type(f).__name__}"
             )
-    return [compiler(f) for f in formats if isinstance(f, str)]
+    return [compiler(f) for f in formats]
 
 
 def _encode_string(text: str) -> str:
