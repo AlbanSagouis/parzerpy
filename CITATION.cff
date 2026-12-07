@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "parzerpy: Parse messy geographic coordinates"
+type: software
+authors:
+  - family-names: Chamberlain
+    given-names: Scott
+    orcid: "https://orcid.org/0000-0003-1444-9135"
+  - family-names: Sagouis
+    given-names: Alban
+    orcid: "https://orcid.org/0000-0002-3827-1063"
+license: MIT
+repository-code: "https://github.com/AlbanSagouis/parzerpy"
+url: "https://albansagouis.github.io/parzerpy/"
+abstract: >-
+  parzerpy parses messy geographic coordinates from text into decimal degrees.
+  It splits coordinates into degrees, minutes and seconds, finds the hemisphere,
+  and reads packed digits such as ICAO and NMEA with a format argument. It is a
+  pure Python port of the R package parzer 0.6.2 and has no dependencies.
+keywords:
+  - coordinates
+  - latitude
+  - longitude
+  - geography
+  - parsing
+  - DMS
+references:
+  - type: software
+    title: "parzer: Parse Messy Geographic Coordinates"
+    version: 0.6.2
+    license: MIT
+    url: "https://github.com/ropensci/parzer"
+    authors:
+      - family-names: Chamberlain
+        given-names: Scott
+      - family-names: Sagouis
+        given-names: Alban
