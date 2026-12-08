@@ -28,6 +28,10 @@ The tests compare it with parzer 0.6.2 on reference data made in R.
 - `parse_parts_lat()` and `parse_parts_lon()`: split a coordinate into degree,
   minute and second.
 - `pz_degree()`, `pz_minute()` and `pz_second()`: read one part of a coordinate.
+- `ParzerpyWarning`, the category of every warning of the package (a subclass of
+  `UserWarning`), to filter them with `warnings`.
+- `pandas.NA`, `pandas.NaT` and `decimal.Decimal` are read as missing values and
+  numbers.
 - Type hints (`py.typed`).
 
 ### Differences from parzer 0.6.2
