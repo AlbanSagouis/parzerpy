@@ -25,7 +25,8 @@
 "21","lat","4556.98735","DDMM.mmmmm","45.9497891666667",""
 "22","lon","-45.98739874W","","-45.98739874",""
 "23","lon","45W54.2356","","-45.9039266666667",""
-"24","lon","74E5423","","NA","invalid characters, got: 74e5423"
+"24","lon","74E5423","","NA","minutes or seconds not within 0/60 range, got: 74e5423
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format a"
 "25","pair","40°25'30""N, 74°0'21""W","","40.425 | -74.0058333333333",""
 "26","pair","74.5W, 45.5N","","45.5 | -74.5",""
 "27","pair","40.123°; 45W54.2356","","40.123 | -45.9039266666667",""

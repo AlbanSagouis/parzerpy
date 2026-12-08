@@ -1,5 +1,11 @@
 # parzer vs Python coordinate parsers: tested comparison
 
+> **Note (2026-12-08):** this research page was written for parzer 0.6.1. parzer 0.6.2
+> fixed the `74E54` problem below (`parse_lon("74E54")` gives 74.9; `74E5423` still gives
+> NA, with another message). `results_parzer.csv` was run again with 0.6.2 and parzerpy
+> matches it on all 35 inputs. The comparison for readers is
+> [`docs/comparison.md`](../../docs/comparison.md).
+
 Date: 2026-12-04. Every claim below comes from a test run unless it says "docs only".
 
 ## Setup

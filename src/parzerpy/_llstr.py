@@ -101,10 +101,19 @@ def parse_llstr(
         Numbers are not accepted (R: ``str`` must be character).
     format : str, list of str or None, optional
         None (the default) or one or more pair patterns, such as ``"DDMMSSH DDDMMSSH"``:
-        the two halves, written as in `parse_lat()` and `parse_lon()`, separated
-        by one space or one comma. With a format, the whole string is matched at
-        once, without the cleaning and cutting of the default path, and all the
-        strings that gave `nan` are listed in one warning.
+        the two halves, written as in `parse_lat()` and `parse_lon()`, one after
+        the other, with or without a separator (a space, a comma or another
+        character). The format is cut where the second block of D letters
+        starts, and each half is read on its own. The halves must be in the
+        order of the text: the number of D letters does not tell latitude from
+        longitude (`"DDD.d DD.d"` does not read `"101.347 4.9196"`), but the
+        letters N, S, E and W do. For both orders give two formats, such as
+        `["DDMMH DDDMMH", "DDDMMH DDMMH"]`. An H between the two halves belongs
+        to the first half, unless the first half has its own H before its
+        digits (`"DD HDDD"` and `"DDH HDDD"` are different layouts). With a
+        format, the whole string is matched at once, without the cleaning and
+        cutting of the default path, and all the strings that gave `nan` are
+        listed in one warning.
     order : {"auto", "lat_lon", "lon_lat"}, default "auto"
         Which coordinate comes first. With ``"auto"``, latitude comes first,
         unless the direction letters N, S, E and W only fit longitude first:

@@ -9,11 +9,11 @@ documentation only, it says so.
 ## Setup
 
 - 35 test inputs (`dev/comparison/inputs.csv` in the repository), each given to
-  parzerpy and to 7 other libraries. The `format` column is for parzerpy only.
+  parzerpy and to 6 other libraries. The `format` column is for parzerpy only.
   The other libraries got the raw text.
 - Python 3.13.14, wheels only. Versions: geopy 2.5.0, pygeodesy 26.11.11,
   lat-lon-parser 1.3.1, coordinate-parser 0.1.1, dms2dec 0.1, iso6709 0.1.5.
-- We first ran parzer 0.6.1 (R) on the 35 inputs. On 2026-12-07 we ran parzerpy
+- We first ran parzer 0.6.2 (R) on the 35 inputs. On 2026-12-08 we ran parzerpy
   on the same inputs (`dev/comparison/run_parzerpy.py`). It gave the same
   numbers and the same `nan` cases on all 35. The parzerpy column is that
   result. The warning texts differ in a few places.

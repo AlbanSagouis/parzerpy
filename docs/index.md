@@ -15,20 +15,21 @@ has no dependencies.
 
 ```
 
-A value that cannot be read gives `nan` and a warning. It never gives a wrong
-number silently, and one bad value does not stop the others.
+A value that cannot be read gives `nan` and a warning, and one bad value does not
+stop the others. Text with more than one possible meaning gets the reading of parzer:
+`45,5` is 45° 5′ (45.0833), not 45.5.
 
 ## Statement of need
 
 Coordinates in papers, field notes and old databases come in many forms:
 `45°30'N`, `N 45 30 36`, `74.5W, 45.5N`, `4530N`. Most parsers handle some of
 them, and some return a wrong number with no error. We ran 35 test inputs
-through parzerpy and 7 other Python libraries (see
+through parzerpy and 6 other Python libraries (see
 [Comparison](comparison.md) for the table, versions and date). What parzerpy
 does that the others did not do in this test:
 
-- It gave no silent wrong numbers. Wrong values came back without an error from
-  other libraries for a Unicode minus, `N -45`, a letter in the middle
+- On these 35 inputs it gave no silent wrong numbers. Wrong values came back
+  without an error from other libraries for a Unicode minus, `N -45`, a letter in the middle
   (`45W54.2356`), `40.25.30`, packed digits and mixed pairs.
 - It reads packed and fixed layouts with the `format` argument, such as NMEA
   (`4556.98735`) and packed pairs (`512839N0002741W`). No other library read
@@ -61,7 +62,7 @@ parzerpy needs Python 3.13 or newer.
 
 parzerpy is a port of [parzer](https://github.com/ropensci/parzer), an
 [rOpenSci](https://ropensci.org) package. parzer was created by Scott
-Chamberlain. Alban Sagouis maintains it and wrote this port. The results of
+Chamberlain. Alban Sagouis maintains it and this port. The results of
 parzerpy are tested against the results of parzer 0.6.2. See
 [Differences from the R package](differences-from-r.md) for what is not the same.
 

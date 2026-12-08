@@ -14,6 +14,7 @@ Parse messy geographic coordinates into decimal degrees.
 40.41833333333333
 >>> parzerpy.parse_lon("74W54")
 -74.9
+
 ```
 
 `parzerpy` is a Python port of the R package
@@ -24,11 +25,12 @@ as parzer 0.6.2, and the tests check this on about 5,000 cases.
 
 Coordinates in real data come in many forms: `45°30'N`, `N 45 30 36`, `45W54.2356`,
 `4556.98735`. Other Python parsers read some of these forms and return a wrong
-number for others, without an error. In our tests of six libraries
-(see the [comparison](https://github.com/AlbanSagouis/parzerpy/blob/main/dev/comparison/comparison.md)), `parzerpy` was the only one that:
+number for others, without an error. In our tests of six other libraries
+(see the [comparison](https://albansagouis.github.io/parzerpy/comparison.html)), `parzerpy` was the only one that:
 
-- never returned a wrong number for the forms we tried: it gives `nan` and a warning
-  instead,
+- returned no wrong number for the 35 inputs we tried: it gives `nan` and a warning
+  instead. It reads text the way parzer does, so an input that is unclear gets one
+  reading: `45,5` is 45° 5′ (45.0833), not 45.5,
 - read a hemisphere letter in the middle of the number (`45W54.2356`) with the right sign,
 - read NMEA coordinates (`4556.98735`) and packed pairs, when you give a `format`,
 - read a pair where one value is in degrees, minutes and seconds and the other is not.
@@ -63,6 +65,7 @@ a column of numbers.
 ['NW', 'SE']
 >>> parzerpy.parse_lat("512839N", format="DDMMSSH")        # packed digits
 51.4775
+
 ```
 
 Results with several values are dicts of lists, so `pandas.DataFrame(result)` gives a

@@ -72,8 +72,10 @@ NMEA gives degrees and decimal minutes.
 
 ## Pairs
 
-For `parse_llstr`, write the two halves with one space or one comma between
-them.
+For `parse_llstr`, write the two halves one after the other. A separator
+(a space, a comma or another character) is allowed, and the format is cut where
+the second block of D letters starts. Each half is read on its own, so one bad
+half does not change the other.
 
 ```pycon
 >>> parzerpy.parse_llstr("512839N 0002741W", format="DDMMSSH DDDMMSSH")
@@ -83,7 +85,29 @@ them.
 
 ```
 
+The halves must be in the order of the text. The number of D letters does not
+tell latitude from longitude, but the letters N, S, E and W do. To read both
+orders, give two formats:
+
+```pycon
+>>> parzerpy.parse_llstr(
+...     ["4530N 07430W", "07430W 4530N"], format=["DDMMH DDDMMH", "DDDMMH DDMMH"]
+... )
+{'lat': [45.5, 45.5], 'lon': [-74.5, -74.5]}
+
+```
+
+An `H` between the two halves belongs to the first half, unless the first half
+has its own `H` before its digits: `"DD HDDD"` puts the letter after the
+latitude, `"DDH HDDD"` and `"HDD HDDD"` give each half its own letter.
+
 ## Things to know
+
+- A sign written in the format takes the place of the sign of the value:
+  `parse_lon("-074.5", format="-DDD.d")` gives 74.5. The same happens in parzer.
+  Leave the sign out of the format, so that the value keeps its own.
+- A format that starts or ends with a space never matches, because the values are
+  trimmed before they are read. This is how parzer behaves too.
 
 - A value that does not match any format is `nan`. The values that failed are
   listed in one warning for the call, with the reason for each. They are not
