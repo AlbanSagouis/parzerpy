@@ -69,7 +69,7 @@ bad value, turn warnings into errors:
 ...     parzerpy.parse_lon("361")
 Traceback (most recent call last):
     ...
-UserWarning: not within -180/360 range, got: 361
+parzerpy.ParzerpyWarning: not within -180/360 range, got: 361
 
 ```
 

@@ -3,7 +3,8 @@
 import decimal
 import math
 import numbers
-from collections.abc import Callable, Iterable
+import sys
+from collections.abc import Callable, Iterable, Mapping, Set
 
 from parzerpy import _format, _latlong
 
@@ -12,20 +13,35 @@ def _as_text(value: object, *, name: str) -> str:
     """Text of one value, as parzer's `num_to_chr()`; missing values become ""."""
     if isinstance(value, str):
         return value
-    if value is None:
+    # pandas.NA and pandas.NaT are missing values, found without importing pandas
+    pandas = sys.modules.get("pandas")
+    if value is None or (
+        pandas is not None and (value is pandas.NA or value is pandas.NaT)
+    ):
         return ""
+    if isinstance(value, decimal.Decimal):
+        value = float(value)
     if isinstance(value, bool) or not isinstance(value, numbers.Real):
         raise TypeError(
             f"{name} must contain str, int, float or None, got {type(value).__name__}"
         )
-    if isinstance(value, numbers.Integral):
-        return str(int(value))
-    value = float(value)
+    try:
+        if isinstance(value, numbers.Integral):
+            return str(int(value))
+        value = float(value)
+    except (ValueError, OverflowError):
+        # more than 4300 digits for str(), or too big for a float: out of range
+        value = math.inf if value > 0 else -math.inf
     if math.isnan(value):
         return ""
+    if math.isinf(value):
+        return "Inf" if value > 0 else "-Inf"
+    value += 0.0  # -0.0 becomes 0.0: R writes -0 as "0"
     text = f"{value:.15g}"
+    if "e" not in text:
+        return text
     # the parser reads "1e-05" wrongly, so write small and large numbers in full
-    return format(decimal.Decimal(text), "f") if "e" in text else text
+    return f"{value:.0f}" if abs(value) >= 1 else format(decimal.Decimal(text), "f")
 
 
 def _parse(
@@ -36,13 +52,18 @@ def _parse(
     format: str | list[str] | None = None,
     what: str = "",
 ) -> float | list[float]:
-    one = isinstance(x, str | numbers.Real) or x is None
+    one = isinstance(x, str | numbers.Real | decimal.Decimal) or x is None
     if one:
         values: Iterable[object] = [x]
-    elif isinstance(x, bytes | bytearray) or not isinstance(x, Iterable):
+    elif (
+        isinstance(x, bytes | bytearray | memoryview | Set | Mapping)
+        or not isinstance(x, Iterable)
+        or getattr(x, "ndim", 1) != 1
+    ):
+        # a set has no order, a dict gives its keys, a 2-d table gives its labels
         raise TypeError(
-            f"{name} must be a str, a number or an iterable of them, "
-            f"got {type(x).__name__}"
+            f"{name} must be a str, a number or an ordered iterable of them "
+            f"(list, tuple, array, Series), got {type(x).__name__}"
         )
     else:
         values = x

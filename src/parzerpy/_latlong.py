@@ -36,7 +36,9 @@ _PACKED_HINT = (
 )
 _INVERT_HINT = "\n  check that you did not invert lon and lat"
 # skip the frames of this package, so a warning points at the user's call
-_PACKAGE_DIR = (os.path.dirname(__file__),)
+_PACKAGE_DIR = (os.path.join(os.path.dirname(__file__), ""),)  # "" adds the final "/"
+# parzer cuts the warnings of its C++ code at 1000 characters
+_MAX_MESSAGE = 1000
 
 
 # A ContextVar belongs to one thread (or one async task), unlike the global
@@ -44,10 +46,26 @@ _PACKAGE_DIR = (os.path.dirname(__file__),)
 _QUIET = contextvars.ContextVar("parzerpy_quiet", default=False)
 
 
-def _warn(message: str) -> None:
+class ParzerpyWarning(UserWarning):
+    """Category of every warning of parzerpy, to filter them with `warnings`.
+
+    Examples
+    --------
+    >>> import warnings
+    >>> import parzerpy
+    >>> with warnings.catch_warnings():
+    ...     warnings.simplefilter("ignore", category=parzerpy.ParzerpyWarning)
+    ...     parzerpy.parse_lat("abc")
+    nan
+    """
+
+
+def _warn(message: str, *, truncate: bool = True) -> None:
     if _QUIET.get():
         return
-    warnings.warn(message, UserWarning, skip_file_prefixes=_PACKAGE_DIR)
+    if truncate and len(message) > _MAX_MESSAGE:
+        message = message[:_MAX_MESSAGE] + " [... truncated]"
+    warnings.warn(message, ParzerpyWarning, skip_file_prefixes=_PACKAGE_DIR)
 
 
 @contextlib.contextmanager

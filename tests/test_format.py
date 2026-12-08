@@ -3,6 +3,7 @@
 import csv
 import math
 import pathlib
+import time
 import warnings
 
 import pytest
@@ -383,3 +384,34 @@ def test_parse_llstr_with_format_order_and_errors():
         _format.parse_llstr_with_format(["512839N"], format="DDMMSSH")
     with pytest.raises(ValueError, match="without NA"):
         _format.parse_llstr_with_format(["45 074"], format=[])
+
+
+def test_unprintable_characters_above_ffff_are_escaped_like_r():
+    backslash = chr(92)
+    # R writes backslash, U, then six hex digits between braces
+    assert _format._encode_string(chr(0x1FFFF)) == f'"{backslash}U{{01ffff}}"'
+    assert _format._encode_string(chr(0x10FFFF)) == f'"{backslash}U{{10ffff}}"'
+    assert _format._encode_string(chr(0xAD)) == '"' + chr(0xAD) + '"'  # printable
+
+
+def test_formats_without_an_order_are_rejected():
+    # with a set, the result would depend on the hash seed of the process
+    with pytest.raises(TypeError, match="format must be a str or a list of str"):
+        parzerpy.parse_lon("1230", format={"DDMM", "DDDM"})
+    with pytest.raises(TypeError, match="format must be a str or a list of str"):
+        parzerpy.parse_lon("1230", format={"DDMM": 1})
+    assert parzerpy.parse_lon("1230", format=("DDMM", "DDDM")) == 12.5
+
+
+def test_spaces_in_a_row_are_one_group_of_whitespace():
+    regex = _format.compile_format("DD    MM")["regex"]
+    assert regex.count("{4,}") == 1
+    assert parzerpy.parse_lat("45    30", format="DD    MM") == 45.5
+    assert parzerpy.parse_lat("45        30", format="DD    MM") == 45.5
+    with pytest.warns(UserWarning, match="does not match format"):
+        assert math.isnan(parzerpy.parse_lat("45   30", format="DD    MM"))
+    # many spaces next to each other used to take seconds when the text did not match
+    start = time.perf_counter()
+    with pytest.warns(UserWarning, match="does not match format"):
+        parzerpy.parse_lat("45" + " " * 300 + "x", format="DD    MM")
+    assert time.perf_counter() - start < 1.0

@@ -19,7 +19,7 @@ import re
 import string
 import typing
 import unicodedata
-from collections.abc import Callable, Iterable
+from collections.abc import Callable, Iterable, Mapping, Set
 
 from parzerpy import _latlong
 
@@ -165,6 +165,7 @@ def compile_format(format: str, *, label: str | None = None) -> _Compiled:
 
     groups: list[str] = []
     pieces: list[str] = []
+    n_spaces = 0
     for i, tok in enumerate(tokens):
         letter = first[i]
         if letter in _UNITS:
@@ -184,7 +185,14 @@ def compile_format(format: str, *, label: str | None = None) -> _Compiled:
             pieces.append("([NSEWnsew])")
             groups.append("H")
         elif tok == " ":
-            pieces.append(_WS + "+")
+            if i > 0 and tokens[i - 1] == " ":
+                # k spaces in a row are one [WS]{k,}: k separate [WS]+ take a time
+                # that grows as a power of k when the text does not match
+                n_spaces += 1
+                pieces[-1] = f"{_WS}{{{n_spaces},}}"
+            else:
+                n_spaces = 1
+                pieces.append(_WS + "+")
         else:
             # any other character matches itself
             pieces.append(re.escape(tok))
@@ -231,7 +239,10 @@ def check_format(
     """
     if isinstance(format, str):
         formats: list[object] = [format]
-    elif isinstance(format, Iterable) and not isinstance(format, bytes | bytearray):
+    elif isinstance(format, Iterable) and not isinstance(
+        format, bytes | bytearray | memoryview | Set | Mapping
+    ):
+        # a set has no order, and "first format that matches" needs one
         formats = list(format)
     else:
         raise TypeError(
@@ -258,7 +269,7 @@ def _encode_string(text: str) -> str:
         elif code < 32 or code == 127:
             out.append(f"\\{code:03o}")
         elif code >= 128 and unicodedata.category(char) in _NOT_PRINTABLE:
-            out.append(f"\\u{code:04x}" if code <= 0xFFFF else f"\\U{{{code:x}}}")
+            out.append(f"\\u{code:04x}" if code <= 0xFFFF else f"\\U{{{code:06x}}}")
         else:
             out.append(char)
     out.append('"')
@@ -291,9 +302,11 @@ def warn_unread(*, x: list[str], why: list[str | None]) -> None:
     lines = [f"  {_encode_string(x[i])}: {why[i]}" for i in bad]
     if len(lines) > _MAX_LISTED:
         lines = [*lines[:_MAX_LISTED], f"  ... and {len(lines) - _MAX_LISTED} more"]
+    # parzer writes this warning in R, which does not cut it
     _latlong._warn(
         f"NA for {len(bad)} value(s) that could not be read with `format`:\n"
-        + "\n".join(lines)
+        + "\n".join(lines),
+        truncate=False,
     )
 
 
