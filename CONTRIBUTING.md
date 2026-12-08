@@ -84,14 +84,16 @@ parzer 0.6.2.
   and an installed parzer 0.6.2. From the repository root:
 
   ```sh
-  PARZER_LIB=<library with parzer 0.6.2> PARZER_SRC=../parzer \
+  PARZER_LIB=<library with parzer 0.6.2> PARZER_SRC=<parzer source at 0.6.2> \
     Rscript --no-init-file dev/make_reference.R
   ```
 
   The other scripts (`make_reference_format.R`, `make_reference_hemisphere.R`,
   `make_reference_llstr.R`, `make_reference_lon_lat.R`,
   `make_reference_parts.R`) are run the same way. `PARZER_SRC` is a checkout
-  of the parzer source, whose tests are reused.
+  of the parzer source, whose tests are reused. Check out the commit of the
+  0.6.2 release: the main branch of parzer is newer (0.6.2.9000) and has test
+  cases that add rows the 0.6.2 package does not agree with.
 - **The R result is the source of truth.** If a test fails, change the Python
   code, not the CSV file. Never edit the CSV files by hand.
 - If parzerpy must give a different result than parzer (for example, because

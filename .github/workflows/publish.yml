@@ -6,11 +6,21 @@ name: publish
 
 on:
   push:
-    tags: ["v*"]
+    tags: ["v[0-9]*"]
+
+permissions: {}
 
 jobs:
+  test:
+    permissions:
+      contents: read
+    uses: ./.github/workflows/tests.yml
+
   build:
+    needs: test
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v7
         with:
@@ -23,7 +33,7 @@ jobs:
           path: dist/
 
   publish:
-    needs: build
+    needs: build # and so needs the tests
     runs-on: ubuntu-latest
     environment: pypi
     permissions:
