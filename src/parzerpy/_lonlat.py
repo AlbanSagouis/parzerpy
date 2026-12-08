@@ -1,5 +1,7 @@
 """Longitude and latitude together: a port of parzer's `parse_lon_lat()`."""
 
+from collections.abc import Iterator
+
 from parzerpy import _inputs, _latlong, _parse
 
 
@@ -56,6 +58,11 @@ def parse_lon_lat(
     ... )
     {'lon': -74.34166666666667, 'lat': 45.5}
     """
+    # a generator can be read once, and a format reads the values a second time
+    if isinstance(lon, Iterator):
+        lon = list(lon)
+    if isinstance(lat, Iterator):
+        lat = list(lat)
     lons, lats, is_one = _inputs._lint_inputs(lon=lon, lat=lat)
     if lon_format is None:
         out_lon = [_latlong.convert_lon(text) for text in lons]

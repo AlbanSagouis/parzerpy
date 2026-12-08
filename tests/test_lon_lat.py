@@ -111,3 +111,17 @@ def test_bad_inputs():
         parse(lon=[], lat="45")
     with pytest.raises(TypeError):
         parse("1", "2", "3")  # no third positional argument
+
+
+def test_generators_work_with_and_without_formats():
+    parse = parzerpy._lonlat.parse_lon_lat
+    expected = {"lon": [-74.34166666666667, 10.0], "lat": [45.5, 5.0]}
+    kwargs = {"lon_format": "DDDMMSSH", "lat_format": "DDMMH"}
+    lon = ["0742030W", "0100000E"]
+    lat = ["4530N", "0500N"]
+    assert parse(lon=lon, lat=lat, **kwargs) == expected
+    assert parse(lon=iter(lon), lat=iter(lat), **kwargs) == expected
+    assert parse(lon=(x for x in ["12", "10"]), lat=(x for x in ["4", "5"])) == {
+        "lon": [12.0, 10.0],
+        "lat": [4.0, 5.0],
+    }
