@@ -4,7 +4,7 @@ import decimal
 import math
 import numbers
 import sys
-from collections.abc import Callable, Iterable, Mapping, Set
+from collections.abc import Callable, Iterable, Mapping, Sequence, Set
 
 from parzerpy import _format, _latlong
 
@@ -49,7 +49,7 @@ def _parse(
     *,
     name: str,
     convert: Callable[[str], float],
-    format: str | list[str] | None = None,
+    format: str | Sequence[str] | None = None,
     what: str = "",
 ) -> float | list[float]:
     one = isinstance(x, str | numbers.Real | decimal.Decimal) or x is None
@@ -81,7 +81,7 @@ def _parse(
 
 
 def parse_lat(
-    lat: object, *, format: str | list[str] | None = None
+    lat: object, *, format: str | Sequence[str] | None = None
 ) -> float | list[float]:
     r"""Parse latitudes to decimal degrees.
 
@@ -222,7 +222,7 @@ def parse_lat(
 
 
 def parse_lon(
-    lon: object, *, format: str | list[str] | None = None
+    lon: object, *, format: str | Sequence[str] | None = None
 ) -> float | list[float]:
     r"""Parse longitudes to decimal degrees.
 

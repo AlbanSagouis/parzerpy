@@ -2,12 +2,13 @@
 
 import math
 import re
-from collections.abc import Iterable
-from typing import NamedTuple
+from collections.abc import Iterable, Sequence
+from typing import Literal, NamedTuple
 
 from parzerpy import _format, _latlong
 
 _ORDERS = ("auto", "lat_lon", "lon_lat")
+_Order = Literal["auto", "lat_lon", "lon_lat"]
 # scrub() keeps letters as typed: only N, S, E and W are direction letters, and
 # every E is the letter E, as in "45E30.5", even in "1.5e2"
 _NS = re.compile(pattern="[NSns]")
@@ -41,7 +42,7 @@ class _Row(NamedTuple):
     why: str | None  # the reason for nan, None when there is none
 
 
-def _plan(original: str | None, *, order: str) -> _Row:
+def _plan(original: str | None, *, order: _Order) -> _Row:
     """Cut one string and say which half is the latitude (no parsing yet)."""
     text = _latlong.scrub("" if original is None else original)
     halves = _cut(text)
@@ -80,7 +81,10 @@ def _items(llstr: object) -> tuple[list[str | None], bool]:
 
 
 def parse_llstr(
-    llstr: object, *, format: str | list[str] | None = None, order: str = "auto"
+    llstr: object,
+    *,
+    format: str | Sequence[str] | None = None,
+    order: _Order = "auto",
 ) -> dict[str, float] | dict[str, list[float]]:
     """Parse strings that hold a latitude and a longitude.
 

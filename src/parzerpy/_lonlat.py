@@ -1,6 +1,6 @@
 """Longitude and latitude together: a port of parzer's `parse_lon_lat()`."""
 
-from collections.abc import Iterator
+from collections.abc import Iterator, Sequence
 
 from parzerpy import _inputs, _latlong, _parse
 
@@ -13,8 +13,8 @@ def parse_lon_lat(
     lon: object,
     lat: object,
     *,
-    lon_format: str | list[str] | None = None,
-    lat_format: str | list[str] | None = None,
+    lon_format: str | Sequence[str] | None = None,
+    lat_format: str | Sequence[str] | None = None,
 ) -> dict[str, float] | dict[str, list[float]]:
     """Parse longitudes and latitudes to decimal degrees.
 

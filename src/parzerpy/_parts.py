@@ -142,7 +142,8 @@ def pz_degree(lon: object = None, *, lat: object = None) -> float | list[float]:
     Returns
     -------
     int or list of int
-        The ``"degree"`` part of `parse_parts_lon()` or `parse_parts_lat()`.
+        The ``"degree"`` part of `parse_parts_lon()` or `parse_parts_lat()`. A
+        value that cannot be parsed gives ``nan``.
 
     Raises
     ------
@@ -176,7 +177,8 @@ def pz_minute(lon: object = None, *, lat: object = None) -> float | list[float]:
     Returns
     -------
     int or list of int
-        The ``"minute"`` part of `parse_parts_lon()` or `parse_parts_lat()`.
+        The ``"minute"`` part of `parse_parts_lon()` or `parse_parts_lat()`. A
+        value that cannot be parsed gives ``nan``.
 
     Raises
     ------
