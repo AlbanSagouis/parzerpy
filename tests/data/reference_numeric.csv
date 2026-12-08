@@ -1,0 +1,1452 @@
+"fn","format","number","value","warning"
+"parse_lat","","0x0p+0","0",""
+"parse_lon","","0x0p+0","0",""
+"parse_hemisphere","","0x0p+0","NE",""
+"parse_lat","DD","0x0p+0","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0"": does not match format"
+"parse_lon","DD","0x0p+0","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0"": does not match format"
+"parse_lat","DDMM","0x0p+0","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0"": does not match format"
+"parse_lon","DDMM","0x0p+0","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0"": does not match format"
+"parse_lat","","-0x0p+0","0",""
+"parse_lon","","-0x0p+0","0",""
+"parse_hemisphere","","-0x0p+0","NE",""
+"parse_lat","DD","-0x0p+0","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0"": does not match format"
+"parse_lon","DD","-0x0p+0","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0"": does not match format"
+"parse_lat","DDMM","-0x0p+0","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0"": does not match format"
+"parse_lon","DDMM","-0x0p+0","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0"": does not match format"
+"parse_lat","","0x1.4f8b588e368f1p-17","1.0000000000000001e-05",""
+"parse_lon","","0x1.4f8b588e368f1p-17","1.0000000000000001e-05",""
+"parse_hemisphere","","0x1.4f8b588e368f1p-17","NE",""
+"parse_lat","DD","0x1.4f8b588e368f1p-17","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0.00001"": does not match format"
+"parse_lon","DD","0x1.4f8b588e368f1p-17","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0.00001"": does not match format"
+"parse_lat","DDMM","0x1.4f8b588e368f1p-17","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0.00001"": does not match format"
+"parse_lon","DDMM","0x1.4f8b588e368f1p-17","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0.00001"": does not match format"
+"parse_lat","","-0x1.4f8b588e368f1p-17","-1.0000000000000001e-05",""
+"parse_lon","","-0x1.4f8b588e368f1p-17","-1.0000000000000001e-05",""
+"parse_hemisphere","","-0x1.4f8b588e368f1p-17","SW",""
+"parse_lat","DD","-0x1.4f8b588e368f1p-17","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-0.00001"": does not match format"
+"parse_lon","DD","-0x1.4f8b588e368f1p-17","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-0.00001"": does not match format"
+"parse_lat","DDMM","-0x1.4f8b588e368f1p-17","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-0.00001"": does not match format"
+"parse_lon","DDMM","-0x1.4f8b588e368f1p-17","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-0.00001"": does not match format"
+"parse_lat","","0x1.79ca10c924223p-67","9.9999999999999995e-21",""
+"parse_lon","","0x1.79ca10c924223p-67","9.9999999999999995e-21",""
+"parse_hemisphere","","0x1.79ca10c924223p-67","NE",""
+"parse_lat","DD","0x1.79ca10c924223p-67","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0.00000000000000000001"": does not match format"
+"parse_lon","DD","0x1.79ca10c924223p-67","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0.00000000000000000001"": does not match format"
+"parse_lat","DDMM","0x1.79ca10c924223p-67","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0.00000000000000000001"": does not match format"
+"parse_lon","DDMM","0x1.79ca10c924223p-67","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0.00000000000000000001"": does not match format"
+"parse_lat","","-0x1.79ca10c924223p-67","-9.9999999999999995e-21",""
+"parse_lon","","-0x1.79ca10c924223p-67","-9.9999999999999995e-21",""
+"parse_hemisphere","","-0x1.79ca10c924223p-67","SW",""
+"parse_lat","DD","-0x1.79ca10c924223p-67","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-0.00000000000000000001"": does not match format"
+"parse_lon","DD","-0x1.79ca10c924223p-67","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-0.00000000000000000001"": does not match format"
+"parse_lat","DDMM","-0x1.79ca10c924223p-67","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-0.00000000000000000001"": does not match format"
+"parse_lon","DDMM","-0x1.79ca10c924223p-67","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-0.00000000000000000001"": does not match format"
+"parse_lat","","0x1.68p+5","45",""
+"parse_lon","","0x1.68p+5","45",""
+"parse_hemisphere","","0x1.68p+5","NE",""
+"parse_lat","DD","0x1.68p+5","45",""
+"parse_lon","DD","0x1.68p+5","45",""
+"parse_lat","DDMM","0x1.68p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45"": does not match format"
+"parse_lon","DDMM","0x1.68p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45"": does not match format"
+"parse_lat","","-0x1.68p+5","-45",""
+"parse_lon","","-0x1.68p+5","-45",""
+"parse_hemisphere","","-0x1.68p+5","SW",""
+"parse_lat","DD","-0x1.68p+5","-45",""
+"parse_lon","DD","-0x1.68p+5","-45",""
+"parse_lat","DDMM","-0x1.68p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-45"": does not match format"
+"parse_lon","DDMM","-0x1.68p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-45"": does not match format"
+"parse_lat","","0x1.6cp+5","45.5",""
+"parse_lon","","0x1.6cp+5","45.5",""
+"parse_hemisphere","","0x1.6cp+5","NE",""
+"parse_lat","DD","0x1.6cp+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45.5"": does not match format"
+"parse_lon","DD","0x1.6cp+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45.5"": does not match format"
+"parse_lat","DDMM","0x1.6cp+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45.5"": does not match format"
+"parse_lon","DDMM","0x1.6cp+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45.5"": does not match format"
+"parse_lat","","-0x1.6cp+5","-45.5",""
+"parse_lon","","-0x1.6cp+5","-45.5",""
+"parse_hemisphere","","-0x1.6cp+5","SW",""
+"parse_lat","DD","-0x1.6cp+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-45.5"": does not match format"
+"parse_lon","DD","-0x1.6cp+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-45.5"": does not match format"
+"parse_lat","DDMM","-0x1.6cp+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-45.5"": does not match format"
+"parse_lon","DDMM","-0x1.6cp+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-45.5"": does not match format"
+"parse_lat","","0x1.68p+6","90",""
+"parse_lon","","0x1.68p+6","90",""
+"parse_hemisphere","","0x1.68p+6","NE",""
+"parse_lat","DD","0x1.68p+6","90",""
+"parse_lon","DD","0x1.68p+6","90",""
+"parse_lat","DDMM","0x1.68p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""90"": does not match format"
+"parse_lon","DDMM","0x1.68p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""90"": does not match format"
+"parse_lat","","-0x1.68p+6","-90",""
+"parse_lon","","-0x1.68p+6","-90",""
+"parse_hemisphere","","-0x1.68p+6","SW",""
+"parse_lat","DD","-0x1.68p+6","-90",""
+"parse_lon","DD","-0x1.68p+6","-90",""
+"parse_lat","DDMM","-0x1.68p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-90"": does not match format"
+"parse_lon","DDMM","-0x1.68p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-90"": does not match format"
+"parse_lat","","0x1.6cp+6","NA","not within -90/90 range, got: 91
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.6cp+6","91",""
+"parse_hemisphere","","0x1.6cp+6","E","not within -90/90 range, got: 91
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.6cp+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""91"": not within -90/90 range"
+"parse_lon","DD","0x1.6cp+6","91",""
+"parse_lat","DDMM","0x1.6cp+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""91"": does not match format"
+"parse_lon","DDMM","0x1.6cp+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""91"": does not match format"
+"parse_lat","","-0x1.6cp+6","NA","not within -90/90 range, got: -91
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.6cp+6","-91",""
+"parse_hemisphere","","-0x1.6cp+6","W","not within -90/90 range, got: -91
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.6cp+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-91"": not within -90/90 range"
+"parse_lon","DD","-0x1.6cp+6","-91",""
+"parse_lat","DDMM","-0x1.6cp+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-91"": does not match format"
+"parse_lon","DDMM","-0x1.6cp+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-91"": does not match format"
+"parse_lat","","0x1.68p+7","NA","not within -90/90 range, got: 180
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.68p+7","180",""
+"parse_hemisphere","","0x1.68p+7","E","not within -90/90 range, got: 180
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.68p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""180"": does not match format"
+"parse_lon","DD","0x1.68p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""180"": does not match format"
+"parse_lat","DDMM","0x1.68p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""180"": does not match format"
+"parse_lon","DDMM","0x1.68p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""180"": does not match format"
+"parse_lat","","-0x1.68p+7","NA","not within -90/90 range, got: -180
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.68p+7","-180",""
+"parse_hemisphere","","-0x1.68p+7","W","not within -90/90 range, got: -180
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.68p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-180"": does not match format"
+"parse_lon","DD","-0x1.68p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-180"": does not match format"
+"parse_lat","DDMM","-0x1.68p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-180"": does not match format"
+"parse_lon","DDMM","-0x1.68p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-180"": does not match format"
+"parse_lat","","0x1.6ap+7","NA","not within -90/90 range, got: 181
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.6ap+7","181",""
+"parse_hemisphere","","0x1.6ap+7","E","longitude value within 180/360 range, got: 181.000000 | not within -90/90 range, got: 181
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.6ap+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""181"": does not match format"
+"parse_lon","DD","0x1.6ap+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""181"": does not match format"
+"parse_lat","DDMM","0x1.6ap+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""181"": does not match format"
+"parse_lon","DDMM","0x1.6ap+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""181"": does not match format"
+"parse_lat","","0x1.68p+8","NA","not within -90/90 range, got: 360
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.68p+8","360",""
+"parse_hemisphere","","0x1.68p+8","E","longitude value within 180/360 range, got: 360.000000 | not within -90/90 range, got: 360
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.68p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""360"": does not match format"
+"parse_lon","DD","0x1.68p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""360"": does not match format"
+"parse_lat","DDMM","0x1.68p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""360"": does not match format"
+"parse_lon","DDMM","0x1.68p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""360"": does not match format"
+"parse_lat","","0x1.69p+8","NA","not within -90/90 range, got: 361
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.69p+8","NA","not within -180/360 range, got: 361"
+"parse_hemisphere","","0x1.69p+8","","not within -180/360 range, got: 361 | not within -90/90 range, got: 361
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.69p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""361"": does not match format"
+"parse_lon","DD","0x1.69p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""361"": does not match format"
+"parse_lat","DDMM","0x1.69p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""361"": does not match format"
+"parse_lon","DDMM","0x1.69p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""361"": does not match format"
+"parse_lat","","-0x1.69p+8","NA","not within -90/90 range, got: -361
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.69p+8","NA","not within -180/360 range, got: -361"
+"parse_hemisphere","","-0x1.69p+8","","not within -180/360 range, got: -361 | not within -90/90 range, got: -361
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.69p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-361"": does not match format"
+"parse_lon","DD","-0x1.69p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-361"": does not match format"
+"parse_lat","DDMM","-0x1.69p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-361"": does not match format"
+"parse_lon","DDMM","-0x1.69p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-361"": does not match format"
+"parse_lat","","0x1.1b2p+12","NA","not within -90/90 range, got: 4530
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_lon","","0x1.1b2p+12","NA","not within -180/360 range, got: 4530
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_hemisphere","","0x1.1b2p+12","","not within -180/360 range, got: 4530
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon() | not within -90/90 range, got: 4530
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_lat","DD","0x1.1b2p+12","NA","NA for 1 value(s) that could not be read with `format`:
+  ""4530"": does not match format"
+"parse_lon","DD","0x1.1b2p+12","NA","NA for 1 value(s) that could not be read with `format`:
+  ""4530"": does not match format"
+"parse_lat","DDMM","0x1.1b2p+12","45.5",""
+"parse_lon","DDMM","0x1.1b2p+12","45.5",""
+"parse_lat","","0x1.1b28p+12","NA","not within -90/90 range, got: 4530.5
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_lon","","0x1.1b28p+12","NA","not within -180/360 range, got: 4530.5
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_hemisphere","","0x1.1b28p+12","","not within -180/360 range, got: 4530.5
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon() | not within -90/90 range, got: 4530.5
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_lat","DD","0x1.1b28p+12","NA","NA for 1 value(s) that could not be read with `format`:
+  ""4530.5"": does not match format"
+"parse_lon","DD","0x1.1b28p+12","NA","NA for 1 value(s) that could not be read with `format`:
+  ""4530.5"": does not match format"
+"parse_lat","DDMM","0x1.1b28p+12","NA","NA for 1 value(s) that could not be read with `format`:
+  ""4530.5"": does not match format"
+"parse_lon","DDMM","0x1.1b28p+12","NA","NA for 1 value(s) that could not be read with `format`:
+  ""4530.5"": does not match format"
+"parse_lat","","-0x1.1b2p+12","NA","not within -90/90 range, got: -4530
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_lon","","-0x1.1b2p+12","NA","not within -180/360 range, got: -4530
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_hemisphere","","-0x1.1b2p+12","","not within -180/360 range, got: -4530
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon() | not within -90/90 range, got: -4530
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_lat","DD","-0x1.1b2p+12","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-4530"": does not match format"
+"parse_lon","DD","-0x1.1b2p+12","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-4530"": does not match format"
+"parse_lat","DDMM","-0x1.1b2p+12","-45.5",""
+"parse_lon","DDMM","-0x1.1b2p+12","-45.5",""
+"parse_lat","","0x1.ba65cp+18","NA","not within -90/90 range, got: 453015
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_lon","","0x1.ba65cp+18","NA","not within -180/360 range, got: 453015
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_hemisphere","","0x1.ba65cp+18","","not within -180/360 range, got: 453015
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon() | not within -90/90 range, got: 453015
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_lat","DD","0x1.ba65cp+18","NA","NA for 1 value(s) that could not be read with `format`:
+  ""453015"": does not match format"
+"parse_lon","DD","0x1.ba65cp+18","NA","NA for 1 value(s) that could not be read with `format`:
+  ""453015"": does not match format"
+"parse_lat","DDMM","0x1.ba65cp+18","NA","NA for 1 value(s) that could not be read with `format`:
+  ""453015"": does not match format"
+"parse_lon","DDMM","0x1.ba65cp+18","NA","NA for 1 value(s) that could not be read with `format`:
+  ""453015"": does not match format"
+"parse_lat","","0x1.68fcd67fd3f5bp+5","45.123455999999997",""
+"parse_lon","","0x1.68fcd67fd3f5bp+5","45.123455999999997",""
+"parse_hemisphere","","0x1.68fcd67fd3f5bp+5","NE",""
+"parse_lat","DD","0x1.68fcd67fd3f5bp+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45.123456"": does not match format"
+"parse_lon","DD","0x1.68fcd67fd3f5bp+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45.123456"": does not match format"
+"parse_lat","DDMM","0x1.68fcd67fd3f5bp+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45.123456"": does not match format"
+"parse_lon","DDMM","0x1.68fcd67fd3f5bp+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45.123456"": does not match format"
+"parse_lat","","0x1.d6f34547e6b4p+26","NA","not within -90/90 range, got: 123456789.123456
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_lon","","0x1.d6f34547e6b4p+26","NA","not within -180/360 range, got: 123456789.123456
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_hemisphere","","0x1.d6f34547e6b4p+26","","not within -180/360 range, got: 123456789.123456
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon() | not within -90/90 range, got: 123456789.123456
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_lat","DD","0x1.d6f34547e6b4p+26","NA","NA for 1 value(s) that could not be read with `format`:
+  ""123456789.123456"": does not match format"
+"parse_lon","DD","0x1.d6f34547e6b4p+26","NA","NA for 1 value(s) that could not be read with `format`:
+  ""123456789.123456"": does not match format"
+"parse_lat","DDMM","0x1.d6f34547e6b4p+26","NA","NA for 1 value(s) that could not be read with `format`:
+  ""123456789.123456"": does not match format"
+"parse_lon","DDMM","0x1.d6f34547e6b4p+26","NA","NA for 1 value(s) that could not be read with `format`:
+  ""123456789.123456"": does not match format"
+"parse_lat","","0x1.86ap+16","NA","not within -90/90 range, got: 100000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_lon","","0x1.86ap+16","NA","not within -180/360 range, got: 100000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_hemisphere","","0x1.86ap+16","","not within -180/360 range, got: 100000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon() | not within -90/90 range, got: 100000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_lat","DD","0x1.86ap+16","NA","NA for 1 value(s) that could not be read with `format`:
+  ""100000"": does not match format"
+"parse_lon","DD","0x1.86ap+16","NA","NA for 1 value(s) that could not be read with `format`:
+  ""100000"": does not match format"
+"parse_lat","DDMM","0x1.86ap+16","NA","NA for 1 value(s) that could not be read with `format`:
+  ""100000"": does not match format"
+"parse_lon","DDMM","0x1.86ap+16","NA","NA for 1 value(s) that could not be read with `format`:
+  ""100000"": does not match format"
+"parse_lat","","0x1.2a05f2p+33","NA","not within -90/90 range, got: 10000000000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_lon","","0x1.2a05f2p+33","NA","not within -180/360 range, got: 10000000000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_hemisphere","","0x1.2a05f2p+33","","not within -180/360 range, got: 10000000000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon() | not within -90/90 range, got: 10000000000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_lat","DD","0x1.2a05f2p+33","NA","NA for 1 value(s) that could not be read with `format`:
+  ""10000000000"": does not match format"
+"parse_lon","DD","0x1.2a05f2p+33","NA","NA for 1 value(s) that could not be read with `format`:
+  ""10000000000"": does not match format"
+"parse_lat","DDMM","0x1.2a05f2p+33","NA","NA for 1 value(s) that could not be read with `format`:
+  ""10000000000"": does not match format"
+"parse_lon","DDMM","0x1.2a05f2p+33","NA","NA for 1 value(s) that could not be read with `format`:
+  ""10000000000"": does not match format"
+"parse_lat","","0x1.c6bf52634p+49","NA","not within -90/90 range, got: 1000000000000000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_lon","","0x1.c6bf52634p+49","NA","not within -180/360 range, got: 1000000000000000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_hemisphere","","0x1.c6bf52634p+49","","not within -180/360 range, got: 1000000000000000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon() | not within -90/90 range, got: 1000000000000000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_lat","DD","0x1.c6bf52634p+49","NA","NA for 1 value(s) that could not be read with `format`:
+  ""1000000000000000"": does not match format"
+"parse_lon","DD","0x1.c6bf52634p+49","NA","NA for 1 value(s) that could not be read with `format`:
+  ""1000000000000000"": does not match format"
+"parse_lat","DDMM","0x1.c6bf52634p+49","NA","NA for 1 value(s) that could not be read with `format`:
+  ""1000000000000000"": does not match format"
+"parse_lon","DDMM","0x1.c6bf52634p+49","NA","NA for 1 value(s) that could not be read with `format`:
+  ""1000000000000000"": does not match format"
+"parse_lat","","0x1.1c37937e08p+53","NA","not within -90/90 range, got: 10000000000000000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_lon","","0x1.1c37937e08p+53","NA","not within -180/360 range, got: 10000000000000000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_hemisphere","","0x1.1c37937e08p+53","","not within -180/360 range, got: 10000000000000000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon() | not within -90/90 range, got: 10000000000000000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_lat","DD","0x1.1c37937e08p+53","NA","NA for 1 value(s) that could not be read with `format`:
+  ""10000000000000000"": does not match format"
+"parse_lon","DD","0x1.1c37937e08p+53","NA","NA for 1 value(s) that could not be read with `format`:
+  ""10000000000000000"": does not match format"
+"parse_lat","DDMM","0x1.1c37937e08p+53","NA","NA for 1 value(s) that could not be read with `format`:
+  ""10000000000000000"": does not match format"
+"parse_lon","DDMM","0x1.1c37937e08p+53","NA","NA for 1 value(s) that could not be read with `format`:
+  ""10000000000000000"": does not match format"
+"parse_lat","","0x1.5af1d78b58c4p+66","NA","not within -90/90 range, got: 100000000000000000000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_lon","","0x1.5af1d78b58c4p+66","NA","not within -180/360 range, got: 100000000000000000000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_hemisphere","","0x1.5af1d78b58c4p+66","","not within -180/360 range, got: 100000000000000000000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon() | not within -90/90 range, got: 100000000000000000000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_lat","DD","0x1.5af1d78b58c4p+66","NA","NA for 1 value(s) that could not be read with `format`:
+  ""100000000000000000000"": does not match format"
+"parse_lon","DD","0x1.5af1d78b58c4p+66","NA","NA for 1 value(s) that could not be read with `format`:
+  ""100000000000000000000"": does not match format"
+"parse_lat","DDMM","0x1.5af1d78b58c4p+66","NA","NA for 1 value(s) that could not be read with `format`:
+  ""100000000000000000000"": does not match format"
+"parse_lon","DDMM","0x1.5af1d78b58c4p+66","NA","NA for 1 value(s) that could not be read with `format`:
+  ""100000000000000000000"": does not match format"
+"parse_lat","","-0x1.5af1d78b58c4p+66","NA","not within -90/90 range, got: -100000000000000000000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_lon","","-0x1.5af1d78b58c4p+66","NA","not within -180/360 range, got: -100000000000000000000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_hemisphere","","-0x1.5af1d78b58c4p+66","","not within -180/360 range, got: -100000000000000000000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon() | not within -90/90 range, got: -100000000000000000000
+  degrees, minutes and seconds may be packed together (e.g. DDMMSS): try the format argument of parse_lat() or parse_lon()"
+"parse_lat","DD","-0x1.5af1d78b58c4p+66","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-100000000000000000000"": does not match format"
+"parse_lon","DD","-0x1.5af1d78b58c4p+66","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-100000000000000000000"": does not match format"
+"parse_lat","DDMM","-0x1.5af1d78b58c4p+66","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-100000000000000000000"": does not match format"
+"parse_lon","DDMM","-0x1.5af1d78b58c4p+66","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-100000000000000000000"": does not match format"
+"parse_lat","","0x1.3333333333334p-2","0.29999999999999999",""
+"parse_lon","","0x1.3333333333334p-2","0.29999999999999999",""
+"parse_hemisphere","","0x1.3333333333334p-2","NE",""
+"parse_lat","DD","0x1.3333333333334p-2","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0.3"": does not match format"
+"parse_lon","DD","0x1.3333333333334p-2","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0.3"": does not match format"
+"parse_lat","DDMM","0x1.3333333333334p-2","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0.3"": does not match format"
+"parse_lon","DDMM","0x1.3333333333334p-2","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0.3"": does not match format"
+"parse_lat","","0x1.9p+6","NA","not within -90/90 range, got: 100
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.9p+6","100",""
+"parse_hemisphere","","0x1.9p+6","E","not within -90/90 range, got: 100
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.9p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""100"": does not match format"
+"parse_lon","DD","0x1.9p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""100"": does not match format"
+"parse_lat","DDMM","0x1.9p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""100"": does not match format"
+"parse_lon","DDMM","0x1.9p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""100"": does not match format"
+"parse_lat","","0x1p-1","0.5",""
+"parse_lon","","0x1p-1","0.5",""
+"parse_hemisphere","","0x1p-1","NE",""
+"parse_lat","DD","0x1p-1","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0.5"": does not match format"
+"parse_lon","DD","0x1p-1","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0.5"": does not match format"
+"parse_lat","DDMM","0x1p-1","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0.5"": does not match format"
+"parse_lon","DDMM","0x1p-1","NA","NA for 1 value(s) that could not be read with `format`:
+  ""0.5"": does not match format"
+"parse_lat","","Inf","NA","no digits detected, got: inf"
+"parse_lon","","Inf","NA","no digits detected, got: inf"
+"parse_hemisphere","","Inf","","no digits detected, got: inf | no digits detected, got: inf"
+"parse_lat","DD","Inf","NA","NA for 1 value(s) that could not be read with `format`:
+  ""Inf"": does not match format"
+"parse_lon","DD","Inf","NA","NA for 1 value(s) that could not be read with `format`:
+  ""Inf"": does not match format"
+"parse_lat","DDMM","Inf","NA","NA for 1 value(s) that could not be read with `format`:
+  ""Inf"": does not match format"
+"parse_lon","DDMM","Inf","NA","NA for 1 value(s) that could not be read with `format`:
+  ""Inf"": does not match format"
+"parse_lat","","-Inf","NA","no digits detected, got: -inf"
+"parse_lon","","-Inf","NA","no digits detected, got: -inf"
+"parse_hemisphere","","-Inf","","no digits detected, got: -inf | no digits detected, got: -inf"
+"parse_lat","DD","-Inf","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-Inf"": does not match format"
+"parse_lon","DD","-Inf","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-Inf"": does not match format"
+"parse_lat","DDMM","-Inf","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-Inf"": does not match format"
+"parse_lon","DDMM","-Inf","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-Inf"": does not match format"
+"parse_lat","","0x1.3de0a7c5ac472p+7","NA","not within -90/90 range, got: 158.93878
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.3de0a7c5ac472p+7","158.93878000000001",""
+"parse_hemisphere","","0x1.3de0a7c5ac472p+7","E","not within -90/90 range, got: 158.93878
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.3de0a7c5ac472p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""158.93878"": does not match format"
+"parse_lon","DD","0x1.3de0a7c5ac472p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""158.93878"": does not match format"
+"parse_lat","DDMM","0x1.3de0a7c5ac472p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""158.93878"": does not match format"
+"parse_lon","DDMM","0x1.3de0a7c5ac472p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""158.93878"": does not match format"
+"parse_lat","","0x1.69cb923a29c78p+5","45.224400000000003",""
+"parse_lon","","0x1.69cb923a29c78p+5","45.224400000000003",""
+"parse_hemisphere","","0x1.69cb923a29c78p+5","NE",""
+"parse_lat","DD","0x1.69cb923a29c78p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45.2244"": does not match format"
+"parse_lon","DD","0x1.69cb923a29c78p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45.2244"": does not match format"
+"parse_lat","DDMM","0x1.69cb923a29c78p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45.2244"": does not match format"
+"parse_lon","DDMM","0x1.69cb923a29c78p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""45.2244"": does not match format"
+"parse_lat","","-0x1.1fe355ef1fddfp+8","NA","not within -90/90 range, got: -287.88803
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.1fe355ef1fddfp+8","NA","not within -180/360 range, got: -287.88803"
+"parse_hemisphere","","-0x1.1fe355ef1fddfp+8","","not within -180/360 range, got: -287.88803 | not within -90/90 range, got: -287.88803
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.1fe355ef1fddfp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-287.88803"": does not match format"
+"parse_lon","DD","-0x1.1fe355ef1fddfp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-287.88803"": does not match format"
+"parse_lat","DDMM","-0x1.1fe355ef1fddfp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-287.88803"": does not match format"
+"parse_lon","DDMM","-0x1.1fe355ef1fddfp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-287.88803"": does not match format"
+"parse_lat","","-0x1.56d7bc7f77af6p+7","NA","not within -90/90 range, got: -171.42136
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.56d7bc7f77af6p+7","-171.42135999999999",""
+"parse_hemisphere","","-0x1.56d7bc7f77af6p+7","W","not within -90/90 range, got: -171.42136
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.56d7bc7f77af6p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-171.42136"": does not match format"
+"parse_lon","DD","-0x1.56d7bc7f77af6p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-171.42136"": does not match format"
+"parse_lat","DDMM","-0x1.56d7bc7f77af6p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-171.42136"": does not match format"
+"parse_lon","DDMM","-0x1.56d7bc7f77af6p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-171.42136"": does not match format"
+"parse_lat","","0x1.625c970f7b9ep+5","44.295209999999997",""
+"parse_lon","","0x1.625c970f7b9ep+5","44.295209999999997",""
+"parse_hemisphere","","0x1.625c970f7b9ep+5","NE",""
+"parse_lat","DD","0x1.625c970f7b9ep+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""44.29521"": does not match format"
+"parse_lon","DD","0x1.625c970f7b9ep+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""44.29521"": does not match format"
+"parse_lat","DDMM","0x1.625c970f7b9ep+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""44.29521"": does not match format"
+"parse_lon","DDMM","0x1.625c970f7b9ep+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""44.29521"": does not match format"
+"parse_lat","","-0x1.7be523f67f4dcp+8","NA","not within -90/90 range, got: -379.89508
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.7be523f67f4dcp+8","NA","not within -180/360 range, got: -379.89508"
+"parse_hemisphere","","-0x1.7be523f67f4dcp+8","","not within -180/360 range, got: -379.89508 | not within -90/90 range, got: -379.89508
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.7be523f67f4dcp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-379.89508"": does not match format"
+"parse_lon","DD","-0x1.7be523f67f4dcp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-379.89508"": does not match format"
+"parse_lat","DDMM","-0x1.7be523f67f4dcp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-379.89508"": does not match format"
+"parse_lon","DDMM","-0x1.7be523f67f4dcp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-379.89508"": does not match format"
+"parse_lat","","-0x1.b03fbbd7b2032p+4","-27.015560000000001",""
+"parse_lon","","-0x1.b03fbbd7b2032p+4","-27.015560000000001",""
+"parse_hemisphere","","-0x1.b03fbbd7b2032p+4","SW",""
+"parse_lat","DD","-0x1.b03fbbd7b2032p+4","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-27.01556"": does not match format"
+"parse_lon","DD","-0x1.b03fbbd7b2032p+4","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-27.01556"": does not match format"
+"parse_lat","DDMM","-0x1.b03fbbd7b2032p+4","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-27.01556"": does not match format"
+"parse_lon","DDMM","-0x1.b03fbbd7b2032p+4","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-27.01556"": does not match format"
+"parse_lat","","0x1.20cefd21ff2e5p+8","NA","not within -90/90 range, got: 288.80855
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.20cefd21ff2e5p+8","288.80855000000003",""
+"parse_hemisphere","","0x1.20cefd21ff2e5p+8","E","longitude value within 180/360 range, got: 288.808550 | not within -90/90 range, got: 288.80855
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.20cefd21ff2e5p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""288.80855"": does not match format"
+"parse_lon","DD","0x1.20cefd21ff2e5p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""288.80855"": does not match format"
+"parse_lat","DDMM","0x1.20cefd21ff2e5p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""288.80855"": does not match format"
+"parse_lon","DDMM","0x1.20cefd21ff2e5p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""288.80855"": does not match format"
+"parse_lat","","-0x1.8bff84cad57bcp+7","NA","not within -90/90 range, got: -197.99906
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.8bff84cad57bcp+7","NA","not within -180/360 range, got: -197.99906"
+"parse_hemisphere","","-0x1.8bff84cad57bcp+7","","not within -180/360 range, got: -197.99906 | not within -90/90 range, got: -197.99906
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.8bff84cad57bcp+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-197.99906"": does not match format"
+"parse_lon","DD","-0x1.8bff84cad57bcp+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-197.99906"": does not match format"
+"parse_lat","DDMM","-0x1.8bff84cad57bcp+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-197.99906"": does not match format"
+"parse_lon","DDMM","-0x1.8bff84cad57bcp+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-197.99906"": does not match format"
+"parse_lat","","0x1.02948d3ae685ep+6","64.645070000000004",""
+"parse_lon","","0x1.02948d3ae685ep+6","64.645070000000004",""
+"parse_hemisphere","","0x1.02948d3ae685ep+6","NE",""
+"parse_lat","DD","0x1.02948d3ae685ep+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""64.64507"": does not match format"
+"parse_lon","DD","0x1.02948d3ae685ep+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""64.64507"": does not match format"
+"parse_lat","DDMM","0x1.02948d3ae685ep+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""64.64507"": does not match format"
+"parse_lon","DDMM","0x1.02948d3ae685ep+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""64.64507"": does not match format"
+"parse_lat","","-0x1.8b40de2ac3223p+8","NA","not within -90/90 range, got: -395.25339
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.8b40de2ac3223p+8","NA","not within -180/360 range, got: -395.25339"
+"parse_hemisphere","","-0x1.8b40de2ac3223p+8","","not within -180/360 range, got: -395.25339 | not within -90/90 range, got: -395.25339
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.8b40de2ac3223p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-395.25339"": does not match format"
+"parse_lon","DD","-0x1.8b40de2ac3223p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-395.25339"": does not match format"
+"parse_lat","DDMM","-0x1.8b40de2ac3223p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-395.25339"": does not match format"
+"parse_lon","DDMM","-0x1.8b40de2ac3223p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-395.25339"": does not match format"
+"parse_lat","","0x1.32fc49ba5e354p+7","NA","not within -90/90 range, got: 153.49275
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.32fc49ba5e354p+7","153.49275",""
+"parse_hemisphere","","0x1.32fc49ba5e354p+7","E","not within -90/90 range, got: 153.49275
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.32fc49ba5e354p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""153.49275"": does not match format"
+"parse_lon","DD","0x1.32fc49ba5e354p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""153.49275"": does not match format"
+"parse_lat","DDMM","0x1.32fc49ba5e354p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""153.49275"": does not match format"
+"parse_lon","DDMM","0x1.32fc49ba5e354p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""153.49275"": does not match format"
+"parse_lat","","-0x1.ae332df505d1p+7","NA","not within -90/90 range, got: -215.09996
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.ae332df505d1p+7","NA","not within -180/360 range, got: -215.09996"
+"parse_hemisphere","","-0x1.ae332df505d1p+7","","not within -180/360 range, got: -215.09996 | not within -90/90 range, got: -215.09996
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.ae332df505d1p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-215.09996"": does not match format"
+"parse_lon","DD","-0x1.ae332df505d1p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-215.09996"": does not match format"
+"parse_lat","DDMM","-0x1.ae332df505d1p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-215.09996"": does not match format"
+"parse_lon","DDMM","-0x1.ae332df505d1p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-215.09996"": does not match format"
+"parse_lat","","0x1.16d372c5197a2p+8","NA","not within -90/90 range, got: 278.82597
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.16d372c5197a2p+8","278.82596999999998",""
+"parse_hemisphere","","0x1.16d372c5197a2p+8","E","longitude value within 180/360 range, got: 278.825970 | not within -90/90 range, got: 278.82597
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.16d372c5197a2p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""278.82597"": does not match format"
+"parse_lon","DD","0x1.16d372c5197a2p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""278.82597"": does not match format"
+"parse_lat","DDMM","0x1.16d372c5197a2p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""278.82597"": does not match format"
+"parse_lon","DDMM","0x1.16d372c5197a2p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""278.82597"": does not match format"
+"parse_lat","","-0x1.14ee8b19a415fp+8","NA","not within -90/90 range, got: -276.93181
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.14ee8b19a415fp+8","NA","not within -180/360 range, got: -276.93181"
+"parse_hemisphere","","-0x1.14ee8b19a415fp+8","","not within -180/360 range, got: -276.93181 | not within -90/90 range, got: -276.93181
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.14ee8b19a415fp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-276.93181"": does not match format"
+"parse_lon","DD","-0x1.14ee8b19a415fp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-276.93181"": does not match format"
+"parse_lat","DDMM","-0x1.14ee8b19a415fp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-276.93181"": does not match format"
+"parse_lon","DDMM","-0x1.14ee8b19a415fp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-276.93181"": does not match format"
+"parse_lat","","-0x1.ca35cfaacd9e8p+6","NA","not within -90/90 range, got: -114.55255
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.ca35cfaacd9e8p+6","-114.55255",""
+"parse_hemisphere","","-0x1.ca35cfaacd9e8p+6","W","not within -90/90 range, got: -114.55255
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.ca35cfaacd9e8p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-114.55255"": does not match format"
+"parse_lon","DD","-0x1.ca35cfaacd9e8p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-114.55255"": does not match format"
+"parse_lat","DDMM","-0x1.ca35cfaacd9e8p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-114.55255"": does not match format"
+"parse_lon","DDMM","-0x1.ca35cfaacd9e8p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-114.55255"": does not match format"
+"parse_lat","","0x1.214f0d844d014p+5","36.163600000000002",""
+"parse_lon","","0x1.214f0d844d014p+5","36.163600000000002",""
+"parse_hemisphere","","0x1.214f0d844d014p+5","NE",""
+"parse_lat","DD","0x1.214f0d844d014p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""36.1636"": does not match format"
+"parse_lon","DD","0x1.214f0d844d014p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""36.1636"": does not match format"
+"parse_lat","DDMM","0x1.214f0d844d014p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""36.1636"": does not match format"
+"parse_lon","DDMM","0x1.214f0d844d014p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""36.1636"": does not match format"
+"parse_lat","","-0x1.8f0aba9d1f601p+8","NA","not within -90/90 range, got: -399.04191
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.8f0aba9d1f601p+8","NA","not within -180/360 range, got: -399.04191"
+"parse_hemisphere","","-0x1.8f0aba9d1f601p+8","","not within -180/360 range, got: -399.04191 | not within -90/90 range, got: -399.04191
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.8f0aba9d1f601p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-399.04191"": does not match format"
+"parse_lon","DD","-0x1.8f0aba9d1f601p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-399.04191"": does not match format"
+"parse_lat","DDMM","-0x1.8f0aba9d1f601p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-399.04191"": does not match format"
+"parse_lon","DDMM","-0x1.8f0aba9d1f601p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-399.04191"": does not match format"
+"parse_lat","","-0x1.237b1704ff434p+7","NA","not within -90/90 range, got: -145.74041
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.237b1704ff434p+7","-145.74041",""
+"parse_hemisphere","","-0x1.237b1704ff434p+7","W","not within -90/90 range, got: -145.74041
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.237b1704ff434p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-145.74041"": does not match format"
+"parse_lon","DD","-0x1.237b1704ff434p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-145.74041"": does not match format"
+"parse_lat","DDMM","-0x1.237b1704ff434p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-145.74041"": does not match format"
+"parse_lon","DDMM","-0x1.237b1704ff434p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-145.74041"": does not match format"
+"parse_lat","","-0x1.822b242070b8dp+8","NA","not within -90/90 range, got: -386.16852
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.822b242070b8dp+8","NA","not within -180/360 range, got: -386.16852"
+"parse_hemisphere","","-0x1.822b242070b8dp+8","","not within -180/360 range, got: -386.16852 | not within -90/90 range, got: -386.16852
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.822b242070b8dp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-386.16852"": does not match format"
+"parse_lon","DD","-0x1.822b242070b8dp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-386.16852"": does not match format"
+"parse_lat","DDMM","-0x1.822b242070b8dp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-386.16852"": does not match format"
+"parse_lon","DDMM","-0x1.822b242070b8dp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-386.16852"": does not match format"
+"parse_lat","","-0x1.fb03aa79bbadcp+6","NA","not within -90/90 range, got: -126.75358
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.fb03aa79bbadcp+6","-126.75358",""
+"parse_hemisphere","","-0x1.fb03aa79bbadcp+6","W","not within -90/90 range, got: -126.75358
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.fb03aa79bbadcp+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-126.75358"": does not match format"
+"parse_lon","DD","-0x1.fb03aa79bbadcp+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-126.75358"": does not match format"
+"parse_lat","DDMM","-0x1.fb03aa79bbadcp+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-126.75358"": does not match format"
+"parse_lon","DDMM","-0x1.fb03aa79bbadcp+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-126.75358"": does not match format"
+"parse_lat","","-0x1.f4feef5ec80c7p+6","NA","not within -90/90 range, got: -125.24896
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.f4feef5ec80c7p+6","-125.24896",""
+"parse_hemisphere","","-0x1.f4feef5ec80c7p+6","W","not within -90/90 range, got: -125.24896
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.f4feef5ec80c7p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-125.24896"": does not match format"
+"parse_lon","DD","-0x1.f4feef5ec80c7p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-125.24896"": does not match format"
+"parse_lat","DDMM","-0x1.f4feef5ec80c7p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-125.24896"": does not match format"
+"parse_lon","DDMM","-0x1.f4feef5ec80c7p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-125.24896"": does not match format"
+"parse_lat","","-0x1.abe652bd3c361p+7","NA","not within -90/90 range, got: -213.94985
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.abe652bd3c361p+7","NA","not within -180/360 range, got: -213.94985"
+"parse_hemisphere","","-0x1.abe652bd3c361p+7","","not within -180/360 range, got: -213.94985 | not within -90/90 range, got: -213.94985
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.abe652bd3c361p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-213.94985"": does not match format"
+"parse_lon","DD","-0x1.abe652bd3c361p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-213.94985"": does not match format"
+"parse_lat","DDMM","-0x1.abe652bd3c361p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-213.94985"": does not match format"
+"parse_lon","DDMM","-0x1.abe652bd3c361p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-213.94985"": does not match format"
+"parse_lat","","-0x1.5ee7aa25d8d7ap+8","NA","not within -90/90 range, got: -350.90494
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.5ee7aa25d8d7ap+8","NA","not within -180/360 range, got: -350.90494"
+"parse_hemisphere","","-0x1.5ee7aa25d8d7ap+8","","not within -180/360 range, got: -350.90494 | not within -90/90 range, got: -350.90494
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.5ee7aa25d8d7ap+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-350.90494"": does not match format"
+"parse_lon","DD","-0x1.5ee7aa25d8d7ap+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-350.90494"": does not match format"
+"parse_lat","DDMM","-0x1.5ee7aa25d8d7ap+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-350.90494"": does not match format"
+"parse_lon","DDMM","-0x1.5ee7aa25d8d7ap+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-350.90494"": does not match format"
+"parse_lat","","-0x1.1865604189375p+6","-70.099000000000004",""
+"parse_lon","","-0x1.1865604189375p+6","-70.099000000000004",""
+"parse_hemisphere","","-0x1.1865604189375p+6","SW",""
+"parse_lat","DD","-0x1.1865604189375p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-70.099"": does not match format"
+"parse_lon","DD","-0x1.1865604189375p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-70.099"": does not match format"
+"parse_lat","DDMM","-0x1.1865604189375p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-70.099"": does not match format"
+"parse_lon","DDMM","-0x1.1865604189375p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-70.099"": does not match format"
+"parse_lat","","-0x1.f72e368f08462p+7","NA","not within -90/90 range, got: -251.59026
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.f72e368f08462p+7","NA","not within -180/360 range, got: -251.59026"
+"parse_hemisphere","","-0x1.f72e368f08462p+7","","not within -180/360 range, got: -251.59026 | not within -90/90 range, got: -251.59026
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.f72e368f08462p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-251.59026"": does not match format"
+"parse_lon","DD","-0x1.f72e368f08462p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-251.59026"": does not match format"
+"parse_lat","DDMM","-0x1.f72e368f08462p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-251.59026"": does not match format"
+"parse_lon","DDMM","-0x1.f72e368f08462p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-251.59026"": does not match format"
+"parse_lat","","-0x1.1dd972474538fp+6","-71.462350000000001",""
+"parse_lon","","-0x1.1dd972474538fp+6","-71.462350000000001",""
+"parse_hemisphere","","-0x1.1dd972474538fp+6","SW",""
+"parse_lat","DD","-0x1.1dd972474538fp+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-71.46235"": does not match format"
+"parse_lon","DD","-0x1.1dd972474538fp+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-71.46235"": does not match format"
+"parse_lat","DDMM","-0x1.1dd972474538fp+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-71.46235"": does not match format"
+"parse_lon","DDMM","-0x1.1dd972474538fp+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-71.46235"": does not match format"
+"parse_lat","","-0x1.1fef7121ab4b7p+8","NA","not within -90/90 range, got: -287.93532
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.1fef7121ab4b7p+8","NA","not within -180/360 range, got: -287.93532"
+"parse_hemisphere","","-0x1.1fef7121ab4b7p+8","","not within -180/360 range, got: -287.93532 | not within -90/90 range, got: -287.93532
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.1fef7121ab4b7p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-287.93532"": does not match format"
+"parse_lon","DD","-0x1.1fef7121ab4b7p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-287.93532"": does not match format"
+"parse_lat","DDMM","-0x1.1fef7121ab4b7p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-287.93532"": does not match format"
+"parse_lon","DDMM","-0x1.1fef7121ab4b7p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-287.93532"": does not match format"
+"parse_lat","","-0x1.8ba70307f23cdp+8","NA","not within -90/90 range, got: -395.65239
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.8ba70307f23cdp+8","NA","not within -180/360 range, got: -395.65239"
+"parse_hemisphere","","-0x1.8ba70307f23cdp+8","","not within -180/360 range, got: -395.65239 | not within -90/90 range, got: -395.65239
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.8ba70307f23cdp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-395.65239"": does not match format"
+"parse_lon","DD","-0x1.8ba70307f23cdp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-395.65239"": does not match format"
+"parse_lat","DDMM","-0x1.8ba70307f23cdp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-395.65239"": does not match format"
+"parse_lon","DDMM","-0x1.8ba70307f23cdp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-395.65239"": does not match format"
+"parse_lat","","0x1.45906f6944674p+6","81.391050000000007",""
+"parse_lon","","0x1.45906f6944674p+6","81.391050000000007",""
+"parse_hemisphere","","0x1.45906f6944674p+6","NE",""
+"parse_lat","DD","0x1.45906f6944674p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""81.39105"": does not match format"
+"parse_lon","DD","0x1.45906f6944674p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""81.39105"": does not match format"
+"parse_lat","DDMM","0x1.45906f6944674p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""81.39105"": does not match format"
+"parse_lon","DDMM","0x1.45906f6944674p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""81.39105"": does not match format"
+"parse_lat","","0x1.48cedfa43fe5dp+8","NA","not within -90/90 range, got: 328.8081
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.48cedfa43fe5dp+8","328.80810000000002",""
+"parse_hemisphere","","0x1.48cedfa43fe5dp+8","E","longitude value within 180/360 range, got: 328.808100 | not within -90/90 range, got: 328.8081
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.48cedfa43fe5dp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""328.8081"": does not match format"
+"parse_lon","DD","0x1.48cedfa43fe5dp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""328.8081"": does not match format"
+"parse_lat","DDMM","0x1.48cedfa43fe5dp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""328.8081"": does not match format"
+"parse_lon","DDMM","0x1.48cedfa43fe5dp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""328.8081"": does not match format"
+"parse_lat","","-0x1.03b5b37c99ae9p+8","NA","not within -90/90 range, got: -259.70977
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.03b5b37c99ae9p+8","NA","not within -180/360 range, got: -259.70977"
+"parse_hemisphere","","-0x1.03b5b37c99ae9p+8","","not within -180/360 range, got: -259.70977 | not within -90/90 range, got: -259.70977
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.03b5b37c99ae9p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-259.70977"": does not match format"
+"parse_lon","DD","-0x1.03b5b37c99ae9p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-259.70977"": does not match format"
+"parse_lat","DDMM","-0x1.03b5b37c99ae9p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-259.70977"": does not match format"
+"parse_lon","DDMM","-0x1.03b5b37c99ae9p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-259.70977"": does not match format"
+"parse_lat","","0x1.71e65d3996fa8p+7","NA","not within -90/90 range, got: 184.94993
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.71e65d3996fa8p+7","184.94992999999999",""
+"parse_hemisphere","","0x1.71e65d3996fa8p+7","E","longitude value within 180/360 range, got: 184.949930 | not within -90/90 range, got: 184.94993
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.71e65d3996fa8p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""184.94993"": does not match format"
+"parse_lon","DD","0x1.71e65d3996fa8p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""184.94993"": does not match format"
+"parse_lat","DDMM","0x1.71e65d3996fa8p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""184.94993"": does not match format"
+"parse_lon","DDMM","0x1.71e65d3996fa8p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""184.94993"": does not match format"
+"parse_lat","","-0x1.831300bcbe61dp+8","NA","not within -90/90 range, got: -387.07423
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.831300bcbe61dp+8","NA","not within -180/360 range, got: -387.07423"
+"parse_hemisphere","","-0x1.831300bcbe61dp+8","","not within -180/360 range, got: -387.07423 | not within -90/90 range, got: -387.07423
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.831300bcbe61dp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-387.07423"": does not match format"
+"parse_lon","DD","-0x1.831300bcbe61dp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-387.07423"": does not match format"
+"parse_lat","DDMM","-0x1.831300bcbe61dp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-387.07423"": does not match format"
+"parse_lon","DDMM","-0x1.831300bcbe61dp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-387.07423"": does not match format"
+"parse_lat","","0x1.1391fddebd902p+6","68.892570000000006",""
+"parse_lon","","0x1.1391fddebd902p+6","68.892570000000006",""
+"parse_hemisphere","","0x1.1391fddebd902p+6","NE",""
+"parse_lat","DD","0x1.1391fddebd902p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""68.89257"": does not match format"
+"parse_lon","DD","0x1.1391fddebd902p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""68.89257"": does not match format"
+"parse_lat","DDMM","0x1.1391fddebd902p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""68.89257"": does not match format"
+"parse_lon","DDMM","0x1.1391fddebd902p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""68.89257"": does not match format"
+"parse_lat","","-0x1.dac317acc4ef9p+5","-59.345260000000003",""
+"parse_lon","","-0x1.dac317acc4ef9p+5","-59.345260000000003",""
+"parse_hemisphere","","-0x1.dac317acc4ef9p+5","SW",""
+"parse_lat","DD","-0x1.dac317acc4ef9p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-59.34526"": does not match format"
+"parse_lon","DD","-0x1.dac317acc4ef9p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-59.34526"": does not match format"
+"parse_lat","DDMM","-0x1.dac317acc4ef9p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-59.34526"": does not match format"
+"parse_lon","DDMM","-0x1.dac317acc4ef9p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-59.34526"": does not match format"
+"parse_lat","","-0x1.cf36e58a32f45p+7","NA","not within -90/90 range, got: -231.60722
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.cf36e58a32f45p+7","NA","not within -180/360 range, got: -231.60722"
+"parse_hemisphere","","-0x1.cf36e58a32f45p+7","","not within -180/360 range, got: -231.60722 | not within -90/90 range, got: -231.60722
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.cf36e58a32f45p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-231.60722"": does not match format"
+"parse_lon","DD","-0x1.cf36e58a32f45p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-231.60722"": does not match format"
+"parse_lat","DDMM","-0x1.cf36e58a32f45p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-231.60722"": does not match format"
+"parse_lon","DDMM","-0x1.cf36e58a32f45p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-231.60722"": does not match format"
+"parse_lat","","-0x1.23d6abde3fbbdp+4","-18.239909999999998",""
+"parse_lon","","-0x1.23d6abde3fbbdp+4","-18.239909999999998",""
+"parse_hemisphere","","-0x1.23d6abde3fbbdp+4","SW",""
+"parse_lat","DD","-0x1.23d6abde3fbbdp+4","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-18.23991"": does not match format"
+"parse_lon","DD","-0x1.23d6abde3fbbdp+4","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-18.23991"": does not match format"
+"parse_lat","DDMM","-0x1.23d6abde3fbbdp+4","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-18.23991"": does not match format"
+"parse_lon","DDMM","-0x1.23d6abde3fbbdp+4","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-18.23991"": does not match format"
+"parse_lat","","0x1.97b79d0a67621p+7","NA","not within -90/90 range, got: 203.85862
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.97b79d0a67621p+7","203.85862",""
+"parse_hemisphere","","0x1.97b79d0a67621p+7","E","longitude value within 180/360 range, got: 203.858620 | not within -90/90 range, got: 203.85862
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.97b79d0a67621p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""203.85862"": does not match format"
+"parse_lon","DD","0x1.97b79d0a67621p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""203.85862"": does not match format"
+"parse_lat","DDMM","0x1.97b79d0a67621p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""203.85862"": does not match format"
+"parse_lon","DDMM","0x1.97b79d0a67621p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""203.85862"": does not match format"
+"parse_lat","","-0x1.544aea747d806p+5","-42.536580000000001",""
+"parse_lon","","-0x1.544aea747d806p+5","-42.536580000000001",""
+"parse_hemisphere","","-0x1.544aea747d806p+5","SW",""
+"parse_lat","DD","-0x1.544aea747d806p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-42.53658"": does not match format"
+"parse_lon","DD","-0x1.544aea747d806p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-42.53658"": does not match format"
+"parse_lat","DDMM","-0x1.544aea747d806p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-42.53658"": does not match format"
+"parse_lon","DDMM","-0x1.544aea747d806p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-42.53658"": does not match format"
+"parse_lat","","-0x1.9c277c45cbbc3p+6","NA","not within -90/90 range, got: -103.03856
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.9c277c45cbbc3p+6","-103.03856",""
+"parse_hemisphere","","-0x1.9c277c45cbbc3p+6","W","not within -90/90 range, got: -103.03856
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.9c277c45cbbc3p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-103.03856"": does not match format"
+"parse_lon","DD","-0x1.9c277c45cbbc3p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-103.03856"": does not match format"
+"parse_lat","DDMM","-0x1.9c277c45cbbc3p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-103.03856"": does not match format"
+"parse_lon","DDMM","-0x1.9c277c45cbbc3p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-103.03856"": does not match format"
+"parse_lat","","0x1.2bd29dc725c3ep+8","NA","not within -90/90 range, got: 299.82272
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.2bd29dc725c3ep+8","299.82272",""
+"parse_hemisphere","","0x1.2bd29dc725c3ep+8","E","longitude value within 180/360 range, got: 299.822720 | not within -90/90 range, got: 299.82272
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.2bd29dc725c3ep+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""299.82272"": does not match format"
+"parse_lon","DD","0x1.2bd29dc725c3ep+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""299.82272"": does not match format"
+"parse_lat","DDMM","0x1.2bd29dc725c3ep+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""299.82272"": does not match format"
+"parse_lon","DDMM","0x1.2bd29dc725c3ep+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""299.82272"": does not match format"
+"parse_lat","","-0x1.a293c36113405p+5","-52.322150000000001",""
+"parse_lon","","-0x1.a293c36113405p+5","-52.322150000000001",""
+"parse_hemisphere","","-0x1.a293c36113405p+5","SW",""
+"parse_lat","DD","-0x1.a293c36113405p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-52.32215"": does not match format"
+"parse_lon","DD","-0x1.a293c36113405p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-52.32215"": does not match format"
+"parse_lat","DDMM","-0x1.a293c36113405p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-52.32215"": does not match format"
+"parse_lon","DDMM","-0x1.a293c36113405p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-52.32215"": does not match format"
+"parse_lat","","-0x1.7f1fe86833c6p+5","-47.89058",""
+"parse_lon","","-0x1.7f1fe86833c6p+5","-47.89058",""
+"parse_hemisphere","","-0x1.7f1fe86833c6p+5","SW",""
+"parse_lat","DD","-0x1.7f1fe86833c6p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-47.89058"": does not match format"
+"parse_lon","DD","-0x1.7f1fe86833c6p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-47.89058"": does not match format"
+"parse_lat","DDMM","-0x1.7f1fe86833c6p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-47.89058"": does not match format"
+"parse_lon","DDMM","-0x1.7f1fe86833c6p+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-47.89058"": does not match format"
+"parse_lat","","-0x1.4e6f3d5bab218p+8","NA","not within -90/90 range, got: -334.43453
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.4e6f3d5bab218p+8","NA","not within -180/360 range, got: -334.43453"
+"parse_hemisphere","","-0x1.4e6f3d5bab218p+8","","not within -180/360 range, got: -334.43453 | not within -90/90 range, got: -334.43453
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.4e6f3d5bab218p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-334.43453"": does not match format"
+"parse_lon","DD","-0x1.4e6f3d5bab218p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-334.43453"": does not match format"
+"parse_lat","DDMM","-0x1.4e6f3d5bab218p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-334.43453"": does not match format"
+"parse_lon","DDMM","-0x1.4e6f3d5bab218p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-334.43453"": does not match format"
+"parse_lat","","-0x1.744df7a4e7ab7p+8","NA","not within -90/90 range, got: -372.30456
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.744df7a4e7ab7p+8","NA","not within -180/360 range, got: -372.30456"
+"parse_hemisphere","","-0x1.744df7a4e7ab7p+8","","not within -180/360 range, got: -372.30456 | not within -90/90 range, got: -372.30456
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.744df7a4e7ab7p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-372.30456"": does not match format"
+"parse_lon","DD","-0x1.744df7a4e7ab7p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-372.30456"": does not match format"
+"parse_lat","DDMM","-0x1.744df7a4e7ab7p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-372.30456"": does not match format"
+"parse_lon","DDMM","-0x1.744df7a4e7ab7p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-372.30456"": does not match format"
+"parse_lat","","0x1.56ebed527e521p+8","NA","not within -90/90 range, got: 342.92159
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.56ebed527e521p+8","342.92158999999998",""
+"parse_hemisphere","","0x1.56ebed527e521p+8","E","longitude value within 180/360 range, got: 342.921590 | not within -90/90 range, got: 342.92159
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.56ebed527e521p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""342.92159"": does not match format"
+"parse_lon","DD","0x1.56ebed527e521p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""342.92159"": does not match format"
+"parse_lat","DDMM","0x1.56ebed527e521p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""342.92159"": does not match format"
+"parse_lon","DDMM","0x1.56ebed527e521p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""342.92159"": does not match format"
+"parse_lat","","-0x1.48b1a4bdba0a5p+7","NA","not within -90/90 range, got: -164.34696
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.48b1a4bdba0a5p+7","-164.34696",""
+"parse_hemisphere","","-0x1.48b1a4bdba0a5p+7","W","not within -90/90 range, got: -164.34696
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.48b1a4bdba0a5p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-164.34696"": does not match format"
+"parse_lon","DD","-0x1.48b1a4bdba0a5p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-164.34696"": does not match format"
+"parse_lat","DDMM","-0x1.48b1a4bdba0a5p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-164.34696"": does not match format"
+"parse_lon","DDMM","-0x1.48b1a4bdba0a5p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-164.34696"": does not match format"
+"parse_lat","","0x1.ec244a6223e18p+3","15.379429999999999",""
+"parse_lon","","0x1.ec244a6223e18p+3","15.379429999999999",""
+"parse_hemisphere","","0x1.ec244a6223e18p+3","NE",""
+"parse_lat","DD","0x1.ec244a6223e18p+3","NA","NA for 1 value(s) that could not be read with `format`:
+  ""15.37943"": does not match format"
+"parse_lon","DD","0x1.ec244a6223e18p+3","NA","NA for 1 value(s) that could not be read with `format`:
+  ""15.37943"": does not match format"
+"parse_lat","DDMM","0x1.ec244a6223e18p+3","NA","NA for 1 value(s) that could not be read with `format`:
+  ""15.37943"": does not match format"
+"parse_lon","DDMM","0x1.ec244a6223e18p+3","NA","NA for 1 value(s) that could not be read with `format`:
+  ""15.37943"": does not match format"
+"parse_lat","","-0x1.a5c40639d5e4ap+7","NA","not within -90/90 range, got: -210.88286
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.a5c40639d5e4ap+7","NA","not within -180/360 range, got: -210.88286"
+"parse_hemisphere","","-0x1.a5c40639d5e4ap+7","","not within -180/360 range, got: -210.88286 | not within -90/90 range, got: -210.88286
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.a5c40639d5e4ap+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-210.88286"": does not match format"
+"parse_lon","DD","-0x1.a5c40639d5e4ap+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-210.88286"": does not match format"
+"parse_lat","DDMM","-0x1.a5c40639d5e4ap+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-210.88286"": does not match format"
+"parse_lon","DDMM","-0x1.a5c40639d5e4ap+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-210.88286"": does not match format"
+"parse_lat","","0x1.7972a64c2f838p+8","NA","not within -90/90 range, got: 377.44785
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.7972a64c2f838p+8","NA","not within -180/360 range, got: 377.44785"
+"parse_hemisphere","","0x1.7972a64c2f838p+8","","not within -180/360 range, got: 377.44785 | not within -90/90 range, got: 377.44785
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.7972a64c2f838p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""377.44785"": does not match format"
+"parse_lon","DD","0x1.7972a64c2f838p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""377.44785"": does not match format"
+"parse_lat","DDMM","0x1.7972a64c2f838p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""377.44785"": does not match format"
+"parse_lon","DDMM","0x1.7972a64c2f838p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""377.44785"": does not match format"
+"parse_lat","","0x1.a8096bb98c7e3p+6","NA","not within -90/90 range, got: 106.0092
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.a8096bb98c7e3p+6","106.00920000000001",""
+"parse_hemisphere","","0x1.a8096bb98c7e3p+6","E","not within -90/90 range, got: 106.0092
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.a8096bb98c7e3p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""106.0092"": does not match format"
+"parse_lon","DD","0x1.a8096bb98c7e3p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""106.0092"": does not match format"
+"parse_lat","DDMM","0x1.a8096bb98c7e3p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""106.0092"": does not match format"
+"parse_lon","DDMM","0x1.a8096bb98c7e3p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""106.0092"": does not match format"
+"parse_lat","","0x1.6e9d8644523f6p+8","NA","not within -90/90 range, got: 366.61533
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.6e9d8644523f6p+8","NA","not within -180/360 range, got: 366.61533"
+"parse_hemisphere","","0x1.6e9d8644523f6p+8","","not within -180/360 range, got: 366.61533 | not within -90/90 range, got: 366.61533
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.6e9d8644523f6p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""366.61533"": does not match format"
+"parse_lon","DD","0x1.6e9d8644523f6p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""366.61533"": does not match format"
+"parse_lat","DDMM","0x1.6e9d8644523f6p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""366.61533"": does not match format"
+"parse_lon","DDMM","0x1.6e9d8644523f6p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""366.61533"": does not match format"
+"parse_lat","","0x1.35154b48d3ae7p+8","NA","not within -90/90 range, got: 309.08318
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.35154b48d3ae7p+8","309.08318000000003",""
+"parse_hemisphere","","0x1.35154b48d3ae7p+8","E","longitude value within 180/360 range, got: 309.083180 | not within -90/90 range, got: 309.08318
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.35154b48d3ae7p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""309.08318"": does not match format"
+"parse_lon","DD","0x1.35154b48d3ae7p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""309.08318"": does not match format"
+"parse_lat","DDMM","0x1.35154b48d3ae7p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""309.08318"": does not match format"
+"parse_lon","DDMM","0x1.35154b48d3ae7p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""309.08318"": does not match format"
+"parse_lat","","0x1.28c08d8ec95cp+4","18.54701",""
+"parse_lon","","0x1.28c08d8ec95cp+4","18.54701",""
+"parse_hemisphere","","0x1.28c08d8ec95cp+4","NE",""
+"parse_lat","DD","0x1.28c08d8ec95cp+4","NA","NA for 1 value(s) that could not be read with `format`:
+  ""18.54701"": does not match format"
+"parse_lon","DD","0x1.28c08d8ec95cp+4","NA","NA for 1 value(s) that could not be read with `format`:
+  ""18.54701"": does not match format"
+"parse_lat","DDMM","0x1.28c08d8ec95cp+4","NA","NA for 1 value(s) that could not be read with `format`:
+  ""18.54701"": does not match format"
+"parse_lon","DDMM","0x1.28c08d8ec95cp+4","NA","NA for 1 value(s) that could not be read with `format`:
+  ""18.54701"": does not match format"
+"parse_lat","","0x1.59770b8cfbfc6p+7","NA","not within -90/90 range, got: 172.73251
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.59770b8cfbfc6p+7","172.73250999999999",""
+"parse_hemisphere","","0x1.59770b8cfbfc6p+7","E","not within -90/90 range, got: 172.73251
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.59770b8cfbfc6p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""172.73251"": does not match format"
+"parse_lon","DD","0x1.59770b8cfbfc6p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""172.73251"": does not match format"
+"parse_lat","DDMM","0x1.59770b8cfbfc6p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""172.73251"": does not match format"
+"parse_lon","DDMM","0x1.59770b8cfbfc6p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""172.73251"": does not match format"
+"parse_lat","","0x1.810743e963dc5p+7","NA","not within -90/90 range, got: 192.51419
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.810743e963dc5p+7","192.51419000000001",""
+"parse_hemisphere","","0x1.810743e963dc5p+7","E","longitude value within 180/360 range, got: 192.514190 | not within -90/90 range, got: 192.51419
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.810743e963dc5p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""192.51419"": does not match format"
+"parse_lon","DD","0x1.810743e963dc5p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""192.51419"": does not match format"
+"parse_lat","DDMM","0x1.810743e963dc5p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""192.51419"": does not match format"
+"parse_lon","DDMM","0x1.810743e963dc5p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""192.51419"": does not match format"
+"parse_lat","","-0x1.6b486ec17ebafp+8","NA","not within -90/90 range, got: -363.28294
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.6b486ec17ebafp+8","NA","not within -180/360 range, got: -363.28294"
+"parse_hemisphere","","-0x1.6b486ec17ebafp+8","","not within -180/360 range, got: -363.28294 | not within -90/90 range, got: -363.28294
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.6b486ec17ebafp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-363.28294"": does not match format"
+"parse_lon","DD","-0x1.6b486ec17ebafp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-363.28294"": does not match format"
+"parse_lat","DDMM","-0x1.6b486ec17ebafp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-363.28294"": does not match format"
+"parse_lon","DDMM","-0x1.6b486ec17ebafp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-363.28294"": does not match format"
+"parse_lat","","0x1.6e3bfd0d0678cp+8","NA","not within -90/90 range, got: 366.23433
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.6e3bfd0d0678cp+8","NA","not within -180/360 range, got: 366.23433"
+"parse_hemisphere","","0x1.6e3bfd0d0678cp+8","","not within -180/360 range, got: 366.23433 | not within -90/90 range, got: 366.23433
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.6e3bfd0d0678cp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""366.23433"": does not match format"
+"parse_lon","DD","0x1.6e3bfd0d0678cp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""366.23433"": does not match format"
+"parse_lat","DDMM","0x1.6e3bfd0d0678cp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""366.23433"": does not match format"
+"parse_lon","DDMM","0x1.6e3bfd0d0678cp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""366.23433"": does not match format"
+"parse_lat","","-0x1.de2e69ad42c3dp+7","NA","not within -90/90 range, got: -239.09065
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.de2e69ad42c3dp+7","NA","not within -180/360 range, got: -239.09065"
+"parse_hemisphere","","-0x1.de2e69ad42c3dp+7","","not within -180/360 range, got: -239.09065 | not within -90/90 range, got: -239.09065
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.de2e69ad42c3dp+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-239.09065"": does not match format"
+"parse_lon","DD","-0x1.de2e69ad42c3dp+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-239.09065"": does not match format"
+"parse_lat","DDMM","-0x1.de2e69ad42c3dp+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-239.09065"": does not match format"
+"parse_lon","DDMM","-0x1.de2e69ad42c3dp+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-239.09065"": does not match format"
+"parse_lat","","-0x1.42898b2e9ccb8p+7","NA","not within -90/90 range, got: -161.26864
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.42898b2e9ccb8p+7","-161.26864",""
+"parse_hemisphere","","-0x1.42898b2e9ccb8p+7","W","not within -90/90 range, got: -161.26864
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.42898b2e9ccb8p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-161.26864"": does not match format"
+"parse_lon","DD","-0x1.42898b2e9ccb8p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-161.26864"": does not match format"
+"parse_lat","DDMM","-0x1.42898b2e9ccb8p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-161.26864"": does not match format"
+"parse_lon","DDMM","-0x1.42898b2e9ccb8p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-161.26864"": does not match format"
+"parse_lat","","0x1.3c754801f751p+8","NA","not within -90/90 range, got: 316.45813
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.3c754801f751p+8","316.45812999999998",""
+"parse_hemisphere","","0x1.3c754801f751p+8","E","longitude value within 180/360 range, got: 316.458130 | not within -90/90 range, got: 316.45813
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.3c754801f751p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""316.45813"": does not match format"
+"parse_lon","DD","0x1.3c754801f751p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""316.45813"": does not match format"
+"parse_lat","DDMM","0x1.3c754801f751p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""316.45813"": does not match format"
+"parse_lon","DDMM","0x1.3c754801f751p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""316.45813"": does not match format"
+"parse_lat","","0x1.a6e28cbd1244ap+5","52.860619999999997",""
+"parse_lon","","0x1.a6e28cbd1244ap+5","52.860619999999997",""
+"parse_hemisphere","","0x1.a6e28cbd1244ap+5","NE",""
+"parse_lat","DD","0x1.a6e28cbd1244ap+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""52.86062"": does not match format"
+"parse_lon","DD","0x1.a6e28cbd1244ap+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""52.86062"": does not match format"
+"parse_lat","DDMM","0x1.a6e28cbd1244ap+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""52.86062"": does not match format"
+"parse_lon","DDMM","0x1.a6e28cbd1244ap+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""52.86062"": does not match format"
+"parse_lat","","-0x1.1cbfb69984a0ep+5","-35.593609999999998",""
+"parse_lon","","-0x1.1cbfb69984a0ep+5","-35.593609999999998",""
+"parse_hemisphere","","-0x1.1cbfb69984a0ep+5","SW",""
+"parse_lat","DD","-0x1.1cbfb69984a0ep+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-35.59361"": does not match format"
+"parse_lon","DD","-0x1.1cbfb69984a0ep+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-35.59361"": does not match format"
+"parse_lat","DDMM","-0x1.1cbfb69984a0ep+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-35.59361"": does not match format"
+"parse_lon","DDMM","-0x1.1cbfb69984a0ep+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-35.59361"": does not match format"
+"parse_lat","","-0x1.41b39192641b3p+6","-80.425359999999998",""
+"parse_lon","","-0x1.41b39192641b3p+6","-80.425359999999998",""
+"parse_hemisphere","","-0x1.41b39192641b3p+6","SW",""
+"parse_lat","DD","-0x1.41b39192641b3p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-80.42536"": does not match format"
+"parse_lon","DD","-0x1.41b39192641b3p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-80.42536"": does not match format"
+"parse_lat","DDMM","-0x1.41b39192641b3p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-80.42536"": does not match format"
+"parse_lon","DDMM","-0x1.41b39192641b3p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-80.42536"": does not match format"
+"parse_lat","","-0x1.4d9892253111fp+8","NA","not within -90/90 range, got: -333.59598
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.4d9892253111fp+8","NA","not within -180/360 range, got: -333.59598"
+"parse_hemisphere","","-0x1.4d9892253111fp+8","","not within -180/360 range, got: -333.59598 | not within -90/90 range, got: -333.59598
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.4d9892253111fp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-333.59598"": does not match format"
+"parse_lon","DD","-0x1.4d9892253111fp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-333.59598"": does not match format"
+"parse_lat","DDMM","-0x1.4d9892253111fp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-333.59598"": does not match format"
+"parse_lon","DDMM","-0x1.4d9892253111fp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-333.59598"": does not match format"
+"parse_lat","","0x1.a11f4dbdf8f47p+6","NA","not within -90/90 range, got: 104.28057
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.a11f4dbdf8f47p+6","104.28057",""
+"parse_hemisphere","","0x1.a11f4dbdf8f47p+6","E","not within -90/90 range, got: 104.28057
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.a11f4dbdf8f47p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""104.28057"": does not match format"
+"parse_lon","DD","0x1.a11f4dbdf8f47p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""104.28057"": does not match format"
+"parse_lat","DDMM","0x1.a11f4dbdf8f47p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""104.28057"": does not match format"
+"parse_lon","DDMM","0x1.a11f4dbdf8f47p+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""104.28057"": does not match format"
+"parse_lat","","-0x1.bec8beb5b2d4dp+4","-27.924009999999999",""
+"parse_lon","","-0x1.bec8beb5b2d4dp+4","-27.924009999999999",""
+"parse_hemisphere","","-0x1.bec8beb5b2d4dp+4","SW",""
+"parse_lat","DD","-0x1.bec8beb5b2d4dp+4","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-27.92401"": does not match format"
+"parse_lon","DD","-0x1.bec8beb5b2d4dp+4","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-27.92401"": does not match format"
+"parse_lat","DDMM","-0x1.bec8beb5b2d4dp+4","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-27.92401"": does not match format"
+"parse_lon","DDMM","-0x1.bec8beb5b2d4dp+4","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-27.92401"": does not match format"
+"parse_lat","","0x1.cf38df7a4e7abp+5","57.902769999999997",""
+"parse_lon","","0x1.cf38df7a4e7abp+5","57.902769999999997",""
+"parse_hemisphere","","0x1.cf38df7a4e7abp+5","NE",""
+"parse_lat","DD","0x1.cf38df7a4e7abp+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""57.90277"": does not match format"
+"parse_lon","DD","0x1.cf38df7a4e7abp+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""57.90277"": does not match format"
+"parse_lat","DDMM","0x1.cf38df7a4e7abp+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""57.90277"": does not match format"
+"parse_lon","DDMM","0x1.cf38df7a4e7abp+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""57.90277"": does not match format"
+"parse_lat","","0x1.039219652bd3cp+7","NA","not within -90/90 range, got: 129.78535
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.039219652bd3cp+7","129.78534999999999",""
+"parse_hemisphere","","0x1.039219652bd3cp+7","E","not within -90/90 range, got: 129.78535
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.039219652bd3cp+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""129.78535"": does not match format"
+"parse_lon","DD","0x1.039219652bd3cp+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""129.78535"": does not match format"
+"parse_lat","DDMM","0x1.039219652bd3cp+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""129.78535"": does not match format"
+"parse_lon","DDMM","0x1.039219652bd3cp+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""129.78535"": does not match format"
+"parse_lat","","0x1.2e539cb6848bfp+8","NA","not within -90/90 range, got: 302.32661
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.2e539cb6848bfp+8","302.32661000000002",""
+"parse_hemisphere","","0x1.2e539cb6848bfp+8","E","longitude value within 180/360 range, got: 302.326610 | not within -90/90 range, got: 302.32661
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.2e539cb6848bfp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""302.32661"": does not match format"
+"parse_lon","DD","0x1.2e539cb6848bfp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""302.32661"": does not match format"
+"parse_lat","DDMM","0x1.2e539cb6848bfp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""302.32661"": does not match format"
+"parse_lon","DDMM","0x1.2e539cb6848bfp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""302.32661"": does not match format"
+"parse_lat","","-0x1.8366d1e108c3fp+6","NA","not within -90/90 range, got: -96.85041
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.8366d1e108c3fp+6","-96.850409999999997",""
+"parse_hemisphere","","-0x1.8366d1e108c3fp+6","W","not within -90/90 range, got: -96.85041
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.8366d1e108c3fp+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-96.85041"": does not match format"
+"parse_lon","DD","-0x1.8366d1e108c3fp+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-96.85041"": does not match format"
+"parse_lat","DDMM","-0x1.8366d1e108c3fp+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-96.85041"": does not match format"
+"parse_lon","DDMM","-0x1.8366d1e108c3fp+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-96.85041"": does not match format"
+"parse_lat","","0x1.65b809d495183p+7","NA","not within -90/90 range, got: 178.85945
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.65b809d495183p+7","178.85945000000001",""
+"parse_hemisphere","","0x1.65b809d495183p+7","E","not within -90/90 range, got: 178.85945
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.65b809d495183p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""178.85945"": does not match format"
+"parse_lon","DD","0x1.65b809d495183p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""178.85945"": does not match format"
+"parse_lat","DDMM","0x1.65b809d495183p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""178.85945"": does not match format"
+"parse_lon","DDMM","0x1.65b809d495183p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""178.85945"": does not match format"
+"parse_lat","","0x1.1e494e3bcd35bp+8","NA","not within -90/90 range, got: 286.28635
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.1e494e3bcd35bp+8","286.28635000000003",""
+"parse_hemisphere","","0x1.1e494e3bcd35bp+8","E","longitude value within 180/360 range, got: 286.286350 | not within -90/90 range, got: 286.28635
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.1e494e3bcd35bp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""286.28635"": does not match format"
+"parse_lon","DD","0x1.1e494e3bcd35bp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""286.28635"": does not match format"
+"parse_lat","DDMM","0x1.1e494e3bcd35bp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""286.28635"": does not match format"
+"parse_lon","DDMM","0x1.1e494e3bcd35bp+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""286.28635"": does not match format"
+"parse_lat","","-0x1.f5fdbf487fcb9p+7","NA","not within -90/90 range, got: -250.9956
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.f5fdbf487fcb9p+7","NA","not within -180/360 range, got: -250.9956"
+"parse_hemisphere","","-0x1.f5fdbf487fcb9p+7","","not within -180/360 range, got: -250.9956 | not within -90/90 range, got: -250.9956
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.f5fdbf487fcb9p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-250.9956"": does not match format"
+"parse_lon","DD","-0x1.f5fdbf487fcb9p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-250.9956"": does not match format"
+"parse_lat","DDMM","-0x1.f5fdbf487fcb9p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-250.9956"": does not match format"
+"parse_lon","DDMM","-0x1.f5fdbf487fcb9p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-250.9956"": does not match format"
+"parse_lat","","0x1.a8a24dd2f1aap+6","NA","not within -90/90 range, got: 106.1585
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.a8a24dd2f1aap+6","106.1585",""
+"parse_hemisphere","","0x1.a8a24dd2f1aap+6","E","not within -90/90 range, got: 106.1585
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.a8a24dd2f1aap+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""106.1585"": does not match format"
+"parse_lon","DD","0x1.a8a24dd2f1aap+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""106.1585"": does not match format"
+"parse_lat","DDMM","0x1.a8a24dd2f1aap+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""106.1585"": does not match format"
+"parse_lon","DDMM","0x1.a8a24dd2f1aap+6","NA","NA for 1 value(s) that could not be read with `format`:
+  ""106.1585"": does not match format"
+"parse_lat","","0x1.5cfc3dee78184p+7","NA","not within -90/90 range, got: 174.49266
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.5cfc3dee78184p+7","174.49266",""
+"parse_hemisphere","","0x1.5cfc3dee78184p+7","E","not within -90/90 range, got: 174.49266
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.5cfc3dee78184p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""174.49266"": does not match format"
+"parse_lon","DD","0x1.5cfc3dee78184p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""174.49266"": does not match format"
+"parse_lat","DDMM","0x1.5cfc3dee78184p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""174.49266"": does not match format"
+"parse_lon","DDMM","0x1.5cfc3dee78184p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""174.49266"": does not match format"
+"parse_lat","","0x1.0b8feef5ec80cp+5","33.445279999999997",""
+"parse_lon","","0x1.0b8feef5ec80cp+5","33.445279999999997",""
+"parse_hemisphere","","0x1.0b8feef5ec80cp+5","NE",""
+"parse_lat","DD","0x1.0b8feef5ec80cp+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""33.44528"": does not match format"
+"parse_lon","DD","0x1.0b8feef5ec80cp+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""33.44528"": does not match format"
+"parse_lat","DDMM","0x1.0b8feef5ec80cp+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""33.44528"": does not match format"
+"parse_lon","DDMM","0x1.0b8feef5ec80cp+5","NA","NA for 1 value(s) that could not be read with `format`:
+  ""33.44528"": does not match format"
+"parse_lat","","-0x1.d875b81301648p+7","NA","not within -90/90 range, got: -236.22992
+  check that you did not invert lon and lat"
+"parse_lon","","-0x1.d875b81301648p+7","NA","not within -180/360 range, got: -236.22992"
+"parse_hemisphere","","-0x1.d875b81301648p+7","","not within -180/360 range, got: -236.22992 | not within -90/90 range, got: -236.22992
+  check that you did not invert lon and lat"
+"parse_lat","DD","-0x1.d875b81301648p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-236.22992"": does not match format"
+"parse_lon","DD","-0x1.d875b81301648p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-236.22992"": does not match format"
+"parse_lat","DDMM","-0x1.d875b81301648p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-236.22992"": does not match format"
+"parse_lon","DDMM","-0x1.d875b81301648p+7","NA","NA for 1 value(s) that could not be read with `format`:
+  ""-236.22992"": does not match format"
+"parse_lat","","0x1.3ffdbea0ba1f5p+8","NA","not within -90/90 range, got: 319.99119
+  check that you did not invert lon and lat"
+"parse_lon","","0x1.3ffdbea0ba1f5p+8","319.99119000000002",""
+"parse_hemisphere","","0x1.3ffdbea0ba1f5p+8","E","longitude value within 180/360 range, got: 319.991190 | not within -90/90 range, got: 319.99119
+  check that you did not invert lon and lat"
+"parse_lat","DD","0x1.3ffdbea0ba1f5p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""319.99119"": does not match format"
+"parse_lon","DD","0x1.3ffdbea0ba1f5p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""319.99119"": does not match format"
+"parse_lat","DDMM","0x1.3ffdbea0ba1f5p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""319.99119"": does not match format"
+"parse_lon","DDMM","0x1.3ffdbea0ba1f5p+8","NA","NA for 1 value(s) that could not be read with `format`:
+  ""319.99119"": does not match format"
