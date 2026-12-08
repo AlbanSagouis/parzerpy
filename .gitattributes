@@ -1,0 +1,3 @@
+# Keep LF on every system: the tests compare multi-line warning messages with the
+# text in tests/data, and git on Windows would otherwise write CRLF.
+* text=auto eol=lf
