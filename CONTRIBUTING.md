@@ -46,6 +46,7 @@ uv run pytest -q                                      # tests and doctests
 uv run pytest --cov=parzerpy --cov-report=term-missing  # with coverage
 uv run ruff check .                                   # lint
 uv run ruff format .                                  # format
+uv run mypy                                           # types (strict)
 ```
 
 Pre-commit runs ruff and some file checks before each commit:

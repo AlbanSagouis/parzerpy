@@ -32,7 +32,9 @@ The tests compare it with parzer 0.6.2 on reference data made in R.
   `UserWarning`), to filter them with `warnings`.
 - `pandas.NA`, `pandas.NaT` and `decimal.Decimal` are read as missing values and
   numbers.
-- Type hints (`py.typed`).
+- Type hints (`py.typed`). The return type follows the input: one value gives
+  `float`, an iterable gives `list[float]` (`@overload`). `mypy --strict` checks
+  the package and `tests/typing_examples.py` in the CI.
 
 ### Differences from parzer 0.6.2
 
