@@ -12,5 +12,7 @@ to a library with parzer 0.6.2):
   `reference_lon_lat.csv`: the result and the warnings of each call.
 - `reference_numeric.csv`: numbers (not text) as input, stored as exact hexadecimal
   doubles: `-0.0`, `Inf`, `1e20`, and random numbers with at most 5 decimals.
+- `reference_fuzz.csv`: about 6,000 random inputs (text with and without a `format`,
+  and strings for `parse_llstr()`), made with a fixed seed.
 - `reference_format.csv`: calls with the `format` argument. Rows that are errors in
   R hold the error message.

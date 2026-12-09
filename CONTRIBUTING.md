@@ -91,7 +91,7 @@ parzer 0.6.2.
 
   The other scripts (`make_reference_format.R`, `make_reference_hemisphere.R`,
   `make_reference_llstr.R`, `make_reference_lon_lat.R`, `make_reference_numeric.R`,
-  `make_reference_parts.R`) are run the same way. `PARZER_SRC` is a checkout
+  `make_reference_parts.R`, `make_reference_fuzz.R`) are run the same way. `PARZER_SRC` is a checkout
   of the parzer source, whose tests are reused. Check out the commit of the
   0.6.2 release: the main branch of parzer is newer (0.6.2.9000) and has test
   cases that add rows the 0.6.2 package does not agree with.
