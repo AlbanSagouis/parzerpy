@@ -1,7 +1,5 @@
 # Use of generative AI in parzerpy
 
-Status: draft of 2026-12-07, to be edited by the maintainer.
-
 ## Tools
 
 Claude Code (Anthropic), with Claude models. Sub-tasks ran in parallel as Claude
@@ -30,9 +28,3 @@ the speed limit, and what the project promises. They are in `DECISIONS.md`.
   cases. The comparison covers the numbers and the text of the warnings.
 - Test coverage is 100% of the statements in `src/`.
 - Differences from the R package are written in `DECISIONS.md`.
-
-## Human review
-
-The maintainer is reading and reviewing the code. This section will say when that is
-complete and which parts were reviewed. Until then, do not read this project as fully
-reviewed by a human.
