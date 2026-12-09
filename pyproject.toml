@@ -33,7 +33,13 @@ Issues = "https://github.com/AlbanSagouis/parzerpy/issues"
 Changelog = "https://github.com/AlbanSagouis/parzerpy/blob/main/CHANGELOG.md"
 
 [dependency-groups]
-dev = ["pytest", "pytest-cov", "ruff", "pre-commit"]
+dev = [
+    "pytest",
+    "pytest-cov",
+    "ruff",
+    "pre-commit",
+    "mypy>=2.4.1",
+]
 docs = [
     "sphinx",
     "pydata-sphinx-theme",
@@ -69,6 +75,10 @@ convention = "numpy"
 [tool.coverage.report]
 fail_under = 100
 show_missing = true
+
+[tool.mypy]
+strict = true
+files = ["src", "tests/typing_examples.py"]
 
 [tool.pytest.ini_options]
 testpaths = ["src", "tests", "docs", "README.md"]
