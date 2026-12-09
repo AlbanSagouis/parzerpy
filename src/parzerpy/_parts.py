@@ -2,8 +2,10 @@
 
 import math
 from collections.abc import Callable
+from typing import overload
 
 from parzerpy import _latlong, _parse
+from parzerpy._types import Many, One
 
 _KEYS = ("degree", "minute", "second")
 # seconds; absorbs floating-point error
@@ -50,6 +52,10 @@ def _parts(
     return {key: [part[i] for part in parts] for i, key in enumerate(_KEYS)}
 
 
+@overload
+def parse_parts_lat(lat: One) -> dict[str, float]: ...  # type: ignore[overload-overlap] # a str is iterable too
+@overload
+def parse_parts_lat(lat: Many) -> dict[str, list[float]]: ...
 def parse_parts_lat(lat: object) -> dict[str, float] | dict[str, list[float]]:
     """Parse latitudes into degrees, minutes and seconds.
 
@@ -87,6 +93,10 @@ def parse_parts_lat(lat: object) -> dict[str, float] | dict[str, list[float]]:
     return _parts(lat, name="lat", convert=_latlong.convert_lat)
 
 
+@overload
+def parse_parts_lon(lon: One) -> dict[str, float]: ...  # type: ignore[overload-overlap] # a str is iterable too
+@overload
+def parse_parts_lon(lon: Many) -> dict[str, list[float]]: ...
 def parse_parts_lon(lon: object) -> dict[str, float] | dict[str, list[float]]:
     """Parse longitudes into degrees, minutes and seconds.
 
@@ -122,8 +132,8 @@ def _pz(lon: object, lat: object, *, key: str) -> float | list[float]:
     if (lon is None) == (lat is None):
         raise ValueError("give exactly one of lon or lat")
     if lat is None:
-        return parse_parts_lon(lon)[key]
-    return parse_parts_lat(lat)[key]
+        return _parts(lon, name="lon", convert=_latlong.convert_lon)[key]
+    return _parts(lat, name="lat", convert=_latlong.convert_lat)[key]
 
 
 def pz_degree(lon: object = None, *, lat: object = None) -> float | list[float]:

@@ -193,7 +193,7 @@ def _convert(
     if bad_letters.search(text):
         _warn(f"invalid direction letter, got: {text}")
         return math.nan
-    positive, negative = letters
+    positive, negative = letters[0], letters[1]
     n_positive, n_negative = text.count(positive), text.count(negative)
     if n_positive + n_negative > 1:
         _warn(f"invalid cardinal direction, got: {text}")

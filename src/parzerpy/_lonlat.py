@@ -1,20 +1,30 @@
 """Longitude and latitude together: a port of parzer's `parse_lon_lat()`."""
 
-from collections.abc import Iterator, Sequence
+from collections.abc import Iterator
+from typing import overload
 
 from parzerpy import _inputs, _latlong, _parse
+from parzerpy._types import Format, Many, One
 
 
 def _as_list(values: float | list[float]) -> list[float]:
     return [values] if isinstance(values, float) else values
 
 
+@overload
+def parse_lon_lat(  # type: ignore[overload-overlap] # a str is iterable too
+    lon: One, lat: One, *, lon_format: Format = None, lat_format: Format = None
+) -> dict[str, float]: ...
+@overload
 def parse_lon_lat(
-    lon: object,
-    lat: object,
+    lon: One | Many,
+    lat: One | Many,
     *,
-    lon_format: str | Sequence[str] | None = None,
-    lat_format: str | Sequence[str] | None = None,
+    lon_format: Format = None,
+    lat_format: Format = None,
+) -> dict[str, list[float]]: ...
+def parse_lon_lat(
+    lon: object, lat: object, *, lon_format: Format = None, lat_format: Format = None
 ) -> dict[str, float] | dict[str, list[float]]:
     """Parse longitudes and latitudes to decimal degrees.
 
@@ -67,11 +77,27 @@ def parse_lon_lat(
     if lon_format is None:
         out_lon = [_latlong.convert_lon(text) for text in lons]
     else:
-        out_lon = _as_list(_parse.parse_lon(lon, format=lon_format))
+        out_lon = _as_list(
+            _parse._parse(
+                lon,
+                name="lon",
+                convert=_latlong.convert_lon,
+                format=lon_format,
+                what="lon",
+            )
+        )
     if lat_format is None:
         out_lat = [_latlong.convert_lat(text) for text in lats]
     else:
-        out_lat = _as_list(_parse.parse_lat(lat, format=lat_format))
+        out_lat = _as_list(
+            _parse._parse(
+                lat,
+                name="lat",
+                convert=_latlong.convert_lat,
+                format=lat_format,
+                what="lat",
+            )
+        )
     if is_one:
         return {"lon": out_lon[0], "lat": out_lat[0]}
     return {"lon": out_lon, "lat": out_lat}

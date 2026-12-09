@@ -4,9 +4,11 @@ import decimal
 import math
 import numbers
 import sys
-from collections.abc import Callable, Iterable, Mapping, Sequence, Set
+from collections.abc import Callable, Iterable, Mapping, Set
+from typing import Any, overload
 
 from parzerpy import _format, _latlong
+from parzerpy._types import Format, Many, One
 
 
 def _as_text(value: object, *, name: str) -> str:
@@ -31,7 +33,7 @@ def _as_text(value: object, *, name: str) -> str:
         value = float(value)
     except (ValueError, OverflowError):
         # more than 4300 digits for str(), or too big for a float: out of range
-        value = math.inf if value > 0 else -math.inf
+        value = -math.inf if value < 0 else math.inf
     if math.isnan(value):
         return ""
     if math.isinf(value):
@@ -44,14 +46,14 @@ def _as_text(value: object, *, name: str) -> str:
     return f"{value:.0f}" if abs(value) >= 1 else format(decimal.Decimal(text), "f")
 
 
-def _parse(
+def _parse[T](
     x: object,
     *,
     name: str,
-    convert: Callable[[str], float],
-    format: str | Sequence[str] | None = None,
+    convert: Callable[[str], T],
+    format: Format = None,
     what: str = "",
-) -> float | list[float]:
+) -> T | list[T]:
     one = isinstance(x, str | numbers.Real | decimal.Decimal) or x is None
     if one:
         values: Iterable[object] = [x]
@@ -67,6 +69,7 @@ def _parse(
         )
     else:
         values = x
+    out: Any  # list[T] without a format, list[float] with one
     if format is None:
         scrub = _latlong.scrub
         out = [
@@ -77,12 +80,15 @@ def _parse(
         out = _format.parse_with_format(
             [_as_text(v, name=name) for v in values], format=format, what=what
         )
-    return out[0] if one else out
+    result: T | list[T] = out[0] if one else out
+    return result
 
 
-def parse_lat(
-    lat: object, *, format: str | Sequence[str] | None = None
-) -> float | list[float]:
+@overload
+def parse_lat(lat: One, *, format: Format = None) -> float: ...  # type: ignore[overload-overlap] # a str is iterable too
+@overload
+def parse_lat(lat: Many, *, format: Format = None) -> list[float]: ...
+def parse_lat(lat: object, *, format: Format = None) -> float | list[float]:
     r"""Parse latitudes to decimal degrees.
 
     Parameters
@@ -221,9 +227,11 @@ def parse_lat(
     )
 
 
-def parse_lon(
-    lon: object, *, format: str | Sequence[str] | None = None
-) -> float | list[float]:
+@overload
+def parse_lon(lon: One, *, format: Format = None) -> float: ...  # type: ignore[overload-overlap] # a str is iterable too
+@overload
+def parse_lon(lon: Many, *, format: Format = None) -> list[float]: ...
+def parse_lon(lon: object, *, format: Format = None) -> float | list[float]:
     r"""Parse longitudes to decimal degrees.
 
     Parameters

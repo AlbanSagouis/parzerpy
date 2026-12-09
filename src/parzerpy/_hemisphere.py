@@ -1,10 +1,16 @@
 """Hemisphere of a pair of coordinates: a port of parzer's `pz_hemisphere.cpp`."""
 
 import math
+from typing import overload
 
 from parzerpy import _inputs, _latlong
+from parzerpy._types import Many, One
 
 
+@overload
+def parse_hemisphere(lon: One, lat: One) -> str: ...  # type: ignore[overload-overlap] # a str is iterable too
+@overload
+def parse_hemisphere(lon: One | Many, lat: One | Many) -> list[str]: ...
 def parse_hemisphere(lon: object, lat: object) -> str | list[str]:
     """Get the hemisphere (NE, NW, SE or SW) of longitude and latitude values.
 

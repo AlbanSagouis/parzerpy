@@ -2,10 +2,11 @@
 
 import math
 import re
-from collections.abc import Iterable, Sequence
-from typing import Literal, NamedTuple
+from collections.abc import Iterable
+from typing import Literal, NamedTuple, overload
 
 from parzerpy import _format, _latlong
+from parzerpy._types import Format
 
 _ORDERS = ("auto", "lat_lon", "lon_lat")
 _Order = Literal["auto", "lat_lon", "lon_lat"]
@@ -80,11 +81,16 @@ def _items(llstr: object) -> tuple[list[str | None], bool]:
     return items, False
 
 
+@overload
+def parse_llstr(  # type: ignore[overload-overlap] # a str is iterable too
+    llstr: str | None, *, format: Format = None, order: _Order = "auto"
+) -> dict[str, float]: ...
+@overload
 def parse_llstr(
-    llstr: object,
-    *,
-    format: str | Sequence[str] | None = None,
-    order: _Order = "auto",
+    llstr: Iterable[str | None], *, format: Format = None, order: _Order = "auto"
+) -> dict[str, list[float]]: ...
+def parse_llstr(
+    llstr: object, *, format: Format = None, order: _Order = "auto"
 ) -> dict[str, float] | dict[str, list[float]]:
     """Parse strings that hold a latitude and a longitude.
 
@@ -163,24 +169,28 @@ def parse_llstr(
             return {"lat": res["lat"][0], "lon": res["lon"][0]}
         return res
     rows = [_plan(original, order=order) for original in originals]
-    todo = [i for i, row in enumerate(rows) if row.lat_text is not None]
+    todo = [
+        (i, row.lat_text, row.lon_text)
+        for i, row in enumerate(rows)
+        if row.lat_text is not None and row.lon_text is not None
+    ]
     lat = [math.nan] * len(rows)
     lon = [math.nan] * len(rows)
     # all latitudes, then all longitudes, as parzer does: same order of warnings
-    for i in todo:
-        lat[i] = _latlong.convert_lat(rows[i].lat_text)
-    for i in todo:
-        lon[i] = _latlong.convert_lon(rows[i].lon_text)
+    for i, lat_text, _ in todo:
+        lat[i] = _latlong.convert_lat(lat_text)
+    for i, _, lon_text in todo:
+        lon[i] = _latlong.convert_lon(lon_text)
     # A latitude out of range that is a valid longitude. Only rows with a nan
     # latitude and no letters are read again; convert_lat() already warned.
     # Above 90: the latitude failed for its range, not for another reason.
     with _latlong.quiet():
         swapped = [
             i
-            for i in todo
+            for i, lat_text, _ in todo
             if math.isnan(lat[i])
             and rows[i].can_swap
-            and abs(_latlong.convert_lon(rows[i].lat_text)) > 90
+            and abs(_latlong.convert_lon(lat_text)) > 90
         ]
     why = [row.why for row in rows]
     for i in swapped:
